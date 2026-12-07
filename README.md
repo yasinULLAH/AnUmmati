@@ -53,7 +53,7 @@ Every push to `main` that changes the app builds and publishes a fresh release a
 | Platform | Direct download | Size | Notes |
 | --- | --- | --- | --- |
 | **Android 5.1+** | **[NoorZikr-Pro.apk](https://github.com/yasinULLAH/AnUmmati/releases/latest/download/NoorZikr-Pro.apk)** | ≈ 7–10 MB | Signed release APK; installs over older versions and keeps your data |
-| **Windows 10 / 11 (64-bit)** | **[NoorZikr-Pro-Portable.exe](https://github.com/yasinULLAH/AnUmmati/releases/latest/download/NoorZikr-Pro-Portable.exe)** | ≈ 85–110 MB | Portable — no installer, runs from a USB stick too |
+| **Windows 10 / 11 (64-bit)** | **[NoorZikr-Pro-Portable.exe](https://github.com/yasinULLAH/AnUmmati/releases/latest/download/NoorZikr-Pro-Portable.exe)** | ≈ 150–160 MB | Portable — no installer, runs from a USB stick too |
 | **Web / PWA** | **[Open the web app](https://yasinullah.github.io/AnUmmati/)** | — | Installable from Chrome/Edge; works offline after first load |
 | **All releases & version history** | [Releases page](https://github.com/yasinULLAH/AnUmmati/releases) | — | Each version lists its changes, sizes and SHA-256 checksums |
 
