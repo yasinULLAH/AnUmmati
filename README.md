@@ -8,8 +8,8 @@
 
 **A single-file Islamic remembrance app that recites, writes and counts Azkar for you — on your phone or PC, with or without internet.**
 
-[![Build APK & Portable EXE](https://github.com/yasinULLAH/AnUmmati/actions/workflows/release.yml/badge.svg)](https://github.com/yasinULLAH/AnUmmati/actions/workflows/release.yml)
-[![Latest release](https://img.shields.io/github/v/release/yasinULLAH/AnUmmati?label=latest%20release)](https://github.com/yasinULLAH/AnUmmati/releases/latest)
+[![Build APK & Portable EXE](https://github.com/yasinULLAH/AnUmmati/actions/workflows/release.yml/badge.svg?branch=main)](https://github.com/yasinULLAH/AnUmmati/actions/workflows/release.yml)
+[![Latest release](https://img.shields.io/github/v/release/yasinULLAH/AnUmmati?label=latest%20release&style=flat&cache=v103)](https://github.com/yasinULLAH/AnUmmati/releases/latest)
 [![License: MIT](https://img.shields.io/badge/license-MIT-065F46.svg)](#-license)
 [![Platform](https://img.shields.io/badge/platform-Android%20%7C%20Windows%20%7C%20Web-065F46.svg)](#-download--install)
 [![Offline](https://img.shields.io/badge/offline-100%25-10B981.svg)](#-what-works-offline)
