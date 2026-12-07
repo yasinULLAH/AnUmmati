@@ -52,7 +52,7 @@ if (workbox) {
     },
     {
         "url": "index.html",
-        "revision": "49be588a2326f8dd735245d98633e084"
+        "revision": "561c127e96b5d8b2cf7f0e35091b283c"
     },
     {
         "url": "offline.html",
