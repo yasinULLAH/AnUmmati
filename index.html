@@ -13,12 +13,15 @@
   <title>NoorZikr Pro — Auto-Azkar &amp; Tasbih Companion</title>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Amiri:ital,wght@0,400;0,700;1,400&family=Inter:wght@400;500;600;700;800&family=Noto+Naskh+Arabic:wght@400;500;600;700&family=Noto+Nastaliq+Urdu:wght@400;600;700&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Amiri:ital,wght@0,400;0,700;1,400&family=Carlito:wght@400;700&family=Inter:wght@400;500;600;700;800&family=Lora:wght@400;600;700&family=Noto+Naskh+Arabic:wght@400;500;600;700&family=Noto+Nastaliq+Urdu:wght@400;600;700&family=Open+Sans:wght@400;600;700&family=Poppins:wght@400;500;600;700&family=Roboto:wght@400;500;700&family=Scheherazade+New:wght@400;700&display=swap" rel="stylesheet" />
   <script src="https://cdn.tailwindcss.com/3.4.17"></script>
   <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.1/dist/chart.umd.min.js"></script>
   <script src="https://unpkg.com/lucide@0.460.0/dist/umd/lucide.min.js"></script>
   <style>
     :root {
+      --font-ui: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+      --font-arabic: 'Amiri', 'Noto Naskh Arabic', serif;
+      --font-urdu: 'Noto Nastaliq Urdu', 'Noto Naskh Arabic', serif;
       --bg-app: #F4F7F5;
       --bg-card: #FFFFFF;
       --bg-elevated: #EDF3EF;
@@ -110,7 +113,7 @@
     html, body {
       margin: 0;
       padding: 0;
-      font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+      font-family: var(--font-ui);
       background-color: var(--bg-app);
       color: var(--text-primary);
       min-height: 100%;
@@ -118,14 +121,18 @@
       transition: background-color 0.25s ease, color 0.25s ease;
     }
 
+    button, input, select, textarea {
+      font-family: inherit;
+    }
+
     .font-arabic {
-      font-family: 'Amiri', 'Noto Naskh Arabic', serif;
+      font-family: var(--font-arabic);
       line-height: 2.05;
       direction: rtl;
     }
 
     .font-urdu {
-      font-family: 'Noto Nastaliq Urdu', 'Noto Naskh Arabic', serif;
+      font-family: var(--font-urdu);
       line-height: 2.25;
       direction: rtl;
     }
@@ -1164,6 +1171,39 @@
                 </div>
               </div>
 
+              <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+                <div>
+                  <label for="uiFontSelect" class="block text-xs font-semibold mb-1.5" style="color: var(--text-secondary);">Default App Font</label>
+                  <select id="uiFontSelect" class="w-full px-3 py-2 rounded-xl text-xs font-semibold"
+                    style="background: var(--bg-elevated); border: 1px solid var(--border); color: var(--text-primary);">
+                    <option value="inter">Inter (Default)</option>
+                    <option value="calibri">Calibri</option>
+                    <option value="poppins">Poppins</option>
+                    <option value="roboto">Roboto</option>
+                    <option value="opensans">Open Sans</option>
+                    <option value="segoe">Segoe UI</option>
+                    <option value="arial">Arial</option>
+                    <option value="tahoma">Tahoma</option>
+                    <option value="verdana">Verdana</option>
+                    <option value="lora">Lora (Serif)</option>
+                    <option value="georgia">Georgia (Serif)</option>
+                    <option value="times">Times New Roman</option>
+                    <option value="system">System Default</option>
+                    <option value="mono">Monospace</option>
+                  </select>
+                </div>
+                <div>
+                  <label for="arabicFontSelect" class="block text-xs font-semibold mb-1.5" style="color: var(--text-secondary);">Arabic Script Font</label>
+                  <select id="arabicFontSelect" class="w-full px-3 py-2 rounded-xl text-xs font-semibold"
+                    style="background: var(--bg-elevated); border: 1px solid var(--border); color: var(--text-primary);">
+                    <option value="amiri">Amiri (Default)</option>
+                    <option value="naskh">Noto Naskh Arabic</option>
+                    <option value="scheherazade">Scheherazade New</option>
+                    <option value="traditional">Traditional / System Arabic</option>
+                  </select>
+                </div>
+              </div>
+
               <div class="pt-2 border-t flex flex-wrap gap-2" style="border-color: var(--border);">
                 <button id="exportBackupBtn" class="btn-ghost px-3.5 py-2 rounded-xl text-xs font-semibold flex items-center gap-1.5">
                   <i data-lucide="download" class="w-3.5 h-3.5"></i>
@@ -2184,6 +2224,8 @@
       const state = {
         activeTab: 'home',
         theme: (saved && saved.theme) || 'emerald',
+        uiFont: (saved && saved.uiFont) || 'inter',
+        arabicFont: (saved && saved.arabicFont) || 'amiri',
         uiLang: (saved && saved.uiLang) || 'en',
         tipDismissed: Boolean(saved && saved.tipDismissed),
         muted: false,
@@ -2244,6 +2286,8 @@
         try {
           const payload = {
             theme: state.theme,
+            uiFont: state.uiFont,
+            arabicFont: state.arabicFont,
             uiLang: state.uiLang,
             tipDismissed: state.tipDismissed,
             customAzkar: state.customAzkar,
@@ -3603,6 +3647,44 @@
         if (enabled && state.activeTab !== 'auto') switchTab('auto');
       }
 
+      const UI_FONT_OPTIONS = {
+        inter: "'Inter', -apple-system, BlinkMacSystemFont, sans-serif",
+        calibri: "'Calibri', 'Carlito', 'Candara', 'Segoe UI', sans-serif",
+        poppins: "'Poppins', sans-serif",
+        roboto: "'Roboto', sans-serif",
+        opensans: "'Open Sans', sans-serif",
+        segoe: "'Segoe UI', system-ui, -apple-system, sans-serif",
+        arial: 'Arial, Helvetica, sans-serif',
+        tahoma: 'Tahoma, Geneva, sans-serif',
+        verdana: 'Verdana, Geneva, sans-serif',
+        lora: "'Lora', Georgia, serif",
+        georgia: "Georgia, Cambria, 'Times New Roman', serif",
+        times: "'Times New Roman', Times, serif",
+        system: "system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif",
+        mono: 'ui-monospace, SFMono-Regular, Menlo, Consolas, monospace'
+      };
+
+      const ARABIC_FONT_OPTIONS = {
+        amiri: "'Amiri', 'Noto Naskh Arabic', serif",
+        naskh: "'Noto Naskh Arabic', 'Amiri', serif",
+        scheherazade: "'Scheherazade New', 'Amiri', serif",
+        traditional: "'Traditional Arabic', 'Sakkal Majalla', 'Noto Naskh Arabic', serif"
+      };
+
+      function applyFontSettings(uiFontKey, arabicFontKey) {
+        const nextUi = UI_FONT_OPTIONS[uiFontKey] ? uiFontKey : 'inter';
+        const nextArabic = ARABIC_FONT_OPTIONS[arabicFontKey] ? arabicFontKey : 'amiri';
+        state.uiFont = nextUi;
+        state.arabicFont = nextArabic;
+        document.documentElement.style.setProperty('--font-ui', UI_FONT_OPTIONS[nextUi]);
+        document.documentElement.style.setProperty('--font-arabic', ARABIC_FONT_OPTIONS[nextArabic]);
+        const uiSel = document.getElementById('uiFontSelect');
+        if (uiSel) uiSel.value = nextUi;
+        const arSel = document.getElementById('arabicFontSelect');
+        if (arSel) arSel.value = nextArabic;
+        persistState();
+      }
+
       function applyTheme(themeName) {
         state.theme = themeName;
         document.body.setAttribute('data-theme', themeName);
@@ -4760,6 +4842,16 @@
           btn.addEventListener('click', () => applyTheme(btn.dataset.setTheme));
         });
 
+        document.getElementById('uiFontSelect').addEventListener('change', (e) => {
+          applyFontSettings(e.target.value, state.arabicFont);
+          showToast('App font updated', 'success');
+        });
+
+        document.getElementById('arabicFontSelect').addEventListener('change', (e) => {
+          applyFontSettings(state.uiFont, e.target.value);
+          showToast('Arabic script font updated', 'success');
+        });
+
         document.getElementById('requestNotifBtn').addEventListener('click', () => {
           if (!('Notification' in window)) {
             showToast('Browser notifications not supported here.', 'info');
@@ -4773,6 +4865,9 @@
         document.getElementById('exportBackupBtn').addEventListener('click', () => {
           const blob = new Blob([JSON.stringify({
             exportedAt: new Date().toISOString(),
+            theme: state.theme,
+            uiFont: state.uiFont,
+            arabicFont: state.arabicFont,
             customAzkar: state.customAzkar,
             customRoutines: state.customRoutines,
             favorites: state.favorites,
@@ -4805,6 +4900,8 @@
               if (data.categoryTotals) state.categoryTotals = data.categoryTotals;
               if (Array.isArray(data.sessionHistory)) state.sessionHistory = data.sessionHistory;
               if (data.dailyGoal) state.dailyGoal = data.dailyGoal;
+              if (data.theme) applyTheme(data.theme);
+              if (data.uiFont || data.arabicFont) applyFontSettings(data.uiFont || state.uiFont, data.arabicFont || state.arabicFont);
               persistState();
               populateZikrSelects();
               renderLibrary();
@@ -4942,6 +5039,7 @@
         state.recordings = { ...state.recordings, ...idbRecs };
 
         applyTheme(state.theme);
+        applyFontSettings(state.uiFont, state.arabicFont);
         applyUiLanguage();
         updateTimeOfDayContext();
         populateZikrSelects();
