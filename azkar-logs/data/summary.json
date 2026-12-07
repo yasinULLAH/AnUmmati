@@ -1,0 +1,77 @@
+{
+  "reciter": "Yasin Ullah",
+  "intention": "Fi Sabilillah (For the sake of Allah SWT)",
+  "timezone": "Asia/Karachi (UTC+05:00)",
+  "totalSessions": 1,
+  "totalMorningSessions": 1,
+  "totalEveningSessions": 0,
+  "totalRepetitions": 2230,
+  "categoryTotals": {
+    "Durood": 1100,
+    "Tasbihat": 600,
+    "Subah": 25,
+    "Shaam": 7,
+    "After-Salah": 1,
+    "Sleep": 2,
+    "Duas": 133,
+    "Asma-ul-Husna": 362
+  },
+  "zikrTotals": {
+    "durood_short": 1000,
+    "durood_ibrahim": 100,
+    "subhanallah": 33,
+    "alhamdulillah": 33,
+    "allahuakbar": 34,
+    "astaghfirullah": 100,
+    "lailahaillallah": 100,
+    "subhanallah_bihamdihi": 100,
+    "lahawla": 100,
+    "hasbunallah": 100,
+    "ayat_kursi": 1,
+    "surah_ikhlas": 3,
+    "surah_falaq": 3,
+    "surah_nas": 3,
+    "sayyidul_istighfar": 1,
+    "subah_asbahna": 1,
+    "bismillah_layadurru": 3,
+    "raditu_billah": 3,
+    "hasbiyallah_7": 7,
+    "shaam_amsayna": 1,
+    "shaam_kalimat": 3,
+    "shaam_afiyah": 3,
+    "salah_salam": 1,
+    "sleep_dua": 1,
+    "wake_dua": 1,
+    "dua_yunus": 100,
+    "asma_ya_hayyu": 100,
+    "asma_ya_latif": 129,
+    "asma_ya_razzaq": 100,
+    "asma_ya_shafi": 33,
+    "dua_rizq": 33
+  },
+  "days": {
+    "2026-12-07": {
+      "date": "2026-12-07",
+      "weekday": "Monday",
+      "morningRuns": 1,
+      "eveningRuns": 0,
+      "morningRepetitions": 2230,
+      "eveningRepetitions": 0,
+      "totalRepetitions": 2230,
+      "lastUpdatedPkt": "2026-12-07 10:40:10 PKT",
+      "sessions": [
+        {
+          "sessionType": "morning",
+          "trigger": "workflow_dispatch",
+          "completedAtPkt": "2026-12-07 10:40:10 PKT",
+          "completedAtUtc": "2026-12-07T05:40:10.311Z",
+          "uniqueAzkarCount": 31,
+          "totalRepetitions": 2230
+        }
+      ]
+    }
+  },
+  "lastRunPkt": "2026-12-07 10:40:10 PKT",
+  "lastRunUtc": "2026-12-07T05:40:10.311Z",
+  "lastSessionLabel": "Morning Session (Subah)"
+}
