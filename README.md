@@ -14,7 +14,7 @@
 [![Platform](https://img.shields.io/badge/platform-Android%20%7C%20Windows%20%7C%20Web-065F46.svg)](#-download--install)
 [![Offline](https://img.shields.io/badge/offline-100%25-10B981.svg)](#-what-works-offline)
 
-[⬇️ Download APK](#-download--install) · [⬇️ Download EXE](#-download--install) · [✨ Features](#-complete-feature-tour) · [📘 Client Guide (اردو)](CLIENT-README.md) · [📊 Feature Report](FEATURES.md) · [اردو حصہ](#-اردو-حصہ)
+[⬇️ Download APK](#-download--install) · [⬇️ Download EXE](#-download--install) · [📸 Screenshots](#-screenshots) · [✨ Features](#-complete-feature-tour) · [📘 Client Guide (اردو)](CLIENT-README.md) · [📊 Feature Report](FEATURES.md) · [اردو حصہ](#-اردو-حصہ)
 
 </div>
 
@@ -23,6 +23,7 @@
 ## 📑 Table of contents
 
 - [Download & install](#-download--install)
+- [Screenshots](#-screenshots)
 - [First launch in 5 minutes](#-first-launch-in-5-minutes)
 - [What is NoorZikr Pro?](#-what-is-noorzikr-pro)
 - [Complete feature tour](#-complete-feature-tour)
@@ -82,6 +83,18 @@ Open <https://yasinullah.github.io/AnUmmati/> in Chrome or Edge. If the browser 
 
 ---
 
+## 📸 Screenshots
+
+| Home & Smart Command | Auto-Zikr Studio |
+| :---: | :---: |
+| ![Home & Smart Command](screenshots/home.png) | ![Auto-Zikr Studio](screenshots/auto-studio.png) |
+| **Azkar Library (43 Authentic Azkar)** | **Routines & Playlists (Morning 22 / Evening 21)** |
+| ![Azkar Library](screenshots/azkar-library.png) | ![Routines & Playlists](screenshots/routines.png) |
+| **Insights, Charts & Milestones** | **Mobile Midnight Dark Mode** |
+| ![Insights & Settings](screenshots/insights.png) | <img src="screenshots/mobile-midnight.png" alt="Mobile Midnight Dark Mode" width="260" /> |
+
+---
+
 ## ⚡ First launch in 5 minutes
 
 1. **Pick a theme** — the palette button in the header cycles Emerald → Midnight → Parchment → Sapphire.
@@ -98,11 +111,11 @@ Open <https://yasinullah.github.io/AnUmmati/> in Chrome or Edge. If the browser 
 
 NoorZikr Pro is a complete, private, offline Islamic remembrance companion. It brings together:
 
-- **31 authentic Azkar** with Arabic, transliteration, Urdu, English and Fazilat references.
+- **43 authentic Azkar** with Arabic, transliteration, Urdu, English and Fazilat references.
 - A **voice + writing Auto-Zikr Studio** that recites, animates calligraphy and counts every repetition.
 - **Four ready-made routines** (Subah, Shaam, Tasbih Fatimah, 1000× Durood) plus a routine builder.
 - **Personal voice recording** so the app can loop your own recitation hundreds of times.
-- **Bundled male Arabic recitation** for all 31 Azkar, so the Arabic voice works with no internet and no TTS engine.
+- **Bundled male Arabic recitation** for all 43 Azkar, so the Arabic voice works with no internet and no TTS engine.
 - **Statistics, streaks, badges, charts and session history** to keep you consistent.
 - **Reminders, four themes and multilingual content** for daily use.
 - **Signed Android APK**, **portable Windows EXE** and an **installable PWA**, all from one codebase.
@@ -195,7 +208,7 @@ Manual tapping always works in every mode, so the app is usable as a plain digit
 - **Voice language**: Arabic (عربي), Urdu (اردو) or English.
 - **Voice sources**:
   - **Auto Best** — picks the bundled studio recitation or the highest-quality installed voice for the selected language; if no Arabic/Urdu voice exists, it automatically speaks the phonetic transliteration instead of staying silent.
-  - **Studio Male Arabic Reciter (Offline)** — an authentic male Arabic recitation bundled with the app for all 31 built-in Azkar (about 1.9 MB). It plays **fully offline**, needs no TTS engine, and is used automatically when Arabic is selected.
+  - **Studio Male Arabic Reciter (Offline)** — an authentic male Arabic recitation bundled with the app for all 43 built-in Azkar. It plays **fully offline**, needs no TTS engine, and is used automatically when Arabic is selected.
   - **Qari Mishary Alafasy** — full studio Quran recitation for Ayat al-Kursi and the three Quls (streams from `cdn.islamic.network` when online; offline the bundled studio recitation or device voice is used automatically).
   - **My Recorded / Imported Audio** — your own voice or an MP3/WAV/M4A file, looped with adjustable playback speed.
   - Any TTS voice installed on the device (Samsung, Google, Microsoft Natural, etc.), grouped as “Recommended” and “Other Device Voices”.
@@ -220,22 +233,22 @@ Manual tapping always works in every mode, so the app is usable as a plain digit
 
 ### 📚 3. Azkar Library
 
-- **31 authentic Azkar** built in, searchable across Arabic, transliteration, Urdu and English.
+- **43 authentic Azkar** built in, searchable across Arabic, transliteration, Urdu and English.
 - Categories: All, Favorites, Tasbihat, Durood, Subah, Shaam, After-Salah, Sleep, Asma-ul-Husna, Duas, Custom.
 - Each card shows category, default count, Arabic (adjustable size 1.25–2.4 rem), transliteration, Urdu, English and Fazilat.
 - Card actions: **Auto-Zikr**, **Queue**, **Rec** (record your voice), **Copy**, and favourite toggle.
 - Display switches for transliteration, Urdu, English and Fazilat.
 - **Add Custom Zikr**: title, Arabic, transliteration, Urdu, English, category, default count and an optional virtue/note. Custom entries can be edited or deleted later.
 
-Built-in library: Durood Sharif, Durood-e-Ibrahim, SubhanAllah, Alhamdulillah, Allahu Akbar, Astaghfirullah, Kalima Tayyibah/Tahlil, SubhanAllahi wa Bihamdihi, La Hawla wa La Quwwata, HasbunAllahu wa Ni'mal Wakeel, Ayat al-Kursi, Surah Al-Ikhlas, Surah Al-Falaq, Surah An-Nas, Sayyidul Istighfar, Subah Dua (Asbahna), Bismillahilladhi La Yadurru, Raditu Billahi Rabba, Hasbiyallahu (7×), Shaam Dua (Amsayna), Evening Protection (Kalimatillah), Dua for Afiyah, After-Salah Peace Dua, Before Sleeping Dua, Upon Waking Up Dua, Ayat-e-Karima (Dua Yunus), Ya Hayyu Ya Qayyum, Ya Latif, Ya Razzaq, Ya Shafi, Dua for Halal Rizq & Barakah.
+Built-in library: Durood Sharif, Durood-e-Ibrahim, SubhanAllah, Alhamdulillah, Allahu Akbar, Astaghfirullah, Kalima Tayyibah/Tahlil, SubhanAllahi wa Bihamdihi, La Hawla wa La Quwwata, HasbunAllahu wa Ni'mal Wakeel, Ayat al-Kursi, Surah Al-Ikhlas, Surah Al-Falaq, Surah An-Nas, Sayyidul Istighfar, Subah Dua (Asbahna), Allahumma Bika Asbahna, Subah Witnessing Dua (4×), Subah Gratitude (Ma Asbaha Bi), Subah Victory & Light, Allahumma 'Afini fi Badani (3×), Dua 'Alimal-Ghaybi wash-Shahadah, SubhanAllahi 'Adada Khalqihi (3×), Ya Hayyu Ya Qayyum (Aslih li Sha'ni), Bismillahilladhi La Yadurru, Raditu Billahi Rabba, Hasbiyallahu (7×), Shaam Dua (Amsayna), Allahumma Bika Amsayna, Shaam Witnessing Dua (4×), Shaam Gratitude (Ma Amsa Bi), Evening Protection (Kalimatillah), Dua for Afiyah, Refuge from Kufr/Poverty/Grave (3×), After-Salah Peace Dua, Before Sleeping Dua, Upon Waking Up Dua, Ayat-e-Karima (Dua Yunus), Ya Hayyu Ya Qayyum, Ya Latif, Ya Razzaq, Ya Shafi, Dua for Halal Rizq & Barakah.
 
 See the [complete catalogue with counts](FEATURES.md#-built-in-azkar-catalogue-31).
 
 ### 🎵 4. Routines & Custom
 
 - **Four ready-made routines**:
-  1. **Subah ke Mukammal Azkar** — 10 steps: Ayat al-Kursi, 3 Quls ×3, Sayyidul Istighfar, Asbahna, Bismillahilladhi, Raditu Billah, Hasbiyallahu ×7, SubhanAllahi wa Bihamdihi ×100.
-  2. **Shaam ke Mukammal Azkar** — 9 steps: Amsayna, 3 Quls ×3, Sayyidul Istighfar, Kalimatillah ×3, Bismillahilladhi ×3, Afiyah ×3, Astaghfirullah ×33.
+  1. **Subah ke Mukammal Azkar** — 22 steps (247 reps): Ayat al-Kursi, 3 Quls ×3, full Asbahna, Allahumma Bika Asbahna, Sayyidul Istighfar, Ushhiduka ×4, Ma Asbaha Bi, 'Afini fi Badani ×3, Hasbiyallahu ×7, Kalimatillah ×3, Afiyah, 'Alimal-Ghayb, Bismillahilladhi ×3, Raditu Billah ×3, SubhanAllahi 'Adada Khalqihi ×3, SubhanAllahi wa Bihamdihi ×100, Ya Hayyu Ya Qayyum (Aslih li Sha'ni), Tahlil ×100, Asbahna Rabbil-'Alamin, Refuge from Kufr/Poverty/Grave ×3.
+  2. **Shaam ke Mukammal Azkar** — 21 steps (179 reps): Ayat al-Kursi, 3 Quls ×3, full Amsayna, Allahumma Bika Amsayna, Sayyidul Istighfar, Ushhiduka ×4, Ma Amsa Bi, 'Afini fi Badani ×3, Hasbiyallahu ×7, Kalimatillah ×3, Afiyah, 'Alimal-Ghayb, Bismillahilladhi ×3, Raditu Billah ×3, SubhanAllahi 'Adada Khalqihi ×3, SubhanAllahi wa Bihamdihi ×100, Ya Hayyu Ya Qayyum (Aslih li Sha'ni), Refuge from Kufr/Poverty/Grave ×3, Astaghfirullah ×33.
   3. **Tasbih Fatimah (After Salah)** — Salam dua, SubhanAllah 33, Alhamdulillah 33, Allahu Akbar 34, Tahlil 1.
   4. **1000× Durood Sharif Marathon** — one 1000-count Salawat session.
 - **Routine Builder**: name a routine, pick any Zikr, set the count, add/remove steps, then save. Custom routines sit beside the built-ins and can be deleted.
@@ -284,14 +297,14 @@ The packaged APK and EXE contain Tailwind CSS, Chart.js, Lucide icons and all fo
 
 | Feature | Offline APK / EXE | Web/PWA version |
 | --- | --- | --- |
-| All 31 Azkar, custom Azkar, routines, queue | ✅ | ✅ (after first load) |
+| All 43 Azkar, custom Azkar, routines, queue | ✅ | ✅ (after first load) |
 | Device TTS voice, writing animation, counting | ✅ | ✅ |
 | Your recorded / imported audio | ✅ | ✅ |
 | Tasbih sounds, haptics, wake lock | ✅ | ✅ |
 | Stats, charts, badges, backups | ✅ | ✅ |
 | Reminders (in-app chime/toast) | ✅ | ✅ |
 | System notifications | ⚠️ Depends on platform permission | ✅ |
-| Bundled male Arabic recitation (all 31 Azkar) | ✅ | ✅ (after first load / cached) |
+| Bundled male Arabic recitation (all 43 Azkar) | ✅ | ✅ (after first load / cached) |
 | Qari Mishary Alafasy Quran streaming | ⚠️ Needs internet; offline uses the bundled recitation | ⚠️ Same |
 | Voice command & “Listen” recognition | ❌ Android WebView has no speech recognition | ✅ Chrome / Edge |
 | PWA installation | ❌ already a native app | ✅ |
@@ -340,6 +353,7 @@ This repository also contains a separate scheduled workflow, **Auto Azkar Mornin
 ├── version.json                   # PWA cache-busting stamp (updated on release)
 ├── icons, favicon, logo.png
 ├── capacitor.config.json          # Android wrapper config
+├── screenshots/                   # App UI screenshots for README
 ├── README.md                      # this bilingual documentation
 ├── CLIENT-README.md               # simple Urdu client handbook
 ├── FEATURES.md                    # complete feature/module report
@@ -615,7 +629,7 @@ MIT — free to use, modify and share. Attribution appreciated.
 
 - زبان: عربی، اردو یا انگریزی۔
 - **Auto Best:** بہترین دستیاب آواز خود چنتی ہے؛ عربی کے لیے ایپ کے ساتھ شامل مستند مرد عربی قاری کی آواز آف لائن چلتی ہے؛ عربی/اردو آواز نہ ہو تو نقلِ حروف بولتی ہے۔
-- **Studio Male Arabic Reciter (Offline):** تمام 31 اذکار کے لیے مستند مرد عربی تلاوت ایپ میں شامل ہے (تقریباً 1.9 MB)؛ انٹرنیٹ یا TTS کی ضرورت نہیں۔
+- **Studio Male Arabic Reciter (Offline):** تمام 43 اذکار کے لیے مستند مرد عربی تلاوت ایپ میں شامل ہے؛ انٹرنیٹ یا TTS کی ضرورت نہیں۔
 - **قاری مشاری العفاسی:** آیۃ الکرسی اور تین قل کے لیے، انٹرنیٹ ضروری؛ آف لائن خود شامل شدہ آواز یا موبائل آواز پر آ جاتا ہے۔
 - **میری ریکارڈنگ / درآمد شدہ آڈیو:** اپنی آواز یا MP3/WAV/M4A (10 MB تک)، جسے بار بار چلایا جا سکتا ہے۔
 - فون/کمپیوٹر کی تمام نصب آوازیں "Recommended" اور "Other" میں۔
@@ -629,7 +643,7 @@ MIT — free to use, modify and share. Attribution appreciated.
 
 ### 3. اذکار لائبریری
 
-- **31 مستند اذکار** بلٹ اِن، عربی/نقلِ حروف/اردو/انگریزی میں تلاش کے ساتھ۔
+- **43 مستند اذکار** بلٹ اِن، عربی/نقلِ حروف/اردو/انگریزی میں تلاش کے ساتھ۔
 - اقسام: All، Favorites، Tasbihat، Durood، Subah، Shaam، After-Salah، Sleep، Asma-ul-Husna، Duas، Custom۔
 - ہر کارڈ پر قسم، ڈیفالٹ گنتی، عربی (سائز 1.25–2.4 rem)، نقلِ حروف، اردو، انگریزی اور فضیلت۔
 - کارڈ کے بٹن: Auto-Zikr، Queue، Rec (اپنی آواز)، Copy، پسندیدہ دل۔
@@ -671,14 +685,14 @@ MIT — free to use, modify and share. Attribution appreciated.
 
 | خصوصیت | APK / EXE | ویب / PWA |
 | --- | --- | --- |
-| 31 اذکار، کسٹم اذکار، معمولات، قطار | ✅ | ✅ پہلی لوڈ کے بعد |
+| 43 اذکار، کسٹم اذکار، معمولات، قطار | ✅ | ✅ پہلی لوڈ کے بعد |
 | ڈیوائس آواز، لکھائی، گنتی | ✅ | ✅ |
 | اپنی ریکارڈنگ / درآمد شدہ آڈیو | ✅ | ✅ |
 | تسبیح کی آوازیں، وائبریشن، اسکرین آن | ✅ | ✅ |
 | اعداد، چارٹس، اعزازات، بیک اپ | ✅ | ✅ |
 | یاددہانی (چائم/ٹوسٹ) | ✅ | ✅ |
 | سسٹم نوٹیفکیشن | ⚠️ اجازت پر منحصر | ✅ |
-| شامل شدہ مرد عربی تلاوت (تمام 31 اذکار) | ✅ | ✅ پہلی لوڈ / کیش کے بعد |
+| شامل شدہ مرد عربی تلاوت (تمام 43 اذکار) | ✅ | ✅ پہلی لوڈ / کیش کے بعد |
 | قاری مشاری العفاسی (آن لائن قرآن) | ⚠️ انٹرنیٹ ضروری؛ آف لائن شامل شدہ آواز | ⚠️ ایسا ہی |
 | آواز سے کمانڈ اور Listen | ❌ اینڈرائیڈ WebView میں نہیں | ✅ Chrome / Edge |
 
