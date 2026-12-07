@@ -2218,6 +2218,15 @@
         surah_falaq: [6226, 6227, 6228, 6229, 6230],
         surah_nas: [6231, 6232, 6233, 6234, 6235, 6236]
       };
+      const STUDIO_ARABIC_IDS = new Set([
+        'durood_short','durood_ibrahim','subhanallah','alhamdulillah','allahuakbar',
+        'astaghfirullah','lailahaillallah','subhanallah_bihamdihi','lahawla','hasbunallah',
+        'ayat_kursi','surah_ikhlas','surah_falaq','surah_nas','sayyidul_istighfar',
+        'subah_asbahna','bismillah_layadurru','raditu_billah','hasbiyallah_7',
+        'shaam_amsayna','shaam_kalimat','shaam_afiyah','salah_salam','sleep_dua',
+        'wake_dua','dua_yunus','asma_ya_hayyu','asma_ya_latif','asma_ya_razzaq',
+        'asma_ya_shafi','dua_rizq'
+      ]);
 
       let availableVoices = [];
       let activeCustomAudio = null;
@@ -2242,7 +2251,8 @@
         if (name.includes('natural') || name.includes('neural')) score += 300;
         if (name.includes('online')) score += 180;
         if (name.includes('google') || name.includes('siri') || name.includes('premium') || name.includes('enhanced')) score += 150;
-        if (/(hamed|zariyah|salma|shakir|maged|tarik|laila|naayf|zeina|uzma|asad|aria|jenny|guy)/.test(name)) score += 110;
+        if (/(hamed|hamdan|shakir|maged|tarik|naayf|bassel|moaz|saleh|abdullah|asad|salman|david|guy|andrew|daniel|george|mark|ryan|male)/.test(name)) score += 250;
+        if (/(zira|zariyah|salma|laila|zeina|uzma|gul|aria|jenny|hazel|susan|samantha|sonia|fatima|noura|amany|maryam|aysha|amal|reem|sana|rana|female)/.test(name)) score -= 250;
         if (name.includes('espeak')) score -= 200;
         if (!voice.localService) score += 20;
         return score;
@@ -2288,6 +2298,7 @@
         if (!sel) return;
         const zikr = getZikrById(state.session.zikrId);
         const hasRec = Boolean(state.recordings[zikr.id]);
+        const hasStudioMale = STUDIO_ARABIC_IDS.has(zikr.id);
         const hasQari = Boolean(QURAN_AUDIO_MAP[zikr.id]);
         const langPrefix = state.session.voiceLang;
 
@@ -2295,8 +2306,11 @@
         if (hasRec) {
           html += `<option value="recorded">★ My Recorded / Imported Voice (${escapeHtml(zikr.name)})</option>`;
         }
+        if (hasStudioMale && langPrefix === 'ar') {
+          html += `<option value="studio_male">★ Studio Male Arabic Reciter (Offline)</option>`;
+        }
         if (hasQari && langPrefix === 'ar') {
-          html += `<option value="qari_alafasy">★ Qari Mishary Alafasy (Studio Quran)</option>`;
+          html += `<option value="qari_alafasy">★ Qari Mishary Alafasy (Online / Cached)</option>`;
         }
         html += `<option value="auto">Auto Best (${langPrefix.toUpperCase()})</option>`;
 
@@ -2325,6 +2339,8 @@
 
         if (hasRec && state.session.selectedVoiceURI === 'recorded') {
           sel.value = 'recorded';
+        } else if (hasStudioMale && langPrefix === 'ar' && state.session.selectedVoiceURI === 'studio_male') {
+          sel.value = 'studio_male';
         } else if (hasQari && langPrefix === 'ar' && state.session.selectedVoiceURI === 'qari_alafasy') {
           sel.value = 'qari_alafasy';
         } else if (Array.from(sel.options).some(o => o.value === state.session.selectedVoiceURI)) {
@@ -2337,24 +2353,30 @@
         const badgeEl = document.getElementById('voiceEngineBadge');
         const noteEl = document.getElementById('voiceSupportNote');
         const bestMatch = matching[0] || null;
+        const bestMaleFallback = getSortedVoicesForLang('en')[0] || availableVoices[0] || null;
         if (badgeEl) {
           if (sel.value === 'recorded' && hasRec) {
             badgeEl.textContent = `Active Engine: My Recorded / Imported Audio (${zikr.name})`;
-          } else if (sel.value === 'qari_alafasy' || (sel.value === 'auto' && hasQari && langPrefix === 'ar')) {
+          } else if (langPrefix === 'ar' && hasStudioMale && (sel.value === 'studio_male' || sel.value === 'auto')) {
+            badgeEl.textContent = hasQari
+              ? 'Active Engine: Qari Mishary Rashid Alafasy (Studio Male Arabic)'
+              : 'Active Engine: Authentic Male Arabic Shaykh Recitation (Offline Studio)';
+          } else if (sel.value === 'qari_alafasy' && hasQari) {
             badgeEl.textContent = 'Active Engine: Qari Mishary Rashid Alafasy (Studio Quran Audio)';
           } else if (bestMatch) {
             badgeEl.textContent = `Active Engine: ${bestMatch.name} (${bestMatch.lang})`;
-          } else if (availableVoices.length) {
-            badgeEl.textContent = `Active Engine: Phonetic Transliteration Fallback (${availableVoices[0].name})`;
+          } else if (bestMaleFallback) {
+            badgeEl.textContent = `Active Engine: Male Phonetic Fallback (${bestMaleFallback.name})`;
           } else {
             badgeEl.textContent = 'Active Engine: Synthesized Tasbih Chime / Record Your Voice';
           }
         }
 
         if (noteEl) {
-          if (!hasRec && !matching.length && (langPrefix === 'ar' || langPrefix === 'ur')) {
-            const qariHint = hasQari ? ' Qari Mishary Alafasy plays for Quranic Azkar when online or cached.' : '';
-            noteEl.textContent = `No native ${langPrefix.toUpperCase()} TTS voice is installed in this browser, so NoorZikr uses Phonetic Transliteration fallback.${qariHint} For studio Neural Arabic voices on Windows/Android, open in Microsoft Edge (Hamed/Zariyah Natural) or click "Record / Import" above.`;
+          if (langPrefix === 'ar' && hasStudioMale) {
+            noteEl.classList.add('hidden');
+          } else if (!hasRec && !matching.length && (langPrefix === 'ar' || langPrefix === 'ur')) {
+            noteEl.textContent = `No native ${langPrefix.toUpperCase()} TTS voice is installed in this browser, so NoorZikr uses Male Phonetic Transliteration fallback. Use "Record / Import" for custom audio.`;
             noteEl.classList.remove('hidden');
           } else {
             noteEl.classList.add('hidden');
@@ -2437,7 +2459,12 @@
         }
 
         let chosenVoice = null;
-        if (state.session.selectedVoiceURI !== 'auto' && state.session.selectedVoiceURI !== 'qari_alafasy' && state.session.selectedVoiceURI !== 'recorded') {
+        if (
+          state.session.selectedVoiceURI !== 'auto' &&
+          state.session.selectedVoiceURI !== 'studio_male' &&
+          state.session.selectedVoiceURI !== 'qari_alafasy' &&
+          state.session.selectedVoiceURI !== 'recorded'
+        ) {
           chosenVoice = availableVoices.find(v => v.voiceURI === state.session.selectedVoiceURI) || null;
         }
         if (!chosenVoice) {
@@ -2568,8 +2595,43 @@
         }
 
         const qariAyahs = QURAN_AUDIO_MAP[zikr.id];
-        const wantsQari = state.session.voiceLang === 'ar' && qariAyahs &&
-          (state.session.selectedVoiceURI === 'qari_alafasy' || state.session.selectedVoiceURI === 'auto');
+        const wantsStudioMale = state.session.voiceLang === 'ar' && STUDIO_ARABIC_IDS.has(zikr.id) &&
+          (state.session.selectedVoiceURI === 'studio_male' || state.session.selectedVoiceURI === 'auto');
+
+        if (wantsStudioMale) {
+          try {
+            const studioAudio = new Audio(`./audio/ar/${zikr.id}.mp3`);
+            activeCustomAudio = studioAudio;
+            studioAudio.playbackRate = Math.min(2.0, Math.max(0.65, state.session.rate || 1.0));
+            studioAudio.onended = () => { activeCustomAudio = null; guardedDone(); };
+            studioAudio.onerror = () => {
+              activeCustomAudio = null;
+              if (qariAyahs) {
+                playQariSequence(qariAyahs, reqSeq, token, guardedDone, () => {
+                  speakWithBrowserTTS(zikr, reqSeq, token, isTest, onDone);
+                });
+              } else {
+                speakWithBrowserTTS(zikr, reqSeq, token, isTest, onDone);
+              }
+            };
+            if (isTest) {
+              showToast(qariAyahs ? 'Playing Qari Mishary Alafasy (Studio Male)' : 'Playing Authentic Male Arabic Shaykh', 'info');
+            }
+            studioAudio.play().catch(() => {
+              activeCustomAudio = null;
+              if (qariAyahs) {
+                playQariSequence(qariAyahs, reqSeq, token, guardedDone, () => {
+                  speakWithBrowserTTS(zikr, reqSeq, token, isTest, onDone);
+                });
+              } else {
+                speakWithBrowserTTS(zikr, reqSeq, token, isTest, onDone);
+              }
+            });
+            return;
+          } catch (e) {}
+        }
+
+        const wantsQari = state.session.voiceLang === 'ar' && qariAyahs && state.session.selectedVoiceURI === 'qari_alafasy';
 
         if (wantsQari) {
           if (isTest) showToast('Playing Qari Mishary Rashid Alafasy', 'info');
