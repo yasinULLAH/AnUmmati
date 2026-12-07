@@ -1,2 +1,10 @@
 # Auto detect text files and perform LF normalization
 * text=auto
+
+# Binary assets must never be line-ending converted
+*.jks binary
+*.keystore binary
+*.png binary
+*.ico binary
+*.apk binary
+*.exe binary

@@ -1,0 +1,40 @@
+{
+  "name": "noorzikr-pro-desktop",
+  "version": "1.0.0",
+  "private": true,
+  "description": "NoorZikr Pro desktop wrapper (offline, portable)",
+  "main": "main.js",
+  "author": "Yasin Ullah",
+  "license": "MIT",
+  "devDependencies": {
+    "electron": "^33.2.1",
+    "electron-builder": "^25.1.8"
+  },
+  "build": {
+    "appId": "com.noorzikr.pro",
+    "productName": "NoorZikr Pro",
+    "directories": {
+      "output": "release"
+    },
+    "files": [
+      "main.js",
+      "www/**/*"
+    ],
+    "asar": true,
+    "compression": "maximum",
+    "win": {
+      "target": [
+        {
+          "target": "portable",
+          "arch": [
+            "x64"
+          ]
+        }
+      ]
+    },
+    "portable": {
+      "artifactName": "NoorZikr-Pro-Portable.exe",
+      "requestExecutionLevel": "user"
+    }
+  }
+}

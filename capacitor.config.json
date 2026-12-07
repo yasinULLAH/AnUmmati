@@ -1,0 +1,11 @@
+{
+  "appId": "com.noorzikr.pro",
+  "appName": "NoorZikr Pro",
+  "webDir": "dist/www",
+  "android": {
+    "backgroundColor": "#F4F7F5",
+    "allowMixedContent": false,
+    "captureInput": true,
+    "webContentsDebuggingEnabled": false
+  }
+}
