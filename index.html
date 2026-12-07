@@ -4,6 +4,12 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover" />
   <meta name="theme-color" content="#065F46" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+  <meta name="apple-mobile-web-app-title" content="NoorZikr Pro" />
+  <link rel="manifest" href="manifest.json" />
+  <link rel="icon" type="image/x-icon" href="favicon.ico" />
+  <link rel="apple-touch-icon" href="icon-192.png" />
   <title>NoorZikr Pro — Auto-Azkar &amp; Tasbih Companion</title>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -346,7 +352,8 @@
     <!-- Desktop Left Sidebar -->
     <aside class="hidden lg:flex lg:flex-col lg:w-72 lg:fixed lg:inset-y-0 lg:left-0 z-30 border-r" style="background: var(--bg-card); border-color: var(--border);">
       <div class="p-5 flex items-center gap-3 border-b" style="border-color: var(--border);">
-        <div class="w-11 h-11 rounded-2xl hero-gradient flex items-center justify-center text-white shadow-md shrink-0">
+        <img src="icon-96.png" alt="NoorZikr Pro" class="w-11 h-11 rounded-2xl shadow-md shrink-0 object-cover" onerror="this.style.display='none';this.nextElementSibling.style.display='flex';" />
+        <div class="w-11 h-11 rounded-2xl hero-gradient hidden items-center justify-center text-white shadow-md shrink-0">
           <i data-lucide="moon-star" class="w-6 h-6"></i>
         </div>
         <div class="min-w-0">
@@ -405,7 +412,8 @@
       <!-- Sticky Top App Bar -->
       <header class="sticky top-0 z-20 px-4 lg:px-8 py-3 flex items-center justify-between gap-2 border-b" style="background: var(--bg-glass); backdrop-filter: blur(14px); -webkit-backdrop-filter: blur(14px); border-color: var(--border);">
         <div class="flex items-center gap-2.5 lg:hidden min-w-0">
-          <div class="w-9 h-9 rounded-xl hero-gradient flex items-center justify-center text-white shadow-sm shrink-0">
+          <img src="icon-96.png" alt="NoorZikr Pro" class="w-9 h-9 rounded-xl shadow-sm shrink-0 object-cover" onerror="this.style.display='none';this.nextElementSibling.style.display='flex';" />
+          <div class="w-9 h-9 rounded-xl hero-gradient hidden items-center justify-center text-white shadow-sm shrink-0">
             <i data-lucide="moon-star" class="w-5 h-5"></i>
           </div>
           <div class="min-w-0">
@@ -421,6 +429,11 @@
         </div>
 
         <div class="flex items-center gap-1.5 sm:gap-2 shrink-0">
+          <button id="pwaInstallBtn" title="Install NoorZikr Pro as App" class="hidden btn-primary h-9 px-3 rounded-xl flex items-center gap-1.5 text-xs font-semibold">
+            <i data-lucide="download" class="w-4 h-4"></i>
+            <span class="hidden sm:inline">Install App</span>
+          </button>
+
           <button id="wakeLockBtn" title="Keep Screen Awake" class="btn-ghost h-9 px-2.5 rounded-xl flex items-center gap-1.5 text-xs font-medium">
             <i data-lucide="sun" class="w-4 h-4"></i>
             <span class="hidden sm:inline" id="wakeLockLabel">Awake: Off</span>
@@ -929,10 +942,15 @@
 
                 <!-- Voice & Audio Engine -->
                 <div class="space-y-3 pt-2 border-t" style="border-color: var(--border);">
-                  <div class="flex items-center justify-between">
+                  <div class="flex items-center justify-between gap-2">
                     <span class="text-xs font-semibold" style="color: var(--text-secondary);">Voice Language &amp; Engine</span>
-                    <button type="button" id="testVoiceBtn" class="text-xs font-semibold" style="color: var(--accent);">Test Voice</button>
+                    <div class="flex items-center gap-2">
+                      <button type="button" id="openImportVoiceBtn" class="text-xs font-semibold" style="color: var(--text-muted);">Record / Import</button>
+                      <button type="button" id="testVoiceBtn" class="text-xs font-semibold px-2.5 py-1 rounded-lg" style="background: var(--accent-soft); color: var(--accent);">Test Voice</button>
+                    </div>
                   </div>
+
+                  <div id="voiceEngineBadge" class="text-[11px] px-2.5 py-1.5 rounded-xl font-medium" style="background: var(--bg-elevated); color: var(--text-secondary);">Detecting voices...</div>
 
                   <div class="grid grid-cols-3 gap-1.5">
                     <button type="button" data-vlang="ar" class="vlang-chip btn-ghost py-1.5 rounded-lg text-xs font-semibold">Arabic (عربي)</button>
@@ -941,9 +959,9 @@
                   </div>
 
                   <div>
-                    <label for="voiceSelect" class="block text-[11px] mb-1" style="color: var(--text-muted);">Device Voice (or Recorded Voice)</label>
+                    <label for="voiceSelect" class="block text-[11px] mb-1" style="color: var(--text-muted);">Studio / Neural / Recorded Voice</label>
                     <select id="voiceSelect" class="w-full px-3 py-2 rounded-xl text-xs focus:outline-none" style="background: var(--bg-elevated); border: 1px solid var(--border); color: var(--text-primary);"></select>
-                    <div id="voiceSupportNote" class="hidden text-[10px] mt-1 px-2 py-1 rounded-lg" style="background: var(--gold-soft); color: var(--gold);"></div>
+                    <div id="voiceSupportNote" class="hidden text-[10px] mt-1.5 px-2.5 py-1.5 rounded-lg leading-relaxed" style="background: var(--gold-soft); color: var(--gold);"></div>
                   </div>
 
                   <div class="grid grid-cols-2 gap-2">
@@ -1309,17 +1327,22 @@
         </button>
       </div>
       <div class="p-4 rounded-2xl text-center space-y-3" style="background: var(--bg-elevated);">
-        <div id="recStatusText" class="text-sm font-semibold">Press Record and recite this Zikr clearly once</div>
+        <div id="recStatusText" class="text-sm font-semibold">Press Record or import an audio file (MP3, WAV, M4A)</div>
         <div id="recTimer" class="text-2xl font-extrabold tabular-nums" style="color: var(--accent);">00:00</div>
-        <div class="flex items-center justify-center gap-3">
-          <button id="startRecBtn" class="btn-primary px-5 py-2.5 rounded-xl text-sm flex items-center gap-2">
+        <div class="flex flex-wrap items-center justify-center gap-2.5">
+          <button id="startRecBtn" class="btn-primary px-4 py-2.5 rounded-xl text-sm flex items-center gap-2">
             <i data-lucide="mic" class="w-4 h-4"></i>
             <span>Record</span>
           </button>
-          <button id="stopRecBtn" disabled class="btn-ghost px-5 py-2.5 rounded-xl text-sm font-bold flex items-center gap-2 opacity-50">
+          <button id="stopRecBtn" disabled class="btn-ghost px-4 py-2.5 rounded-xl text-sm font-bold flex items-center gap-2 opacity-50">
             <i data-lucide="square" class="w-4 h-4"></i>
             <span>Stop</span>
           </button>
+          <button type="button" id="importAudioBtn" class="btn-ghost px-4 py-2.5 rounded-xl text-sm font-semibold flex items-center gap-2">
+            <i data-lucide="upload" class="w-4 h-4"></i>
+            <span>Import Audio</span>
+          </button>
+          <input id="importAudioFileInput" type="file" accept="audio/*" class="hidden" />
         </div>
       </div>
       <div id="recPreviewBox" class="hidden space-y-2">
@@ -2026,7 +2049,7 @@
           mode: 'both',
           speedPreset: 'normal',
           targetRpm: 30,
-          paceSync: 'strict',
+          paceSync: 'voice',
           rate: 1.0,
           pitch: 1.0,
           gapSec: 0.6,
@@ -2188,11 +2211,67 @@
       /* =====================================================================
          4. SPEECH SYNTHESIS (TTS) + CUSTOM RECORDED AUDIO ENGINE
          ===================================================================== */
+      const QURAN_AUDIO_BASE = 'https://cdn.islamic.network/quran/audio/128/ar.alafasy/';
+      const QURAN_AUDIO_MAP = {
+        ayat_kursi: [262],
+        surah_ikhlas: [6222, 6223, 6224, 6225],
+        surah_falaq: [6226, 6227, 6228, 6229, 6230],
+        surah_nas: [6231, 6232, 6233, 6234, 6235, 6236]
+      };
+
       let availableVoices = [];
       let activeCustomAudio = null;
+      let speechRequestSeq = 0;
+      let speechDispatchTimer = null;
+      let speechKeepAliveTimer = null;
+
+      function scoreVoice(voice, langPrefix) {
+        const lang = (voice.lang || '').toLowerCase();
+        const name = (voice.name || '').toLowerCase();
+        let score = 0;
+        if (lang.startsWith(langPrefix)) score += 1000;
+        if (langPrefix === 'ar') {
+          if (lang === 'ar-sa') score += 120;
+          else if (lang === 'ar-eg' || lang === 'ar-ae') score += 90;
+        } else if (langPrefix === 'ur') {
+          if (lang === 'ur-pk') score += 120;
+          else if (lang === 'ur-in') score += 90;
+        } else if (langPrefix === 'en') {
+          if (lang === 'en-us' || lang === 'en-gb') score += 100;
+        }
+        if (name.includes('natural') || name.includes('neural')) score += 300;
+        if (name.includes('online')) score += 180;
+        if (name.includes('google') || name.includes('siri') || name.includes('premium') || name.includes('enhanced')) score += 150;
+        if (/(hamed|zariyah|salma|shakir|maged|tarik|laila|naayf|zeina|uzma|asad|aria|jenny|guy)/.test(name)) score += 110;
+        if (name.includes('espeak')) score -= 200;
+        if (!voice.localService) score += 20;
+        return score;
+      }
+
+      function getSortedVoicesForLang(langPrefix) {
+        return availableVoices
+          .filter(v => (v.lang || '').toLowerCase().startsWith(langPrefix))
+          .slice()
+          .sort((a, b) => scoreVoice(b, langPrefix) - scoreVoice(a, langPrefix));
+      }
+
+      function isNaturalVoice(voice) {
+        const n = (voice && voice.name ? voice.name : '').toLowerCase();
+        return n.includes('natural') || n.includes('neural') || n.includes('online') || n.includes('google') || n.includes('premium');
+      }
+
+      function cleanArabicForTTS(text) {
+        return String(text || '')
+          .replace(/[\u06D6-\u06ED]/g, ' ')
+          .replace(/\s+/g, ' ')
+          .trim();
+      }
 
       function loadVoices() {
-        if (!('speechSynthesis' in window)) return;
+        if (!('speechSynthesis' in window)) {
+          populateVoiceSelect();
+          return;
+        }
         availableVoices = window.speechSynthesis.getVoices() || [];
         populateVoiceSelect();
       }
@@ -2200,6 +2279,8 @@
       if ('speechSynthesis' in window) {
         loadVoices();
         window.speechSynthesis.onvoiceschanged = loadVoices;
+        setTimeout(() => { if (!availableVoices.length) loadVoices(); }, 300);
+        setTimeout(() => { if (!availableVoices.length) loadVoices(); }, 1200);
       }
 
       function populateVoiceSelect() {
@@ -2207,21 +2288,29 @@
         if (!sel) return;
         const zikr = getZikrById(state.session.zikrId);
         const hasRec = Boolean(state.recordings[zikr.id]);
+        const hasQari = Boolean(QURAN_AUDIO_MAP[zikr.id]);
         const langPrefix = state.session.voiceLang;
 
         let html = '';
         if (hasRec) {
-          html += `<option value="recorded">★ My Recorded Voice (${escapeHtml(zikr.name)})</option>`;
+          html += `<option value="recorded">★ My Recorded / Imported Voice (${escapeHtml(zikr.name)})</option>`;
+        }
+        if (hasQari && langPrefix === 'ar') {
+          html += `<option value="qari_alafasy">★ Qari Mishary Alafasy (Studio Quran)</option>`;
         }
         html += `<option value="auto">Auto Best (${langPrefix.toUpperCase()})</option>`;
 
-        const matching = availableVoices.filter(v => (v.lang || '').toLowerCase().startsWith(langPrefix));
-        const others = availableVoices.filter(v => !(v.lang || '').toLowerCase().startsWith(langPrefix));
+        const matching = getSortedVoicesForLang(langPrefix);
+        const others = availableVoices
+          .filter(v => !(v.lang || '').toLowerCase().startsWith(langPrefix))
+          .slice()
+          .sort((a, b) => scoreVoice(b, 'en') - scoreVoice(a, 'en'));
 
         if (matching.length) {
           html += `<optgroup label="Recommended (${langPrefix.toUpperCase()})">`;
           matching.forEach(v => {
-            html += `<option value="${escapeHtml(v.voiceURI)}">${escapeHtml(v.name)} (${escapeHtml(v.lang)})</option>`;
+            const badge = isNaturalVoice(v) ? '★ ' : '';
+            html += `<option value="${escapeHtml(v.voiceURI)}">${badge}${escapeHtml(v.name)} (${escapeHtml(v.lang)})</option>`;
           });
           html += `</optgroup>`;
         }
@@ -2234,32 +2323,62 @@
         }
         sel.innerHTML = html;
 
-        const noteEl = document.getElementById('voiceSupportNote');
-        if (noteEl) {
-          if (!hasRec && !matching.length && (langPrefix === 'ar' || langPrefix === 'ur')) {
-            noteEl.textContent = `Tip: Your browser has no built-in ${langPrefix.toUpperCase()} TTS voice installed. Use "My Voice" to record your own recitation, or enjoy Exact Speed rhythmic mode!`;
-            noteEl.classList.remove('hidden');
-          } else {
-            noteEl.classList.add('hidden');
-          }
-        }
-
         if (hasRec && state.session.selectedVoiceURI === 'recorded') {
           sel.value = 'recorded';
+        } else if (hasQari && langPrefix === 'ar' && state.session.selectedVoiceURI === 'qari_alafasy') {
+          sel.value = 'qari_alafasy';
         } else if (Array.from(sel.options).some(o => o.value === state.session.selectedVoiceURI)) {
           sel.value = state.session.selectedVoiceURI;
         } else {
           sel.value = hasRec ? 'recorded' : 'auto';
           state.session.selectedVoiceURI = sel.value;
         }
+
+        const badgeEl = document.getElementById('voiceEngineBadge');
+        const noteEl = document.getElementById('voiceSupportNote');
+        const bestMatch = matching[0] || null;
+        if (badgeEl) {
+          if (sel.value === 'recorded' && hasRec) {
+            badgeEl.textContent = `Active Engine: My Recorded / Imported Audio (${zikr.name})`;
+          } else if (sel.value === 'qari_alafasy' || (sel.value === 'auto' && hasQari && langPrefix === 'ar')) {
+            badgeEl.textContent = 'Active Engine: Qari Mishary Rashid Alafasy (Studio Quran Audio)';
+          } else if (bestMatch) {
+            badgeEl.textContent = `Active Engine: ${bestMatch.name} (${bestMatch.lang})`;
+          } else if (availableVoices.length) {
+            badgeEl.textContent = `Active Engine: Phonetic Transliteration Fallback (${availableVoices[0].name})`;
+          } else {
+            badgeEl.textContent = 'Active Engine: Synthesized Tasbih Chime / Record Your Voice';
+          }
+        }
+
+        if (noteEl) {
+          if (!hasRec && !matching.length && (langPrefix === 'ar' || langPrefix === 'ur')) {
+            const qariHint = hasQari ? ' Qari Mishary Alafasy plays for Quranic Azkar when online or cached.' : '';
+            noteEl.textContent = `No native ${langPrefix.toUpperCase()} TTS voice is installed in this browser, so NoorZikr uses Phonetic Transliteration fallback.${qariHint} For studio Neural Arabic voices on Windows/Android, open in Microsoft Edge (Hamed/Zariyah Natural) or click "Record / Import" above.`;
+            noteEl.classList.remove('hidden');
+          } else {
+            noteEl.classList.add('hidden');
+          }
+        }
       }
 
       function stopAllSpeechAndAudio() {
+        speechRequestSeq += 1;
+        clearTimeout(speechDispatchTimer);
+        clearInterval(speechKeepAliveTimer);
+        speechDispatchTimer = null;
+        speechKeepAliveTimer = null;
         if ('speechSynthesis' in window) {
-          try { window.speechSynthesis.cancel(); } catch (e) {}
+          try {
+            if (window.speechSynthesis.speaking || window.speechSynthesis.pending) {
+              window.speechSynthesis.cancel();
+            }
+          } catch (e) {}
         }
         if (activeCustomAudio) {
           try {
+            activeCustomAudio.onended = null;
+            activeCustomAudio.onerror = null;
             activeCustomAudio.pause();
             activeCustomAudio.currentTime = 0;
           } catch (e) {}
@@ -2267,14 +2386,164 @@
         }
       }
 
-      function speakZikrOnce(zikr, token, onDone) {
+      function playQariSequence(ayahNumbers, reqSeq, token, onDone, onFail) {
+        let index = 0;
+        const playNext = () => {
+          if (reqSeq !== speechRequestSeq) return;
+          if (token !== null && token !== state.session.runToken) return;
+          if (index >= ayahNumbers.length) {
+            activeCustomAudio = null;
+            onDone();
+            return;
+          }
+          const ayahNum = ayahNumbers[index];
+          index += 1;
+          const audio = new Audio(`${QURAN_AUDIO_BASE}${ayahNum}.mp3`);
+          activeCustomAudio = audio;
+          audio.playbackRate = Math.min(1.5, Math.max(0.75, state.session.rate || 1.0));
+          audio.onended = () => playNext();
+          audio.onerror = () => {
+            activeCustomAudio = null;
+            onFail();
+          };
+          audio.play().catch(() => {
+            activeCustomAudio = null;
+            onFail();
+          });
+        };
+        playNext();
+      }
+
+      function speakWithBrowserTTS(zikr, reqSeq, token, isTest, onDone) {
         const guardedDone = () => {
+          clearInterval(speechKeepAliveTimer);
+          speechKeepAliveTimer = null;
+          if (reqSeq !== speechRequestSeq) return;
+          if (token !== null && token !== state.session.runToken) return;
+          if (onDone) onDone();
+        };
+
+        if (!('speechSynthesis' in window)) {
+          if (isTest) showToast('Speech synthesis unavailable — playing Tasbih chime instead.', 'info');
+          playBeadSound(true);
+          const fallbackMs = Math.max(400, Math.round(1100 / Math.max(0.5, state.session.rate)));
+          state.session.timerId = setTimeout(guardedDone, fallbackMs);
+          return;
+        }
+
+        const lang = state.session.voiceLang;
+        if (!availableVoices.length) {
+          availableVoices = window.speechSynthesis.getVoices() || [];
+        }
+
+        let chosenVoice = null;
+        if (state.session.selectedVoiceURI !== 'auto' && state.session.selectedVoiceURI !== 'qari_alafasy' && state.session.selectedVoiceURI !== 'recorded') {
+          chosenVoice = availableVoices.find(v => v.voiceURI === state.session.selectedVoiceURI) || null;
+        }
+        if (!chosenVoice) {
+          const sorted = getSortedVoicesForLang(lang);
+          chosenVoice = sorted[0] || null;
+        }
+
+        let textToSpeak = '';
+        let targetLang = 'en-US';
+        let rateToUse = Math.min(2.2, Math.max(0.55, state.session.rate || 1.0));
+        let usingPhoneticFallback = false;
+
+        if (chosenVoice) {
+          targetLang = chosenVoice.lang || (lang === 'ar' ? 'ar-SA' : (lang === 'ur' ? 'ur-PK' : 'en-US'));
+          if (lang === 'ur' && zikr.urdu) textToSpeak = zikr.urdu;
+          else if (lang === 'en') textToSpeak = zikr.translit || zikr.english || zikr.name;
+          else textToSpeak = cleanArabicForTTS(zikr.arabic);
+        } else if (lang === 'ar' || lang === 'ur') {
+          usingPhoneticFallback = true;
+          const englishVoices = getSortedVoicesForLang('en');
+          chosenVoice = englishVoices[0] || availableVoices[0] || null;
+          targetLang = chosenVoice ? chosenVoice.lang : 'en-US';
+          textToSpeak = (lang === 'ur' && zikr.translit) ? zikr.translit : (zikr.translit || zikr.english || zikr.name);
+          rateToUse = Math.min(1.6, Math.max(0.65, rateToUse * 0.92));
+        } else {
+          targetLang = 'en-US';
+          textToSpeak = zikr.translit || zikr.english || zikr.name;
+        }
+
+        if (isTest) {
+          if (usingPhoneticFallback) {
+            showToast(`No ${lang.toUpperCase()} system voice found — speaking phonetic pronunciation`, 'info');
+          } else if (chosenVoice) {
+            showToast(`Speaking with ${chosenVoice.name}`, 'info');
+          }
+        }
+
+        const wasBusy = window.speechSynthesis.speaking || window.speechSynthesis.pending;
+        if (wasBusy) {
+          try { window.speechSynthesis.cancel(); } catch (e) {}
+        }
+
+        const dispatchSpeak = () => {
+          if (reqSeq !== speechRequestSeq) return;
+          if (token !== null && token !== state.session.runToken) return;
+
+          const utter = new SpeechSynthesisUtterance(textToSpeak);
+          utter.rate = rateToUse;
+          utter.pitch = state.session.pitch || 1.0;
+          utter.volume = 1.0;
+          if (chosenVoice) utter.voice = chosenVoice;
+          utter.lang = targetLang;
+
+          let finished = false;
+          const finishOnce = () => {
+            if (finished) return;
+            finished = true;
+            clearTimeout(safetyTimer);
+            guardedDone();
+          };
+
+          const maxMs = Math.max(4000, Math.round((textToSpeak.length * 160) / rateToUse) + 3000);
+          const safetyTimer = setTimeout(finishOnce, maxMs);
+
+          utter.onend = finishOnce;
+          utter.onerror = finishOnce;
+
+          try {
+            if (window.speechSynthesis.paused) window.speechSynthesis.resume();
+            window.speechSynthesis.speak(utter);
+            clearInterval(speechKeepAliveTimer);
+            speechKeepAliveTimer = setInterval(() => {
+              if (!window.speechSynthesis.speaking) {
+                clearInterval(speechKeepAliveTimer);
+                speechKeepAliveTimer = null;
+                return;
+              }
+              if (window.speechSynthesis.paused) {
+                window.speechSynthesis.resume();
+              }
+            }, 4000);
+          } catch (e) {
+            finishOnce();
+          }
+        };
+
+        if (wasBusy) {
+          speechDispatchTimer = setTimeout(dispatchSpeak, 65);
+        } else {
+          dispatchSpeak();
+        }
+      }
+
+      function speakZikrOnce(zikr, token, onDone) {
+        const isTest = token === null;
+        stopAllSpeechAndAudio();
+        const reqSeq = speechRequestSeq;
+
+        const guardedDone = () => {
+          if (reqSeq !== speechRequestSeq) return;
           if (token !== null && token !== state.session.runToken) return;
           if (onDone) onDone();
         };
 
         if (state.muted) {
-          const fallbackMs = Math.max(350, Math.round(900 / state.session.rate));
+          const fallbackMs = Math.max(350, Math.round(900 / Math.max(0.5, state.session.rate)));
           state.session.timerId = setTimeout(guardedDone, fallbackMs);
           return;
         }
@@ -2283,58 +2552,34 @@
           try {
             const audio = new Audio(state.recordings[zikr.id]);
             activeCustomAudio = audio;
-            audio.playbackRate = Math.min(2.0, Math.max(0.6, state.session.rate));
+            audio.playbackRate = Math.min(2.0, Math.max(0.6, state.session.rate || 1.0));
             audio.onended = () => { activeCustomAudio = null; guardedDone(); };
-            audio.onerror = () => { activeCustomAudio = null; guardedDone(); };
-            audio.play().catch(() => { activeCustomAudio = null; guardedDone(); });
+            audio.onerror = () => {
+              activeCustomAudio = null;
+              speakWithBrowserTTS(zikr, reqSeq, token, isTest, onDone);
+            };
+            if (isTest) showToast(`Playing your saved audio for ${zikr.name}`, 'info');
+            audio.play().catch(() => {
+              activeCustomAudio = null;
+              speakWithBrowserTTS(zikr, reqSeq, token, isTest, onDone);
+            });
             return;
           } catch (e) {}
         }
 
-        if (!('speechSynthesis' in window)) {
-          const fallbackMs = Math.max(400, Math.round(1100 / state.session.rate));
-          state.session.timerId = setTimeout(guardedDone, fallbackMs);
+        const qariAyahs = QURAN_AUDIO_MAP[zikr.id];
+        const wantsQari = state.session.voiceLang === 'ar' && qariAyahs &&
+          (state.session.selectedVoiceURI === 'qari_alafasy' || state.session.selectedVoiceURI === 'auto');
+
+        if (wantsQari) {
+          if (isTest) showToast('Playing Qari Mishary Rashid Alafasy', 'info');
+          playQariSequence(qariAyahs, reqSeq, token, guardedDone, () => {
+            speakWithBrowserTTS(zikr, reqSeq, token, isTest, onDone);
+          });
           return;
         }
 
-        const lang = state.session.voiceLang;
-        let textToSpeak = zikr.arabic;
-        if (lang === 'ur' && zikr.urdu) textToSpeak = zikr.urdu;
-        else if (lang === 'en') textToSpeak = zikr.translit || zikr.english || zikr.name;
-
-        try { window.speechSynthesis.cancel(); } catch (e) {}
-        const utter = new SpeechSynthesisUtterance(textToSpeak);
-        utter.rate = state.session.rate;
-        utter.pitch = state.session.pitch || 1.0;
-
-        let chosenVoice = null;
-        if (state.session.selectedVoiceURI !== 'auto') {
-          chosenVoice = availableVoices.find(v => v.voiceURI === state.session.selectedVoiceURI);
-        }
-        if (!chosenVoice) {
-          chosenVoice = availableVoices.find(v => (v.lang || '').toLowerCase().startsWith(lang));
-        }
-        if (chosenVoice) {
-          utter.voice = chosenVoice;
-          utter.lang = chosenVoice.lang;
-        } else {
-          utter.lang = lang === 'ar' ? 'ar-SA' : (lang === 'ur' ? 'ur-PK' : 'en-US');
-        }
-
-        let finished = false;
-        const finishOnce = () => {
-          if (finished) return;
-          finished = true;
-          clearTimeout(safetyTimer);
-          guardedDone();
-        };
-
-        const maxMs = Math.max(3500, Math.round((textToSpeak.length * 140) / state.session.rate) + 2500);
-        const safetyTimer = setTimeout(finishOnce, maxMs);
-
-        utter.onend = finishOnce;
-        utter.onerror = finishOnce;
-        window.speechSynthesis.speak(utter);
+        speakWithBrowserTTS(zikr, reqSeq, token, isTest, onDone);
       }
 
       /* =====================================================================
@@ -2842,7 +3087,7 @@
           state.session.targetRpm = 30;
           state.session.rate = 1.0;
           state.session.gapSec = 0.6;
-          state.session.paceSync = 'strict';
+          state.session.paceSync = 'voice';
         } else if (preset === 'fast') {
           state.session.targetRpm = 60;
           state.session.rate = 1.6;
@@ -4046,10 +4291,20 @@
 
         document.getElementById('voiceSelect').addEventListener('change', (e) => {
           state.session.selectedVoiceURI = e.target.value;
+          populateVoiceSelect();
+        });
+
+        document.getElementById('openImportVoiceBtn').addEventListener('click', () => {
+          openVoiceRecorderModal(state.session.zikrId);
         });
 
         document.getElementById('testVoiceBtn').addEventListener('click', () => {
           ensureAudioCtx();
+          if (state.muted) {
+            state.muted = false;
+            document.getElementById('globalMuteBtn').innerHTML = `<i data-lucide="volume-2" class="w-4 h-4"></i>`;
+            lucide.createIcons();
+          }
           speakZikrOnce(getZikrById(state.session.zikrId), null, () => {});
         });
 
@@ -4181,6 +4436,27 @@
         // Voice Recorder Modal
         document.getElementById('startRecBtn').addEventListener('click', startVoiceRecording);
         document.getElementById('stopRecBtn').addEventListener('click', stopVoiceRecording);
+        document.getElementById('importAudioBtn').addEventListener('click', () => {
+          document.getElementById('importAudioFileInput').click();
+        });
+        document.getElementById('importAudioFileInput').addEventListener('change', (e) => {
+          const file = e.target.files && e.target.files[0];
+          if (!file) return;
+          if (file.size > 10 * 1024 * 1024) {
+            showToast('Audio file too large (max 10 MB).', 'error');
+            e.target.value = '';
+            return;
+          }
+          const reader = new FileReader();
+          reader.onloadend = () => {
+            pendingRecDataUrl = reader.result;
+            document.getElementById('recAudioPreview').src = pendingRecDataUrl;
+            document.getElementById('recPreviewBox').classList.remove('hidden');
+            document.getElementById('recStatusText').textContent = `Imported "${file.name}". Preview or save below.`;
+          };
+          reader.readAsDataURL(file);
+          e.target.value = '';
+        });
         document.getElementById('useRecBtn').addEventListener('click', () => {
           if (pendingRecDataUrl && recTargetZikrId) {
             state.recordings[recTargetZikrId] = pendingRecDataUrl;
@@ -4448,10 +4724,36 @@
         updateAllStatsUI();
         initEventListeners();
         lucide.createIcons();
+
+        let deferredInstallPrompt = null;
+        const installBtn = document.getElementById('pwaInstallBtn');
+        window.addEventListener('beforeinstallprompt', (e) => {
+          e.preventDefault();
+          deferredInstallPrompt = e;
+          if (installBtn) installBtn.classList.remove('hidden');
+        });
+        if (installBtn) {
+          installBtn.addEventListener('click', async () => {
+            if (!deferredInstallPrompt) return;
+            deferredInstallPrompt.prompt();
+            const choice = await deferredInstallPrompt.userChoice;
+            deferredInstallPrompt = null;
+            installBtn.classList.add('hidden');
+            if (choice && choice.outcome === 'accepted') {
+              showToast('Installing NoorZikr Pro as an app...', 'success');
+            }
+          });
+        }
+        window.addEventListener('appinstalled', () => {
+          deferredInstallPrompt = null;
+          if (installBtn) installBtn.classList.add('hidden');
+          showToast('NoorZikr Pro installed! Works offline.', 'success');
+        });
       }
 
       window.addEventListener('DOMContentLoaded', init);
     })();
   </script>
+  <script type="module" src="./pwa-register.js"></script>
 </body>
 </html>
