@@ -1,9 +1,24 @@
 name: Build APK & Portable EXE
 
+# Every push to main (that touches the app) builds a brand-new version, signs
+# the APK, packages the portable Windows EXE and publishes a GitHub Release.
+# Documentation-only changes do not trigger a build.
 on:
   push:
     branches: [main]
+    paths-ignore:
+      - '**.md'
   workflow_dispatch:
+    inputs:
+      bump:
+        description: 'Version bump (patch = bugfix build, minor = new features, major = big release)'
+        required: true
+        default: patch
+        type: choice
+        options:
+          - patch
+          - minor
+          - major
 
 permissions:
   contents: write
@@ -13,8 +28,11 @@ concurrency:
   cancel-in-progress: false
 
 jobs:
+  # ---------------------------------------------------------------------------
+  # 1. Bump the version, stamp it everywhere, commit it and create the tag.
+  # ---------------------------------------------------------------------------
   prepare:
-    name: Bump version & release notes
+    name: Bump version & create tag
     if: github.ref == 'refs/heads/main'
     runs-on: ubuntu-latest
     outputs:
@@ -33,22 +51,15 @@ jobs:
 
       - name: Bump version
         id: version
+        env:
+          BUMP_TYPE: ${{ github.event.inputs.bump || 'patch' }}
         run: |
           set -euo pipefail
-          node scripts/bump-version.mjs patch
+          node scripts/bump-version.mjs "$BUMP_TYPE"
           VERSION="$(node -p "require('./package.json').version")"
           echo "version=$VERSION" >> "$GITHUB_OUTPUT"
           echo "tag=v$VERSION" >> "$GITHUB_OUTPUT"
-          echo "Building NoorZikr Pro v$VERSION"
-
-      - name: Generate release notes
-        env:
-          VERSION: ${{ steps.version.outputs.version }}
-        run: |
-          set -euo pipefail
-          PREVIOUS_TAG="$(git tag --sort=-v:refname | head -n 1 || true)"
-          echo "Previous tag: ${PREVIOUS_TAG:-none}"
-          node scripts/release-notes.mjs "$PREVIOUS_TAG"
+          echo "Building NoorZikr Pro v$VERSION ($BUMP_TYPE)"
 
       - name: Commit version bump and create tag
         env:
@@ -57,28 +68,51 @@ jobs:
           set -euo pipefail
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add package.json electron/package.json
+          git add package.json electron/package.json version.json sw.js
           git commit -m "chore(release): v$VERSION [skip ci]"
           git tag "v$VERSION"
-          git push origin "HEAD:${GITHUB_REF_NAME}"
+
+          # Push the commit, retrying with a rebase in case main moved while the
+          # build was being prepared.
+          for attempt in 1 2 3; do
+            if git push origin "HEAD:${GITHUB_REF_NAME}"; then
+              break
+            fi
+            echo "Push failed (attempt $attempt); rebasing and retrying..."
+            git pull --rebase origin "${GITHUB_REF_NAME}"
+            sleep 3
+            if [ "$attempt" = "3" ]; then
+              echo "Could not push version bump after 3 attempts."
+              exit 1
+            fi
+          done
+
           git push origin "v$VERSION"
 
-      - name: Upload release notes
-        uses: actions/upload-artifact@v4
-        with:
-          name: release-notes
-          path: release-notes.md
-          retention-days: 7
+      - name: Summary
+        run: |
+          {
+            echo "### NoorZikr Pro v${{ steps.version.outputs.version }}"
+            echo ""
+            echo "- Tag: \`${{ steps.version.outputs.tag }}\`"
+            echo "- Android versionCode: \`${{ github.run_number }}\`"
+            echo "- Commit: \`${{ github.sha }}\`"
+          } >> "$GITHUB_STEP_SUMMARY"
 
+  # ---------------------------------------------------------------------------
+  # 2. Android: build one fully offline bundle, wrap it with Capacitor, sign it.
+  # ---------------------------------------------------------------------------
   android:
     name: Build signed APK
     needs: prepare
     runs-on: ubuntu-latest
+    timeout-minutes: 40
     steps:
-      - name: Checkout
+      - name: Checkout release tag
         uses: actions/checkout@v4
         with:
-          ref: main
+          ref: ${{ needs.prepare.outputs.tag }}
+          fetch-depth: 1
 
       - name: Setup Node.js
         uses: actions/setup-node@v4
@@ -98,11 +132,17 @@ jobs:
       - name: Build offline web bundle
         run: node scripts/build-www.mjs
 
-      - name: Create Android project
+      - name: Sync Android project
         run: |
           set -euo pipefail
-          npx cap add android
-          npx cap sync android
+          if [ -f android/gradlew ]; then
+            echo "Using the Android project committed in this repository."
+            npx cap sync android
+          else
+            echo "No Android project found - generating a fresh one."
+            npx cap add android
+            npx cap sync android
+          fi
 
       - name: Patch Android project (version, fullscreen, permissions)
         env:
@@ -124,6 +164,7 @@ jobs:
           BUILD_TOOLS="$(ls -d "$ANDROID_HOME"/build-tools/* | sort -V | tail -n 1)"
           UNSIGNED="android/app/build/outputs/apk/release/app-release-unsigned.apk"
           test -f "$UNSIGNED"
+
           "$BUILD_TOOLS/zipalign" -f -p 4 "$UNSIGNED" NoorZikr-Pro-aligned.apk
           "$BUILD_TOOLS/apksigner" sign \
             --ks signing/noorzikr-release.jks \
@@ -133,25 +174,35 @@ jobs:
             --out NoorZikr-Pro.apk \
             NoorZikr-Pro-aligned.apk
           "$BUILD_TOOLS/apksigner" verify --print-certs NoorZikr-Pro.apk | head -n 4
+
+          sha256sum NoorZikr-Pro.apk > NoorZikr-Pro.apk.sha256
           echo "Signed APK for v$VERSION"
           ls -lh NoorZikr-Pro.apk
+          cat NoorZikr-Pro.apk.sha256
 
       - name: Upload APK
         uses: actions/upload-artifact@v4
         with:
           name: NoorZikr-Pro-APK
-          path: NoorZikr-Pro.apk
+          path: |
+            NoorZikr-Pro.apk
+            NoorZikr-Pro.apk.sha256
           retention-days: 14
 
+  # ---------------------------------------------------------------------------
+  # 3. Windows: package the same offline bundle as a single portable EXE.
+  # ---------------------------------------------------------------------------
   windows:
     name: Build portable EXE
     needs: prepare
     runs-on: windows-latest
+    timeout-minutes: 40
     steps:
-      - name: Checkout
+      - name: Checkout release tag
         uses: actions/checkout@v4
         with:
-          ref: main
+          ref: ${{ needs.prepare.outputs.tag }}
+          fetch-depth: 1
 
       - name: Setup Node.js
         uses: actions/setup-node@v4
@@ -178,25 +229,36 @@ jobs:
       - name: Verify EXE
         shell: bash
         run: |
-          if [ ! -f "electron/release/NoorZikr-Pro-Portable.exe" ]; then
-            echo "Portable EXE was not produced"
-            ls -R electron/release
-            exit 1
-          fi
+          set -euo pipefail
+          test -f "electron/release/NoorZikr-Pro-Portable.exe"
           ls -lh electron/release/NoorZikr-Pro-Portable.exe
+          cd electron/release
+          sha256sum NoorZikr-Pro-Portable.exe > NoorZikr-Pro-Portable.exe.sha256
+          cat NoorZikr-Pro-Portable.exe.sha256
 
       - name: Upload EXE
         uses: actions/upload-artifact@v4
         with:
           name: NoorZikr-Pro-EXE
-          path: electron/release/NoorZikr-Pro-Portable.exe
+          path: |
+            electron/release/NoorZikr-Pro-Portable.exe
+            electron/release/NoorZikr-Pro-Portable.exe.sha256
           retention-days: 14
 
+  # ---------------------------------------------------------------------------
+  # 4. Publish the release with both files, checksums and full release notes.
+  # ---------------------------------------------------------------------------
   release:
     name: Publish GitHub Release
     needs: [prepare, android, windows]
     runs-on: ubuntu-latest
     steps:
+      - name: Checkout release tag
+        uses: actions/checkout@v4
+        with:
+          ref: ${{ needs.prepare.outputs.tag }}
+          fetch-depth: 0
+
       - name: Download build artifacts
         uses: actions/download-artifact@v4
         with:
@@ -207,17 +269,33 @@ jobs:
           set -euo pipefail
           cp artifacts/NoorZikr-Pro-APK/NoorZikr-Pro.apk .
           cp artifacts/NoorZikr-Pro-EXE/NoorZikr-Pro-Portable.exe .
+          cat artifacts/NoorZikr-Pro-APK/NoorZikr-Pro.apk.sha256 > checksums.txt
+          cat artifacts/NoorZikr-Pro-EXE/NoorZikr-Pro-Portable.exe.sha256 >> checksums.txt
           ls -lh NoorZikr-Pro.apk NoorZikr-Pro-Portable.exe
+          cat checksums.txt
+
+      - name: Generate release notes
+        env:
+          VERSION: ${{ needs.prepare.outputs.version }}
+          RELEASE_TAG: ${{ needs.prepare.outputs.tag }}
+        run: |
+          set -euo pipefail
+          PREVIOUS_TAG="$(git tag --sort=-v:refname | grep -vx "$RELEASE_TAG" | head -n 1 || true)"
+          echo "Previous tag: ${PREVIOUS_TAG:-none}"
+          node scripts/release-notes.mjs "$PREVIOUS_TAG"
 
       - name: Publish release
         uses: softprops/action-gh-release@v2
         with:
           tag_name: ${{ needs.prepare.outputs.tag }}
           name: NoorZikr Pro ${{ needs.prepare.outputs.tag }}
-          body_path: artifacts/release-notes/release-notes.md
+          body_path: release-notes.md
           files: |
             NoorZikr-Pro.apk
             NoorZikr-Pro-Portable.exe
+            checksums.txt
           draft: false
           prerelease: false
           make_latest: true
+          fail_on_unmatched_files: true
+          generate_release_notes: false

@@ -7,7 +7,7 @@
  * once, stores it under dist/www/vendor/, and rewrites the HTML so the packaged
  * APK / EXE never needs a network connection.
  */
-import { mkdir, writeFile, readFile, rm, stat, copyFile, access, readdir } from 'node:fs/promises';
+import { mkdir, writeFile, readFile, rm, stat, copyFile, cp, access, readdir } from 'node:fs/promises';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 
@@ -164,6 +164,20 @@ async function main() {
     }
   }
 
+  // 3b. Bundled recitations ------------------------------------------------
+  // The studio can play a bundled male Arabic recitation for every built-in
+  // Zikr, so the APK/EXE keeps a natural voice even with no TTS engine and no
+  // internet. index.html requests them as ./audio/ar/<zikr-id>.mp3.
+  const audioSource = path.join(root, 'audio');
+  try {
+    await access(path.join(audioSource, 'ar'));
+    await cp(audioSource, path.join(outDir, 'audio'), { recursive: true });
+    const audioFiles = await readdir(path.join(outDir, 'audio', 'ar'));
+    console.log(`  + audio/ar (${audioFiles.length} offline recitations)`);
+  } catch {
+    console.warn('  ! audio/ar not found; the app will use device TTS voices only');
+  }
+
   // 4. Rewrite index.html --------------------------------------------------
   let html = await readFile(indexPath, 'utf8');
 
@@ -220,6 +234,14 @@ async function main() {
   }
   for (const fontFile of await readdir(fontDir)) {
     total += await fileSize(path.join(fontDir, fontFile));
+  }
+  const audioDir = path.join(outDir, 'audio', 'ar');
+  try {
+    for (const audioFile of await readdir(audioDir)) {
+      total += await fileSize(path.join(audioDir, audioFile));
+    }
+  } catch {
+    // Bundled recitations are optional.
   }
   console.log(`Offline bundle ready in dist/www (${(total / 1024 / 1024).toFixed(1)} MB of core assets)`);
 }
