@@ -1,0 +1,77 @@
+name: Auto Azkar Morning & Evening
+
+on:
+  schedule:
+    - cron: '0 1 * * *'
+    - cron: '30 12 * * *'
+  workflow_dispatch:
+    inputs:
+      session:
+        description: Session to run (auto detects Morning or Evening in PKT)
+        required: false
+        default: auto
+        type: choice
+        options:
+          - auto
+          - morning
+          - evening
+          - both
+
+permissions:
+  contents: write
+
+concurrency:
+  group: auto-azkar-logs
+  cancel-in-progress: false
+
+jobs:
+  run-azkar:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout main repository
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+
+      - name: Stage Azkar core and runner
+        shell: bash
+        run: |
+          mkdir -p "$RUNNER_TEMP/azkar-runner"
+          cp index.html "$RUNNER_TEMP/azkar-runner/index.html"
+          cp .github/scripts/run-azkar.mjs "$RUNNER_TEMP/azkar-runner/run-azkar.mjs"
+
+      - name: Switch to online-only azkar-logs branch
+        shell: bash
+        run: |
+          if git ls-remote --exit-code --heads origin azkar-logs >/dev/null 2>&1; then
+            git fetch origin azkar-logs
+            git checkout -B azkar-logs origin/azkar-logs
+          else
+            git checkout --orphan azkar-logs
+            git rm -rf . >/dev/null 2>&1 || true
+            git clean -fdx
+          fi
+
+      - name: Perform all Azkar and update logs
+        shell: bash
+        run: |
+          node "$RUNNER_TEMP/azkar-runner/run-azkar.mjs" \
+            "$RUNNER_TEMP/azkar-runner/index.html" \
+            "." \
+            "${{ inputs.session || 'auto' }}" \
+            "${{ github.event_name }}"
+
+      - name: Commit and push logs to azkar-logs branch
+        shell: bash
+        run: |
+          git config user.name "Yasin Ullah"
+          git config user.email "115789093+yasinULLAH@users.noreply.github.com"
+          git add -A
+          if ! git diff --cached --quiet; then
+            PKT_DATE=$(TZ='Asia/Karachi' date '+%Y-%m-%d %H:%M PKT')
+            git commit -m "Azkar log update ($PKT_DATE)"
+            git push origin azkar-logs
+          fi
