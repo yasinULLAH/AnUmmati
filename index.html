@@ -287,6 +287,50 @@
       display: flex !important;
     }
 
+    /* Animated 3D Tasbih Bead Strand */
+    .bead-strand-track {
+      position: relative;
+      height: 36px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 10px;
+      overflow: hidden;
+    }
+    .bead-strand-line {
+      position: absolute;
+      left: 8%;
+      right: 8%;
+      height: 2px;
+      background: var(--border);
+      z-index: 0;
+    }
+    .tasbih-bead {
+      position: relative;
+      z-index: 1;
+      width: 18px;
+      height: 18px;
+      border-radius: 9999px;
+      background: radial-gradient(circle at 32% 30%, rgba(255,255,255,0.65), var(--accent) 55%, rgba(0,0,0,0.35) 100%);
+      box-shadow: 0 2px 6px rgba(0,0,0,0.18);
+      transition: transform 0.18s cubic-bezier(0.22, 1, 0.36, 1), opacity 0.18s ease;
+    }
+    .tasbih-bead.bead-center {
+      width: 24px;
+      height: 24px;
+      box-shadow: 0 0 0 3px var(--accent-soft), 0 4px 10px rgba(0,0,0,0.22);
+    }
+    .tasbih-bead.bead-gold {
+      background: radial-gradient(circle at 32% 30%, #FFFBEB, var(--gold) 55%, #78350F 100%);
+    }
+    @keyframes beadShift {
+      0% { transform: translateX(14px) scale(0.92); }
+      100% { transform: translateX(0) scale(1); }
+    }
+    .bead-shift {
+      animation: beadShift 0.16s ease-out;
+    }
+
     .safe-bottom-spacer {
       height: 155px;
     }
@@ -577,7 +621,8 @@
                 <div id="queueProgressText" class="text-xs" style="color: var(--text-secondary);">Step 1 of 5</div>
               </div>
             </div>
-            <div class="flex items-center gap-2">
+            <div class="flex items-center gap-1.5 flex-wrap">
+              <button id="queueViewBtn" class="btn-ghost px-3 py-1.5 rounded-lg text-xs font-semibold">View Queue</button>
               <button id="queuePrevBtn" class="btn-ghost px-3 py-1.5 rounded-lg text-xs font-semibold">Prev</button>
               <button id="queueNextBtn" class="btn-ghost px-3 py-1.5 rounded-lg text-xs font-semibold">Next Step</button>
               <button id="queueClearBtn" class="btn-ghost px-3 py-1.5 rounded-lg text-xs font-semibold text-rose-500">Exit Routine</button>
@@ -644,6 +689,12 @@
                       <div id="studioEtaDisplay" class="text-[11px] mt-1.5 px-2.5 py-0.5 rounded-full" style="background: var(--bg-elevated); color: var(--text-secondary);">Tap or Press Play</div>
                     </div>
                   </div>
+                  <!-- Animated Tasbih Bead Strand -->
+                  <div class="w-full max-w-xs mt-3">
+                    <div id="tasbihBeadStrand" class="bead-strand-track" aria-hidden="true">
+                      <div class="bead-strand-line"></div>
+                    </div>
+                  </div>
                 </div>
 
                 <!-- Primary Transport Controls (with -1 Undo added for effortless usability) -->
@@ -683,6 +734,16 @@
                   <button type="button" data-quick-speed="slow" class="qspeed-chip btn-ghost px-2 py-1 rounded-full font-semibold">Slow</button>
                   <button type="button" data-quick-speed="normal" class="qspeed-chip btn-ghost px-2 py-1 rounded-full font-semibold">Normal</button>
                   <button type="button" data-quick-speed="fast" class="qspeed-chip btn-ghost px-2 py-1 rounded-full font-semibold">Fast</button>
+                  <button type="button" data-quick-speed="ultra" class="qspeed-chip btn-ghost px-2 py-1 rounded-full font-semibold">Turbo</button>
+                  <button type="button" data-quick-speed="custom" class="qspeed-chip btn-ghost px-2 py-1 rounded-full font-semibold">Custom</button>
+                </div>
+
+                <!-- 1-Tap Tasbih Fatimah Quick Switcher -->
+                <div class="mt-3 flex flex-wrap items-center justify-center gap-1.5 text-[11px]">
+                  <span class="font-semibold" style="color: var(--text-muted);">Tasbih Fatimah:</span>
+                  <button type="button" data-fatimah="subhanallah" data-fcount="33" class="btn-ghost px-2.5 py-1 rounded-lg font-semibold">SubhanAllah 33</button>
+                  <button type="button" data-fatimah="alhamdulillah" data-fcount="33" class="btn-ghost px-2.5 py-1 rounded-lg font-semibold">Alhamdulillah 33</button>
+                  <button type="button" data-fatimah="allahuakbar" data-fcount="34" class="btn-ghost px-2.5 py-1 rounded-lg font-semibold">Allahu Akbar 34</button>
                 </div>
 
                 <!-- Fazilat Box -->
@@ -715,6 +776,13 @@
                   <div id="liveWritingText" class="font-arabic text-xl sm:text-2xl font-bold" style="color: var(--accent);">Ready to write your Zikr...</div>
                   <div id="liveWritingSub" class="text-[11px] mt-1" style="color: var(--text-muted);">Switch mode to Writing or Voice + Writing to watch live calligraphic repetition</div>
                 </div>
+                <!-- Practice / Manual Writing Input -->
+                <form id="manualWriteForm" class="flex gap-2 mb-3">
+                  <input id="manualWriteInput" type="text" autocomplete="off" placeholder="Write/type Zikr yourself (Arabic, Urdu, or English) & press Enter to count +1..."
+                    class="flex-1 px-3 py-2 rounded-xl text-xs focus:outline-none"
+                    style="background: var(--bg-elevated); border: 1px solid var(--border); color: var(--text-primary);" />
+                  <button type="submit" class="btn-primary px-3.5 py-2 rounded-xl text-xs shrink-0">Write +1</button>
+                </form>
                 <div id="writingLedger" class="max-h-48 overflow-y-auto space-y-1.5 pr-1 text-sm">
                   <div class="text-center text-xs py-4" style="color: var(--text-muted);">Completed repetitions will be inscribed here with timestamps.</div>
                 </div>
@@ -791,14 +859,47 @@
                   </div>
                 </div>
 
-                <!-- Speed Presets & Sliders -->
+                <!-- Speed Presets & Custom Speed Engine -->
                 <div class="space-y-3 pt-2 border-t" style="border-color: var(--border);">
-                  <div class="text-xs font-semibold" style="color: var(--text-secondary);">Speed &amp; Pace</div>
-                  <div class="grid grid-cols-4 gap-1.5">
-                    <button type="button" data-speed="slow" class="speed-chip btn-ghost py-1.5 rounded-lg text-xs font-semibold">Slow</button>
-                    <button type="button" data-speed="normal" class="speed-chip btn-ghost py-1.5 rounded-lg text-xs font-semibold">Normal</button>
-                    <button type="button" data-speed="fast" class="speed-chip btn-ghost py-1.5 rounded-lg text-xs font-semibold">Fast</button>
-                    <button type="button" data-speed="ultra" class="speed-chip btn-ghost py-1.5 rounded-lg text-xs font-semibold">Turbo</button>
+                  <div class="flex items-center justify-between">
+                    <span class="text-xs font-semibold" style="color: var(--text-secondary);">Speed &amp; Custom Pace</span>
+                    <span id="liveRpmBadge" class="text-[11px] font-bold px-2 py-0.5 rounded-full" style="background: var(--accent-soft); color: var(--accent);">30 reps/min (2.0s)</span>
+                  </div>
+                  <div class="grid grid-cols-5 gap-1.5">
+                    <button type="button" data-speed="slow" class="speed-chip btn-ghost py-1.5 rounded-lg text-[11px] font-semibold">Slow</button>
+                    <button type="button" data-speed="normal" class="speed-chip btn-ghost py-1.5 rounded-lg text-[11px] font-semibold">Normal</button>
+                    <button type="button" data-speed="fast" class="speed-chip btn-ghost py-1.5 rounded-lg text-[11px] font-semibold">Fast</button>
+                    <button type="button" data-speed="ultra" class="speed-chip btn-ghost py-1.5 rounded-lg text-[11px] font-semibold">Turbo</button>
+                    <button type="button" data-speed="custom" class="speed-chip btn-ghost py-1.5 rounded-lg text-[11px] font-semibold">Custom</button>
+                  </div>
+
+                  <!-- Custom Speed Controls (Always accessible & synced) -->
+                  <div class="card-elevated p-3 space-y-2.5">
+                    <div class="flex items-center justify-between gap-2">
+                      <label for="customRpmInput" class="text-[11px] font-semibold" style="color: var(--text-secondary);">Custom Pace (Reps / Min)</label>
+                      <div class="flex items-center gap-1.5">
+                        <input id="customRpmInput" type="number" min="5" max="600" step="5" value="30"
+                          class="w-20 text-right px-2 py-1 rounded-lg text-xs font-bold"
+                          style="background: var(--bg-card); border: 1px solid var(--border); color: var(--text-primary);" />
+                        <span class="text-[10px] font-semibold" style="color: var(--text-muted);">RPM</span>
+                      </div>
+                    </div>
+                    <div class="flex flex-wrap gap-1">
+                      <button type="button" data-rpm="15" class="rpm-quick-btn btn-ghost px-2 py-0.5 rounded-md text-[10px] font-semibold">15/m</button>
+                      <button type="button" data-rpm="30" class="rpm-quick-btn btn-ghost px-2 py-0.5 rounded-md text-[10px] font-semibold">30/m</button>
+                      <button type="button" data-rpm="60" class="rpm-quick-btn btn-ghost px-2 py-0.5 rounded-md text-[10px] font-semibold">60/m (1/s)</button>
+                      <button type="button" data-rpm="120" class="rpm-quick-btn btn-ghost px-2 py-0.5 rounded-md text-[10px] font-semibold">120/m</button>
+                      <button type="button" data-rpm="240" class="rpm-quick-btn btn-ghost px-2 py-0.5 rounded-md text-[10px] font-semibold">240/m</button>
+                      <button type="button" data-rpm="400" class="rpm-quick-btn btn-ghost px-2 py-0.5 rounded-md text-[10px] font-semibold">400/m</button>
+                    </div>
+                    <div class="flex items-center justify-between gap-2 pt-1 border-t" style="border-color: var(--border);">
+                      <span class="text-[11px] font-semibold" style="color: var(--text-secondary);">Pace Timing Mode</span>
+                      <select id="paceSyncSelect" class="px-2 py-1 rounded-lg text-[11px] font-semibold focus:outline-none"
+                        style="background: var(--bg-card); border: 1px solid var(--border); color: var(--text-primary);">
+                        <option value="strict">Exact Speed (Guaranteed RPM)</option>
+                        <option value="voice">Wait for Full Voice Recitation</option>
+                      </select>
+                    </div>
                   </div>
 
                   <div>
@@ -806,7 +907,7 @@
                       <span style="color: var(--text-muted);">Speech / Playback Speed</span>
                       <span id="rateValLabel" class="font-bold">1.0x</span>
                     </div>
-                    <input id="speechRateSlider" type="range" min="0.5" max="2.2" step="0.1" value="1.0" class="w-full" />
+                    <input id="speechRateSlider" type="range" min="0.5" max="3.5" step="0.1" value="1.0" class="w-full" />
                   </div>
 
                   <div>
@@ -822,7 +923,7 @@
                       <span style="color: var(--text-muted);">Pause Between Repetitions</span>
                       <span id="gapValLabel" class="font-bold">0.6s</span>
                     </div>
-                    <input id="gapSlider" type="range" min="0.1" max="4.0" step="0.1" value="0.6" class="w-full" />
+                    <input id="gapSlider" type="range" min="0.05" max="5.0" step="0.05" value="0.6" class="w-full" />
                   </div>
                 </div>
 
@@ -842,6 +943,7 @@
                   <div>
                     <label for="voiceSelect" class="block text-[11px] mb-1" style="color: var(--text-muted);">Device Voice (or Recorded Voice)</label>
                     <select id="voiceSelect" class="w-full px-3 py-2 rounded-xl text-xs focus:outline-none" style="background: var(--bg-elevated); border: 1px solid var(--border); color: var(--text-primary);"></select>
+                    <div id="voiceSupportNote" class="hidden text-[10px] mt-1 px-2 py-1 rounded-lg" style="background: var(--gold-soft); color: var(--gold);"></div>
                   </div>
 
                   <div class="grid grid-cols-2 gap-2">
@@ -1291,6 +1393,22 @@
     </div>
   </div>
 
+  <!-- ===================== MODAL: ACTIVE QUEUE VIEWER ===================== -->
+  <div id="queueModal" class="modal-backdrop hidden fixed inset-0 z-50 bg-black/60 backdrop-blur-sm flex items-end sm:items-center justify-center p-0 sm:p-4">
+    <div class="card w-full sm:max-w-md rounded-t-3xl sm:rounded-3xl p-5 sm:p-6 max-h-[85vh] overflow-y-auto space-y-4">
+      <div class="flex items-center justify-between">
+        <div>
+          <h3 id="queueModalTitle" class="font-extrabold text-lg">Active Zikr Queue</h3>
+          <p class="text-xs" style="color: var(--text-muted);">Tap any step to jump directly or adjust target counts</p>
+        </div>
+        <button data-close-modal="queueModal" class="btn-ghost w-8 h-8 rounded-lg flex items-center justify-center">
+          <i data-lucide="x" class="w-4 h-4"></i>
+        </button>
+      </div>
+      <div id="queueModalList" class="space-y-2"></div>
+    </div>
+  </div>
+
   <!-- ===================== MODAL: CONFIRM ACTION ===================== -->
   <div id="confirmModal" class="modal-backdrop hidden fixed inset-0 z-50 bg-black/60 backdrop-blur-sm flex items-center justify-center p-4">
     <div class="card w-full max-w-sm rounded-3xl p-5 space-y-4">
@@ -1627,6 +1745,54 @@
           keywords: ['yunus', 'karima', 'ayat e karima', 'relief', 'آیت کریمہ']
         },
         {
+          id: 'asma_ya_hayyu',
+          name: 'Ya Hayyu Ya Qayyum',
+          category: 'Asma-ul-Husna',
+          arabic: 'يَا حَيُّ يَا قَيُّومُ بِرَحْمَتِكَ أَسْتَغِيثُ',
+          translit: 'Ya Hayyu Ya Qayyum bi-rahmatika astaghith',
+          urdu: 'اے ہمیشہ زندہ رہنے والے! اے سب کو تھامنے والے! میں تیری رحمت کے واسطے سے فریاد کرتا ہوں',
+          english: 'O Ever-Living, O Sustainer, in Your mercy I seek relief.',
+          fazilat: 'Authentic dua of the Prophet ﷺ in moments of distress and morning/evening remembrance. (Tirmidhi, Hakim)',
+          defaultCount: 100,
+          keywords: ['ya hayyu', 'qayyum', 'asma', 'hayyu', 'یا حی یا قیوم']
+        },
+        {
+          id: 'asma_ya_latif',
+          name: 'Ya Latif (The Subtle & Kind)',
+          category: 'Asma-ul-Husna',
+          arabic: 'يَا لَطِيفُ',
+          translit: 'Ya Latif',
+          urdu: 'اے نہایت باریک بین اور مہربان',
+          english: 'O Most Subtle, Gentle and Kind.',
+          fazilat: 'Invoking Allah by His Beautiful Name Al-Latif for ease, gentleness, and hidden blessings.',
+          defaultCount: 129,
+          keywords: ['ya latif', 'latif', 'asma', 'یا لطیف']
+        },
+        {
+          id: 'asma_ya_razzaq',
+          name: 'Ya Razzaq (The Provider)',
+          category: 'Asma-ul-Husna',
+          arabic: 'يَا رَزَّاقُ يَا فَتَّاحُ',
+          translit: 'Ya Razzaq, Ya Fattah',
+          urdu: 'اے رزق دینے والے! اے دروازے کھولنے والے',
+          english: 'O Ultimate Provider, O Opener of all doors of goodness.',
+          fazilat: 'Calling upon Allah by His Names of sustenance and opening doors of barakah.',
+          defaultCount: 100,
+          keywords: ['ya razzaq', 'fattah', 'rizq', 'asma', 'یا رزاق']
+        },
+        {
+          id: 'asma_ya_shafi',
+          name: 'Ya Shafi (The Healer)',
+          category: 'Asma-ul-Husna',
+          arabic: 'يَا شَافِي اِشْفِ أَنْتَ الشَّافِي لَا شِفَاءَ إِلَّا شِفَاؤُكَ',
+          translit: "Ya Shafi, ishfi Antash-Shafi la shifa'a illa shifa'uk",
+          urdu: 'اے شفا دینے والے! شفا عطا فرما، تو ہی شفا دینے والا ہے، تیری شفا کے سوا کوئی شفا نہیں',
+          english: 'O Healer, grant healing; You are the Healer and there is no cure except Your cure.',
+          fazilat: 'Prophetic supplication for physical and spiritual healing. (Bukhari & Muslim)',
+          defaultCount: 33,
+          keywords: ['ya shafi', 'shifa', 'healing', 'asma', 'یا شافی']
+        },
+        {
           id: 'dua_rizq',
           name: 'Dua for Halal Rizq & Barakah',
           category: 'Duas',
@@ -1859,6 +2025,8 @@
           target: 1000,
           mode: 'both',
           speedPreset: 'normal',
+          targetRpm: 30,
+          paceSync: 'strict',
           rate: 1.0,
           pitch: 1.0,
           gapSec: 0.6,
@@ -2066,6 +2234,16 @@
         }
         sel.innerHTML = html;
 
+        const noteEl = document.getElementById('voiceSupportNote');
+        if (noteEl) {
+          if (!hasRec && !matching.length && (langPrefix === 'ar' || langPrefix === 'ur')) {
+            noteEl.textContent = `Tip: Your browser has no built-in ${langPrefix.toUpperCase()} TTS voice installed. Use "My Voice" to record your own recitation, or enjoy Exact Speed rhythmic mode!`;
+            noteEl.classList.remove('hidden');
+          } else {
+            noteEl.classList.add('hidden');
+          }
+        }
+
         if (hasRec && state.session.selectedVoiceURI === 'recorded') {
           sel.value = 'recorded';
         } else if (Array.from(sel.options).some(o => o.value === state.session.selectedVoiceURI)) {
@@ -2162,25 +2340,44 @@
       /* =====================================================================
          5. LIVE WRITING / CALLIGRAPHY ENGINE
          ===================================================================== */
-      function animateWritingOnce(zikr, repNumber, token, onDone) {
+      function getExactRepIntervalMs() {
+        const rpm = Math.max(5, Math.min(600, Number(state.session.targetRpm) || 30));
+        return Math.max(100, Math.round(60000 / rpm));
+      }
+
+      function animateWritingOnce(zikr, repNumber, token, totalBudgetMs, onDone) {
         const stageEl = document.getElementById('liveWritingText');
         const subEl = document.getElementById('liveWritingSub');
         const text = state.session.voiceLang === 'ur' && zikr.urdu
           ? zikr.urdu
           : (state.session.voiceLang === 'en' ? (zikr.translit || zikr.name) : zikr.arabic);
 
-        const words = text.split(/\s+/);
-        let idx = 0;
-        const stepMs = Math.max(55, Math.round(190 / state.session.rate));
-
+        const words = text.split(/\s+/).filter(Boolean);
         stageEl.className = state.session.voiceLang === 'ur'
           ? 'font-urdu text-lg sm:text-xl font-bold'
           : (state.session.voiceLang === 'en' ? 'text-base sm:text-lg font-bold' : 'font-arabic text-xl sm:text-2xl font-bold');
 
-        subEl.textContent = `Inscribing repetition #${repNumber.toLocaleString()}...`;
-        stageEl.textContent = '';
+        subEl.textContent = `Inscribing repetition #${repNumber.toLocaleString()} (${Math.round(state.session.targetRpm)}/min)...`;
 
         clearInterval(state.session.writingTimerId);
+        state.session.writingTimerId = null;
+
+        // For ultra-fast speeds (< 380ms per rep), flash full calligraphic text cleanly
+        if (totalBudgetMs && totalBudgetMs < 380 || words.length <= 1) {
+          stageEl.textContent = text;
+          if (onDone) {
+            state.session.timerId = setTimeout(() => {
+              if (token === state.session.runToken) onDone();
+            }, Math.max(80, totalBudgetMs || 180));
+          }
+          return;
+        }
+
+        let idx = 0;
+        const budget = totalBudgetMs ? Math.max(180, Math.round(totalBudgetMs * 0.72)) : Math.max(300, Math.round(words.length * 160 / state.session.rate));
+        const stepMs = Math.max(30, Math.floor(budget / words.length));
+        stageEl.textContent = '';
+
         state.session.writingTimerId = setInterval(() => {
           if (token !== state.session.runToken) {
             clearInterval(state.session.writingTimerId);
@@ -2273,6 +2470,7 @@
           appendLedgerEntry(zikr, c);
         }
 
+        renderTasbihBeads(true);
         renderStudioProgress();
         renderMiniPlayer();
 
@@ -2338,13 +2536,71 @@
         document.getElementById('timerCountdownBadge').textContent = `${m}:${s}`;
       }
 
+      function renderTasbihBeads(animateShift) {
+        const track = document.getElementById('tasbihBeadStrand');
+        if (!track) return;
+        const c = state.session.count;
+        let html = '<div class="bead-strand-line"></div>';
+        for (let offset = -4; offset <= 4; offset++) {
+          const beadIdx = c + offset;
+          const isCenter = offset === 0;
+          const isGold = beadIdx > 0 && (beadIdx % 33 === 0 || beadIdx % 100 === 0);
+          const opacity = Math.max(0.28, 1 - Math.abs(offset) * 0.16);
+          html += `<span class="tasbih-bead ${isCenter ? 'bead-center' : ''} ${isGold ? 'bead-gold' : ''} ${animateShift ? 'bead-shift' : ''}" style="opacity:${opacity};"></span>`;
+        }
+        track.innerHTML = html;
+      }
+
+      function applyLiveSpeedChange() {
+        renderStudioControls();
+        renderStudioProgress();
+        if (state.session.isRunning) {
+          // Immediately re-pace active loop with zero lag
+          state.session.runToken += 1;
+          const newToken = state.session.runToken;
+          clearTimeout(state.session.timerId);
+          clearInterval(state.session.writingTimerId);
+          stopAllSpeechAndAudio();
+          state.session.timerId = setTimeout(() => runAutoCycle(newToken), 60);
+        }
+      }
+
       function runAutoCycle(token) {
         if (!state.session.isRunning || token !== state.session.runToken) return;
         const zikr = getZikrById(state.session.zikrId);
         const nextNum = state.session.count + 1;
-        const mode = state.session.mode;
-        const gapMs = Math.max(100, Math.round(state.session.gapSec * 1000));
+        let mode = state.session.mode;
+        if (mode === 'manual') {
+          mode = 'both';
+          state.session.mode = 'both';
+          renderStudioControls();
+        }
 
+        const repMs = getExactRepIntervalMs();
+        const gapMs = Math.max(50, Math.round(state.session.gapSec * 1000));
+
+        // STRICT / GUARANTEED RPM PACE (Works identically on every browser & speed up to 600 RPM!)
+        if (mode === 'writing' || state.session.paceSync === 'strict') {
+          if (mode === 'writing' || mode === 'both') {
+            animateWritingOnce(zikr, nextNum, token, repMs, null);
+          }
+          if (mode === 'voice' || mode === 'both') {
+            // Only fire TTS when repMs is wide enough to avoid garbled audio spam; otherwise play rhythmic bead + optional speech
+            if (repMs >= 550) {
+              speakZikrOnce(zikr, token, null);
+            }
+          }
+          state.session.timerId = setTimeout(() => {
+            if (!state.session.isRunning || token !== state.session.runToken) return;
+            const completedAll = incrementCount('auto');
+            if (!completedAll && state.session.isRunning && token === state.session.runToken) {
+              runAutoCycle(token);
+            }
+          }, repMs);
+          return;
+        }
+
+        // WAIT FOR FULL VOICE RECITATION PACE
         const afterRep = () => {
           if (!state.session.isRunning || token !== state.session.runToken) return;
           const completedAll = incrementCount('auto');
@@ -2355,14 +2611,8 @@
 
         if (mode === 'voice') {
           speakZikrOnce(zikr, token, afterRep);
-        } else if (mode === 'writing') {
-          animateWritingOnce(zikr, nextNum, token, afterRep);
         } else {
-          if (mode === 'manual') {
-            state.session.mode = 'both';
-            renderStudioControls();
-          }
-          animateWritingOnce(zikr, nextNum, token, null);
+          animateWritingOnce(zikr, nextNum, token, null, null);
           speakZikrOnce(zikr, token, afterRep);
         }
       }
@@ -2527,7 +2777,16 @@
         else if (lower.includes('hundred') || lower.includes('sau')) target = 100;
 
         let speedPreset = null;
-        if (lower.includes('ultra') || lower.includes('turbo') || lower.includes('very fast')) speedPreset = 'ultra';
+        let customRpmParsed = null;
+        const rpmMatch = lower.match(/(\d{1,3})\s*(?:rpm|per\s*min|\/min|\/m)/);
+        const multMatch = lower.match(/(\d(?:\.\d)?)x\b/);
+        if (rpmMatch) {
+          speedPreset = 'custom';
+          customRpmParsed = Math.max(5, Math.min(600, parseInt(rpmMatch[1], 10)));
+        } else if (multMatch) {
+          speedPreset = 'custom';
+          customRpmParsed = Math.max(10, Math.min(600, Math.round(parseFloat(multMatch[1]) * 30)));
+        } else if (lower.includes('ultra') || lower.includes('turbo') || lower.includes('very fast')) speedPreset = 'ultra';
         else if (lower.includes('fast') || lower.includes('quick') || lower.includes('tez')) speedPreset = 'fast';
         else if (lower.includes('slow') || lower.includes('calm') || lower.includes('ahista')) speedPreset = 'slow';
         else if (lower.includes('normal') || lower.includes('medium')) speedPreset = 'normal';
@@ -2553,6 +2812,11 @@
           matched = all.find(z => z.name.toLowerCase().split(/\s+/).some(w => w.length > 3 && lower.includes(w))) || DEFAULT_AZKAR[0];
         }
 
+        if (customRpmParsed !== null) {
+          state.session.targetRpm = customRpmParsed;
+          state.session.rate = Math.min(3.5, Math.max(0.5, Number((customRpmParsed / 30).toFixed(1))));
+          state.session.paceSync = 'strict';
+        }
         loadZikrIntoStudio(matched.id, {
           target: target !== null ? target : matched.defaultCount,
           mode: mode,
@@ -2569,10 +2833,29 @@
          ===================================================================== */
       function applySpeedPreset(preset) {
         state.session.speedPreset = preset;
-        if (preset === 'slow') { state.session.rate = 0.75; state.session.gapSec = 1.6; }
-        else if (preset === 'normal') { state.session.rate = 1.0; state.session.gapSec = 0.7; }
-        else if (preset === 'fast') { state.session.rate = 1.4; state.session.gapSec = 0.3; }
-        else if (preset === 'ultra') { state.session.rate = 1.9; state.session.gapSec = 0.1; }
+        if (preset === 'slow') {
+          state.session.targetRpm = 15;
+          state.session.rate = 0.75;
+          state.session.gapSec = 1.6;
+          state.session.paceSync = 'voice';
+        } else if (preset === 'normal') {
+          state.session.targetRpm = 30;
+          state.session.rate = 1.0;
+          state.session.gapSec = 0.6;
+          state.session.paceSync = 'strict';
+        } else if (preset === 'fast') {
+          state.session.targetRpm = 60;
+          state.session.rate = 1.6;
+          state.session.gapSec = 0.25;
+          state.session.paceSync = 'strict';
+        } else if (preset === 'ultra') {
+          state.session.targetRpm = 150;
+          state.session.rate = 2.6;
+          state.session.gapSec = 0.05;
+          state.session.paceSync = 'strict';
+        } else if (preset === 'custom') {
+          state.session.paceSync = 'strict';
+        }
       }
 
       let recognition = null;
@@ -2662,7 +2945,8 @@
           };
           mediaRecorder.onstop = () => {
             stream.getTracks().forEach(t => t.stop());
-            const blob = new Blob(recChunks, { type: 'audio/webm' });
+            const mimeType = (mediaRecorder && mediaRecorder.mimeType) || 'audio/webm';
+            const blob = new Blob(recChunks, { type: mimeType });
             const reader = new FileReader();
             reader.onloadend = () => {
               pendingRecDataUrl = reader.result;
@@ -2921,9 +3205,13 @@
           statusPill.style.color = 'var(--accent)';
           if (target > 0) {
             const rem = Math.max(0, target - c);
-            const secPerRep = (1.2 / state.session.rate) + state.session.gapSec;
-            const etaMin = Math.max(1, Math.ceil((rem * secPerRep) / 60));
-            etaEl.textContent = `~${etaMin} min remaining`;
+            const secPerRep = state.session.paceSync === 'strict'
+              ? (60 / Math.max(5, state.session.targetRpm))
+              : ((1.2 / Math.max(0.5, state.session.rate)) + state.session.gapSec);
+            const totalSec = Math.ceil(rem * secPerRep);
+            etaEl.textContent = totalSec < 60
+              ? `~${totalSec}s remaining`
+              : `~${Math.floor(totalSec / 60)}m ${totalSec % 60}s left`;
           } else {
             etaEl.textContent = 'Auto-Looping...';
           }
@@ -2969,6 +3257,15 @@
         document.querySelectorAll('.vlang-chip').forEach(btn => {
           btn.classList.toggle('pill-active', btn.dataset.vlang === state.session.voiceLang);
         });
+
+        const rpm = Math.max(5, Math.min(600, Number(state.session.targetRpm) || 30));
+        const secEach = (60 / rpm).toFixed(rpm >= 60 ? 2 : 1);
+        const liveRpmBadge = document.getElementById('liveRpmBadge');
+        if (liveRpmBadge) liveRpmBadge.textContent = `${rpm} reps/min (${secEach}s)`;
+        const customRpmEl = document.getElementById('customRpmInput');
+        if (customRpmEl) customRpmEl.value = rpm;
+        const paceSel = document.getElementById('paceSyncSelect');
+        if (paceSel) paceSel.value = state.session.paceSync;
 
         document.getElementById('speechRateSlider').value = state.session.rate;
         document.getElementById('rateValLabel').textContent = state.session.rate.toFixed(1) + 'x';
@@ -3016,7 +3313,7 @@
       }
 
       function renderLibrary() {
-        const categories = ['All', 'Favorites', 'Tasbihat', 'Durood', 'Subah', 'Shaam', 'After-Salah', 'Sleep', 'Duas', 'Custom'];
+        const categories = ['All', 'Favorites', 'Tasbihat', 'Durood', 'Subah', 'Shaam', 'After-Salah', 'Sleep', 'Asma-ul-Husna', 'Duas', 'Custom'];
         const pillsEl = document.getElementById('libraryCategoryPills');
         pillsEl.innerHTML = categories.map(cat => {
           const active = state.libraryCategory === cat;
@@ -3614,8 +3911,63 @@
         document.querySelectorAll('.qspeed-chip').forEach(btn => {
           btn.addEventListener('click', () => {
             applySpeedPreset(btn.dataset.quickSpeed);
-            renderStudioControls();
+            applyLiveSpeedChange();
+            if (btn.dataset.quickSpeed === 'custom') {
+              const inp = document.getElementById('customRpmInput');
+              if (inp) { inp.focus(); inp.select(); }
+            }
           });
+        });
+
+        document.querySelectorAll('[data-fatimah]').forEach(btn => {
+          btn.addEventListener('click', () => {
+            loadZikrIntoStudio(btn.dataset.fatimah, { target: Number(btn.dataset.fcount) || 33, autoStart: false });
+          });
+        });
+
+        document.getElementById('manualWriteForm').addEventListener('submit', (e) => {
+          e.preventDefault();
+          const inp = document.getElementById('manualWriteInput');
+          const txt = inp.value.trim();
+          ensureAudioCtx();
+          if (txt) {
+            document.getElementById('liveWritingText').textContent = txt;
+          }
+          incrementCount('manual');
+          inp.value = '';
+        });
+
+        document.getElementById('customRpmInput').addEventListener('input', (e) => {
+          const val = parseInt(e.target.value, 10);
+          if (!isNaN(val) && val >= 5 && val <= 600) {
+            state.session.speedPreset = 'custom';
+            state.session.targetRpm = val;
+            state.session.rate = Math.min(3.5, Math.max(0.5, Number((val / 30).toFixed(1))));
+            state.session.paceSync = 'strict';
+            applyLiveSpeedChange();
+          }
+        });
+
+        document.querySelectorAll('.rpm-quick-btn').forEach(btn => {
+          btn.addEventListener('click', () => {
+            const val = Number(btn.dataset.rpm);
+            state.session.speedPreset = 'custom';
+            state.session.targetRpm = val;
+            state.session.rate = Math.min(3.5, Math.max(0.5, Number((val / 30).toFixed(1))));
+            state.session.paceSync = 'strict';
+            applyLiveSpeedChange();
+            showToast(`Custom speed set to ${val} reps/min`, 'info');
+          });
+        });
+
+        document.getElementById('paceSyncSelect').addEventListener('change', (e) => {
+          state.session.paceSync = e.target.value;
+          applyLiveSpeedChange();
+        });
+
+        document.getElementById('queueViewBtn').addEventListener('click', () => {
+          renderQueueModal();
+          openModal('queueModal');
         });
 
         document.querySelectorAll('.target-chip').forEach(btn => {
@@ -3651,13 +4003,20 @@
         document.querySelectorAll('.speed-chip').forEach(btn => {
           btn.addEventListener('click', () => {
             applySpeedPreset(btn.dataset.speed);
-            renderStudioControls();
+            applyLiveSpeedChange();
+            if (btn.dataset.speed === 'custom') {
+              const inp = document.getElementById('customRpmInput');
+              if (inp) { inp.focus(); inp.select(); }
+            }
           });
         });
 
         document.getElementById('speechRateSlider').addEventListener('input', (e) => {
-          state.session.rate = parseFloat(e.target.value);
-          document.getElementById('rateValLabel').textContent = state.session.rate.toFixed(1) + 'x';
+          const r = parseFloat(e.target.value);
+          state.session.rate = r;
+          state.session.speedPreset = 'custom';
+          state.session.targetRpm = Math.max(5, Math.min(600, Math.round(r * 30)));
+          applyLiveSpeedChange();
         });
 
         document.getElementById('speechPitchSlider').addEventListener('input', (e) => {
@@ -3666,8 +4025,14 @@
         });
 
         document.getElementById('gapSlider').addEventListener('input', (e) => {
-          state.session.gapSec = parseFloat(e.target.value);
-          document.getElementById('gapValLabel').textContent = state.session.gapSec.toFixed(1) + 's';
+          const g = parseFloat(e.target.value);
+          state.session.gapSec = g;
+          state.session.speedPreset = 'custom';
+          if (state.session.paceSync === 'strict') {
+            const totalRepSec = Math.max(0.1, (1.0 / Math.max(0.5, state.session.rate)) + g);
+            state.session.targetRpm = Math.max(5, Math.min(600, Math.round(60 / totalRepSec)));
+          }
+          applyLiveSpeedChange();
         });
 
         document.querySelectorAll('.vlang-chip').forEach(btn => {
@@ -3988,6 +4353,55 @@
         });
       }
 
+      function renderQueueModal() {
+        const list = document.getElementById('queueModalList');
+        const title = document.getElementById('queueModalTitle');
+        if (!state.session.queue || !state.session.queue.steps.length) {
+          title.textContent = 'No Active Queue';
+          list.innerHTML = '<div class="text-xs text-center py-4" style="color: var(--text-muted);">Add Azkar from the Library or start a Routine.</div>';
+          return;
+        }
+        title.textContent = state.session.queue.name;
+        list.innerHTML = state.session.queue.steps.map((st, idx) => {
+          const z = getZikrById(st.zikrId);
+          const isCurrent = idx === state.session.queue.index;
+          return `
+            <div class="card-elevated p-3 flex items-center justify-between gap-2 text-xs" style="${isCurrent ? 'border-color: var(--accent); background: var(--accent-soft);' : ''}">
+              <button data-qjump="${idx}" class="text-left flex-1 min-w-0">
+                <div class="font-bold truncate">${idx + 1}. ${escapeHtml(z.name)} ${isCurrent ? '(Current)' : ''}</div>
+                <div style="color: var(--text-muted);">${st.count}x repetitions</div>
+              </button>
+              <button data-qdel="${idx}" class="btn-ghost px-2 py-1 rounded-lg text-rose-500 font-bold">✕</button>
+            </div>
+          `;
+        }).join('');
+        list.querySelectorAll('[data-qjump]').forEach(btn => {
+          btn.addEventListener('click', () => {
+            const targetIdx = Number(btn.dataset.qjump);
+            state.session.queue.index = targetIdx;
+            const st = state.session.queue.steps[targetIdx];
+            closeModal('queueModal');
+            loadZikrIntoStudio(st.zikrId, { target: st.count, keepQueue: true, autoStart: state.session.isRunning });
+          });
+        });
+        list.querySelectorAll('[data-qdel]').forEach(btn => {
+          btn.addEventListener('click', () => {
+            const rmIdx = Number(btn.dataset.qdel);
+            state.session.queue.steps.splice(rmIdx, 1);
+            if (!state.session.queue.steps.length) {
+              state.session.queue = null;
+              closeModal('queueModal');
+            } else {
+              if (state.session.queue.index >= state.session.queue.steps.length) {
+                state.session.queue.index = state.session.queue.steps.length - 1;
+              }
+              renderQueueModal();
+            }
+            renderQueueBanner();
+          });
+        });
+      }
+
       function renderRbSteps() {
         const box = document.getElementById('rbStepsList');
         if (!state.rbSteps.length) {
@@ -4026,6 +4440,7 @@
         renderHomeQuickAzkar();
         renderStudioZikr();
         renderStudioControls();
+        renderTasbihBeads(false);
         renderStudioProgress();
         renderLibrary();
         renderRoutinesAndCustom();
