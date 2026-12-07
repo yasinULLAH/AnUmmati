@@ -52,7 +52,7 @@ if (workbox) {
     },
     {
         "url": "index.html",
-        "revision": "8889733dad26e6cdc3a51028632d9567"
+        "revision": "49be588a2326f8dd735245d98633e084"
     },
     {
         "url": "offline.html",
@@ -95,8 +95,24 @@ if (workbox) {
         "revision": "485e1c4fcad575ba7ce258552a458207"
     },
     {
+        "url": "audio/ar/dua_afini_badani.mp3",
+        "revision": "00c75554dc4c6d8422d49b3a3b65620d"
+    },
+    {
+        "url": "audio/ar/dua_alimal_ghayb.mp3",
+        "revision": "addf2a09c8cff81ff051d531993feb4a"
+    },
+    {
+        "url": "audio/ar/dua_kufri_wal_faqr.mp3",
+        "revision": "8b42267fe05cae80425e59e45dba13f2"
+    },
+    {
         "url": "audio/ar/dua_rizq.mp3",
         "revision": "3dd459b8ad31fc11c94a5f996a755517"
+    },
+    {
+        "url": "audio/ar/dua_ya_hayyu_aslih.mp3",
+        "revision": "bd9704f1545d4ad4f7678161238822ab"
     },
     {
         "url": "audio/ar/dua_yunus.mp3",
@@ -140,15 +156,27 @@ if (workbox) {
     },
     {
         "url": "audio/ar/shaam_afiyah.mp3",
-        "revision": "76d718fe04eeff1c250ae4ed22c76cec"
+        "revision": "3dcc810a1fde440b2a7ee7a2ec411243"
     },
     {
         "url": "audio/ar/shaam_amsayna.mp3",
-        "revision": "a8d96c67774d0c4453d5c916c6dc69e8"
+        "revision": "06cd336167ec4df1369d5638a660e51b"
+    },
+    {
+        "url": "audio/ar/shaam_bika_amsayna.mp3",
+        "revision": "8a6c92af09706e88b68827e8f8f6b4b2"
     },
     {
         "url": "audio/ar/shaam_kalimat.mp3",
         "revision": "277d279e3657c023e5925cdd6b108f4a"
+    },
+    {
+        "url": "audio/ar/shaam_nimah.mp3",
+        "revision": "ac80849a8a8cca52b3fd3c4059a02e8c"
+    },
+    {
+        "url": "audio/ar/shaam_ushhiduka.mp3",
+        "revision": "a07fbcd9dace70bafb493bb72332e5a6"
     },
     {
         "url": "audio/ar/sleep_dua.mp3",
@@ -156,11 +184,31 @@ if (workbox) {
     },
     {
         "url": "audio/ar/subah_asbahna.mp3",
-        "revision": "222a8fef719df4c4d8edc5077ad5423e"
+        "revision": "474ccf9f4060659f56f3e2d6ce3b5567"
+    },
+    {
+        "url": "audio/ar/subah_bika_asbahna.mp3",
+        "revision": "b21bc0bf8f13ee9a2f883e1d61bfa221"
+    },
+    {
+        "url": "audio/ar/subah_fathahu.mp3",
+        "revision": "66add9186c6d67e3ae73b9882890ae38"
+    },
+    {
+        "url": "audio/ar/subah_nimah.mp3",
+        "revision": "14c38517d0d4c1a5ba040057a9d9a04c"
+    },
+    {
+        "url": "audio/ar/subah_ushhiduka.mp3",
+        "revision": "22431051dc40fa8c00a6585c76c4627e"
     },
     {
         "url": "audio/ar/subhanallah.mp3",
         "revision": "f7b610af795b5e6aa32b0431e1c0b63f"
+    },
+    {
+        "url": "audio/ar/subhanallah_adada.mp3",
+        "revision": "9b4f4595e9d27d8070eda57943f976a1"
     },
     {
         "url": "audio/ar/subhanallah_bihamdihi.mp3",

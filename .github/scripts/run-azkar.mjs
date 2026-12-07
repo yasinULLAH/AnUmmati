@@ -156,6 +156,53 @@ function calculateStreaks(dayKeys) {
   return { currentStreak: current, longestStreak: longest };
 }
 
+const MORNING_ONLY_IDS = new Set([
+  'subah_asbahna',
+  'subah_bika_asbahna',
+  'subah_ushhiduka',
+  'subah_nimah',
+  'subah_fathahu'
+]);
+
+const EVENING_ONLY_IDS = new Set([
+  'shaam_amsayna',
+  'shaam_bika_amsayna',
+  'shaam_ushhiduka',
+  'shaam_nimah'
+]);
+
+function buildSessionAzkarList(sessionType, azkarList, routines) {
+  const routineId = sessionType === 'morning' ? 'routine_subah' : 'routine_shaam';
+  const routine = routines.find((r) => r.id === routineId);
+  const azkarById = new Map(azkarList.map((z) => [z.id, z]));
+  const excludedIds = sessionType === 'morning' ? EVENING_ONLY_IDS : MORNING_ONLY_IDS;
+  const ordered = [];
+  const seen = new Set();
+
+  if (routine && Array.isArray(routine.steps)) {
+    for (const step of routine.steps) {
+      const zikr = azkarById.get(step.zikrId);
+      if (!zikr || seen.has(zikr.id) || excludedIds.has(zikr.id)) continue;
+      seen.add(zikr.id);
+      ordered.push({
+        ...zikr,
+        sessionCount: Math.max(1, Number(zikr.defaultCount) || 1, Number(step.count) || 1)
+      });
+    }
+  }
+
+  for (const zikr of azkarList) {
+    if (seen.has(zikr.id) || excludedIds.has(zikr.id)) continue;
+    seen.add(zikr.id);
+    ordered.push({
+      ...zikr,
+      sessionCount: Math.max(1, Number(zikr.defaultCount) || 1)
+    });
+  }
+
+  return ordered;
+}
+
 function executeSession(sessionType, azkarList, trigger) {
   const startNow = new Date();
   const startPkt = getPktParts(startNow);
@@ -165,7 +212,7 @@ function executeSession(sessionType, azkarList, trigger) {
 
   for (let idx = 0; idx < azkarList.length; idx += 1) {
     const zikr = azkarList[idx];
-    const target = Math.max(1, Number(zikr.defaultCount) || 1);
+    const target = Math.max(1, Number(zikr.sessionCount || zikr.defaultCount) || 1);
     const zikrStartTime = getPktParts(new Date()).timeStr;
     let completedReps = 0;
     for (let rep = 1; rep <= target; rep += 1) {
@@ -337,7 +384,7 @@ function writeSummaryMarkdown(summaryMdPath, summary, azkarList) {
 
   lines.push(
     '',
-    '## Lifetime Azkar Totals (All 31 App Azkar)',
+    `## Lifetime Azkar Totals (All ${azkarList.length} App Azkar)`,
     '',
     '| # | Zikr | Category | Default Count | Lifetime Total |',
     '|---:|---|---|---:|---:|'
@@ -413,7 +460,7 @@ function main() {
   fs.mkdirSync(dailyDir, { recursive: true });
   fs.mkdirSync(dataDir, { recursive: true });
 
-  const { azkar: azkarList } = loadAppCore(indexHtmlPath);
+  const { azkar: azkarList, routines } = loadAppCore(indexHtmlPath);
 
   const nowPkt = getPktParts(new Date());
   const sessionsToRun = resolveSessions(sessionArg, nowPkt.hourNum);
@@ -456,7 +503,8 @@ function main() {
   const newSessionBlocks = [];
 
   for (const sessionType of sessionsToRun) {
-    const result = executeSession(sessionType, azkarList, triggerArg);
+    const sessionAzkar = buildSessionAzkarList(sessionType, azkarList, routines);
+    const result = executeSession(sessionType, sessionAzkar, triggerArg);
 
     summary.totalSessions += 1;
     summary.totalRepetitions += result.totalRepetitions;
