@@ -181,7 +181,9 @@ async function main() {
   // 4. Rewrite index.html --------------------------------------------------
   let html = await readFile(indexPath, 'utf8');
 
-  html = html.replace(/[ \t]*<link rel="preconnect"[^>]*>\s*\n?/g, '');
+  // Remove preconnect hints (the fonts are local now). Match any attribute
+  // order so reformatting index.html cannot break the build.
+  html = html.replace(/[ \t]*<link\b(?=[^>]*\brel=["']preconnect["'])[^>]*>\s*\n?/g, '');
   html = html.replace(
     /<link href="https:\/\/fonts\.googleapis\.com\/css2[^"]*"[^>]*>/,
     '<link href="vendor/fonts/fonts.css" rel="stylesheet" />',
