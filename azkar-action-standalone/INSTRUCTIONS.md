@@ -9,7 +9,7 @@ on behalf of a chosen person, and writes a full log to its own branch.
 
 ---
 
-## Install (3 steps)
+## Install (2 steps)
 
 ### 1. Copy the bundle into the target repository
 
@@ -30,6 +30,8 @@ your-repo/
 
 ### 2. Commit and push to the default branch
 
+That's the only required step. GitHub can only run a workflow that exists **in the
+repository**, not on your computer, so the files have to be committed once.
 Scheduled workflows only run from the default branch (`main` usually).
 
 ```bash
@@ -38,11 +40,17 @@ git commit -m "Add standalone auto-azkar action"
 git push
 ```
 
-### 3. Allow the action to push
+**No terminal?** On github.com open the repo → **Add file → Upload files**, drag in
+`.github` and `azkar`, then click **Commit changes**. Same result.
 
-Repo **Settings → Actions → General → Workflow permissions → Read and write permissions → Save**.
+> That's all. **No repository settings, secrets, branch creation or
+> workflow-permission changes are needed.** The workflow declares
+> `permissions: contents: write` itself, which is enough to create and push the
+> `azkar-logs` branch even when the repo default is read-only. (Only an
+> organization-level policy that blocks write access would need an admin change.)
 
-That is all. On the next schedule (or a manual run), the action creates the `azkar-logs` branch by itself.
+On the next schedule (or a manual run), the action creates the `azkar-logs` branch
+by itself and your `main` branch stays untouched.
 
 ---
 
@@ -92,6 +100,8 @@ Edit `azkar/config.json`:
 | `timezone` | IANA timezone used for dates/times (e.g. `Asia/Dubai`, `Europe/London`) |
 | `timezoneLabel` | Short label shown in logs (`PKT`, `GST`, `GMT`, …) |
 | `logsBranch` | Branch where logs are written; created automatically |
+
+> Both JSON files must stay **UTF‑8** encoded. Saving them as ANSI/Windows‑1252 will corrupt the Arabic and Urdu text.
 
 **Schedule times are in `.github/workflows/auto-azkar.yml` and are UTC.**
 `PKT = UTC+5`. Primary times are 06:00 and 17:30 PKT, with retries 2h later.

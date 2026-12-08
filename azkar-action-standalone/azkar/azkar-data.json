@@ -4,11 +4,11 @@
       "id": "durood_short",
       "name": "Durood Sharif (Salawat)",
       "category": "Durood",
-      "arabic": "╪º┘ä┘ä┘Ä┘æ┘ç┘Å┘à┘Ä┘æ ╪╡┘Ä┘ä┘É┘æ ╪╣┘Ä┘ä┘Ä┘ë ┘à┘Å╪¡┘Ä┘à┘Ä┘æ╪»┘ì ┘ê┘Ä╪╣┘Ä┘ä┘Ä┘ë ╪ó┘ä┘É ┘à┘Å╪¡┘Ä┘à┘Ä┘æ╪»┘ì",
+      "arabic": "اللَّهُمَّ صَلِّ عَلَى مُحَمَّدٍ وَعَلَى آلِ مُحَمَّدٍ",
       "translit": "Allahumma salli 'ala Muhammadin wa 'ala aali Muhammad",
-      "urdu": "╪º█Æ ╪º┘ä┘ä█ü! ╪¡╪╢╪▒╪¬ ┘à╪¡┘à╪» ∩╖║ ╪º┘ê╪▒ ╪ó┘╛ ∩╖║ ┌⌐█î ╪ó┘ä ┘╛╪▒ ╪▒╪¡┘à╪¬ ┘å╪º╪▓┘ä ┘ü╪▒┘à╪º",
+      "urdu": "اے اللہ! حضرت محمد ﷺ اور آپ ﷺ کی آل پر رحمت نازل فرما",
       "english": "O Allah, send blessings upon Muhammad and upon the family of Muhammad.",
-      "fazilat": "Whoever sends blessings upon the Prophet ∩╖║ once, Allah sends blessings upon him tenfold. (Sahih Muslim)",
+      "fazilat": "Whoever sends blessings upon the Prophet ﷺ once, Allah sends blessings upon him tenfold. (Sahih Muslim)",
       "defaultCount": 1000,
       "keywords": [
         "durood",
@@ -17,33 +17,33 @@
         "salli",
         "nabi",
         "muhammad",
-        "╪»╪▒┘ê╪»"
+        "درود"
       ]
     },
     {
       "id": "durood_ibrahim",
       "name": "Durood-e-Ibrahim",
       "category": "Durood",
-      "arabic": "╪º┘ä┘ä┘Ä┘æ┘ç┘Å┘à┘Ä┘æ ╪╡┘Ä┘ä┘É┘æ ╪╣┘Ä┘ä┘Ä┘ë ┘à┘Å╪¡┘Ä┘à┘Ä┘æ╪»┘ì ┘ê┘Ä╪╣┘Ä┘ä┘Ä┘ë ╪ó┘ä┘É ┘à┘Å╪¡┘Ä┘à┘Ä┘æ╪»┘ì ┘â┘Ä┘à┘Ä╪º ╪╡┘Ä┘ä┘Ä┘æ┘è┘Æ╪¬┘Ä ╪╣┘Ä┘ä┘Ä┘ë ╪Ñ┘É╪¿┘Æ╪▒┘Ä╪º┘ç┘É┘è┘à┘Ä ┘ê┘Ä╪╣┘Ä┘ä┘Ä┘ë ╪ó┘ä┘É ╪Ñ┘É╪¿┘Æ╪▒┘Ä╪º┘ç┘É┘è┘à┘Ä ╪Ñ┘É┘å┘Ä┘æ┘â┘Ä ╪¡┘Ä┘à┘É┘è╪»┘î ┘à┘Ä╪¼┘É┘è╪»┘î",
+      "arabic": "اللَّهُمَّ صَلِّ عَلَى مُحَمَّدٍ وَعَلَى آلِ مُحَمَّدٍ كَمَا صَلَّيْتَ عَلَى إِبْرَاهِيمَ وَعَلَى آلِ إِبْرَاهِيمَ إِنَّكَ حَمِيدٌ مَجِيدٌ",
       "translit": "Allahumma salli 'ala Muhammadin wa 'ala aali Muhammadin kama sallayta 'ala Ibrahima wa 'ala aali Ibrahima innaka Hamidun Majid",
-      "urdu": "╪º█Æ ╪º┘ä┘ä█ü! ┘à╪¡┘à╪» ∩╖║ ╪º┘ê╪▒ ╪ó┘ä┘É ┘à╪¡┘à╪» ∩╖║ ┘╛╪▒ ╪▒╪¡┘à╪¬ ╪¿┌╛█î╪¼ ╪¼█î╪│█Æ ╪¬┘ê ┘å█Æ ╪º╪¿╪▒╪º█ü█î┘à╪æ ╪º┘ê╪▒ ╪ó┘ä┘É ╪º╪¿╪▒╪º█ü█î┘à╪æ ┘╛╪▒ ╪▒╪¡┘à╪¬ ╪¿┌╛█î╪¼█î╪î ╪¿█Æ ╪┤┌⌐ ╪¬┘ê ╪¬╪╣╪▒█î┘ü ┘ê╪º┘ä╪º ╪º┘ê╪▒ ╪¿╪▓╪▒┌»█î ┘ê╪º┘ä╪º █ü█Æ",
+      "urdu": "اے اللہ! محمد ﷺ اور آلِ محمد ﷺ پر رحمت بھیج جیسے تو نے ابراہیمؑ اور آلِ ابراہیمؑ پر رحمت بھیجی، بے شک تو تعریف والا اور بزرگی والا ہے",
       "english": "O Allah, send grace and honor on Muhammad and the family of Muhammad as You sent on Ibrahim and his family. Truly, You are Praiseworthy, Glorious.",
-      "fazilat": "The most complete and virtuous form of Salawat taught directly by the Messenger of Allah ∩╖║. (Sahih al-Bukhari)",
+      "fazilat": "The most complete and virtuous form of Salawat taught directly by the Messenger of Allah ﷺ. (Sahih al-Bukhari)",
       "defaultCount": 100,
       "keywords": [
         "durood ibrahim",
         "ibrahimi",
         "salawat",
-        "╪»╪▒┘ê╪» ╪º╪¿╪▒╪º█ü█î┘à█î"
+        "درود ابراہیمی"
       ]
     },
     {
       "id": "subhanallah",
       "name": "SubhanAllah",
       "category": "Tasbihat",
-      "arabic": "╪│┘Å╪¿┘Æ╪¡┘Ä╪º┘å┘Ä ╪º┘ä┘ä┘Ä┘æ┘ç┘É",
+      "arabic": "سُبْحَانَ اللَّهِ",
       "translit": "SubhanAllah",
-      "urdu": "╪º┘ä┘ä█ü ┘╛╪º┌⌐ █ü█Æ",
+      "urdu": "اللہ پاک ہے",
       "english": "Glory be to Allah.",
       "fazilat": "Reciting SubhanAllah 100 times records 1,000 good deeds or wipes away 1,000 sins. (Sahih Muslim)",
       "defaultCount": 33,
@@ -51,16 +51,16 @@
         "subhanallah",
         "subhan",
         "tasbih",
-        "╪│╪¿╪¡╪º┘å ╪º┘ä┘ä█ü"
+        "سبحان اللہ"
       ]
     },
     {
       "id": "alhamdulillah",
       "name": "Alhamdulillah",
       "category": "Tasbihat",
-      "arabic": "╪º┘ä┘Æ╪¡┘Ä┘à┘Æ╪»┘Å ┘ä┘É┘ä┘Ä┘æ┘ç┘É",
+      "arabic": "الْحَمْدُ لِلَّهِ",
       "translit": "Alhamdulillah",
-      "urdu": "╪¬┘à╪º┘à ╪¬╪╣╪▒█î┘ü█î┌║ ╪º┘ä┘ä█ü ┌⌐█Æ ┘ä█î█Æ █ü█î┌║",
+      "urdu": "تمام تعریفیں اللہ کے لیے ہیں",
       "english": "All praise and gratitude belong to Allah.",
       "fazilat": "Alhamdulillah fills the scales of good deeds. (Sahih Muslim)",
       "defaultCount": 33,
@@ -68,16 +68,16 @@
         "alhamdulillah",
         "hamd",
         "shukr",
-        "╪º┘ä╪¡┘à╪» ┘ä┘ä█ü"
+        "الحمد للہ"
       ]
     },
     {
       "id": "allahuakbar",
       "name": "Allahu Akbar",
       "category": "Tasbihat",
-      "arabic": "╪º┘ä┘ä┘Ä┘æ┘ç┘Å ╪ú┘Ä┘â┘Æ╪¿┘Ä╪▒┘Å",
+      "arabic": "اللَّهُ أَكْبَرُ",
       "translit": "Allahu Akbar",
-      "urdu": "╪º┘ä┘ä█ü ╪│╪¿ ╪│█Æ ╪¿┌æ╪º █ü█Æ",
+      "urdu": "اللہ سب سے بڑا ہے",
       "english": "Allah is the Greatest.",
       "fazilat": "Part of the beloved words to Allah that fill what is between the heavens and the earth. (Sahih Muslim)",
       "defaultCount": 34,
@@ -85,16 +85,16 @@
         "allahu akbar",
         "allahuakbar",
         "takbir",
-        "╪º┘ä┘ä█ü ╪º┌⌐╪¿╪▒"
+        "اللہ اکبر"
       ]
     },
     {
       "id": "astaghfirullah",
       "name": "Astaghfirullah (Istighfar)",
       "category": "Tasbihat",
-      "arabic": "╪ú┘Ä╪│┘Æ╪¬┘Ä╪║┘Æ┘ü┘É╪▒┘Å ╪º┘ä┘ä┘Ä┘æ┘ç┘Ä ╪º┘ä┘Æ╪╣┘Ä╪╕┘É┘è┘à┘Ä ┘ê┘Ä╪ú┘Ä╪¬┘Å┘ê╪¿┘Å ╪Ñ┘É┘ä┘Ä┘è┘Æ┘ç┘É",
+      "arabic": "أَسْتَغْفِرُ اللَّهَ الْعَظِيمَ وَأَتُوبُ إِلَيْهِ",
       "translit": "Astaghfirullaha al-'Azim wa atubu ilayh",
-      "urdu": "┘à█î┌║ ╪╣╪╕┘à╪¬ ┘ê╪º┘ä█Æ ╪º┘ä┘ä█ü ╪│█Æ ┘à╪╣╪º┘ü█î ┘à╪º┘å┌»╪¬╪º █ü┘ê┌║ ╪º┘ê╪▒ ╪º╪│█î ┌⌐█î ╪╖╪▒┘ü ╪¬┘ê╪¿█ü ┌⌐╪▒╪¬╪º █ü┘ê┌║",
+      "urdu": "میں عظمت والے اللہ سے معافی مانگتا ہوں اور اسی کی طرف توبہ کرتا ہوں",
       "english": "I seek the forgiveness of Allah the Almighty and turn to Him in repentance.",
       "fazilat": "Whoever holds fast to Istighfar, Allah makes a way out of every distress and provides from unimaginable sources. (Abu Dawud)",
       "defaultCount": 100,
@@ -104,16 +104,16 @@
         "istighfar",
         "taubah",
         "forgiveness",
-        "╪º╪│╪¬╪║┘ü╪▒╪º┘ä┘ä█ü"
+        "استغفراللہ"
       ]
     },
     {
       "id": "lailahaillallah",
       "name": "Kalima Tayyibah / Tahlil",
       "category": "Tasbihat",
-      "arabic": "┘ä┘Ä╪º ╪Ñ┘É┘ä┘Ä┘░┘ç┘Ä ╪Ñ┘É┘ä┘Ä┘æ╪º ╪º┘ä┘ä┘Ä┘æ┘ç┘Å ┘ê┘Ä╪¡┘Æ╪»┘Ä┘ç┘Å ┘ä┘Ä╪º ╪┤┘Ä╪▒┘É┘è┘â┘Ä ┘ä┘Ä┘ç┘Å╪î ┘ä┘Ä┘ç┘Å ╪º┘ä┘Æ┘à┘Å┘ä┘Æ┘â┘Å ┘ê┘Ä┘ä┘Ä┘ç┘Å ╪º┘ä┘Æ╪¡┘Ä┘à┘Æ╪»┘Å ┘ê┘Ä┘ç┘Å┘ê┘Ä ╪╣┘Ä┘ä┘Ä┘ë┘░ ┘â┘Å┘ä┘É┘æ ╪┤┘Ä┘è┘Æ╪í┘ì ┘é┘Ä╪»┘É┘è╪▒┘î",
+      "arabic": "لَا إِلَٰهَ إِلَّا اللَّهُ وَحْدَهُ لَا شَرِيكَ لَهُ، لَهُ الْمُلْكُ وَلَهُ الْحَمْدُ وَهُوَ عَلَىٰ كُلِّ شَيْءٍ قَدِيرٌ",
       "translit": "La ilaha illallahu wahdahu la sharika lah, lahul-mulku wa lahul-hamdu wa Huwa 'ala kulli shay'in Qadir",
-      "urdu": "╪º┘ä┘ä█ü ┌⌐█Æ ╪│┘ê╪º ┌⌐┘ê╪ª█î ┘à╪╣╪¿┘ê╪» ┘å█ü█î┌║╪î ┘ê█ü ╪º┌⌐█î┘ä╪º █ü█Æ╪î ╪º╪│ ┌⌐╪º ┌⌐┘ê╪ª█î ╪┤╪▒█î┌⌐ ┘å█ü█î┌║╪î ╪º╪│█î ┌⌐█î ╪¿╪º╪»╪┤╪º█ü█î ╪º┘ê╪▒ ╪º╪│█î ┌⌐█Æ ┘ä█î█Æ ╪¬╪╣╪▒█î┘ü █ü█Æ ╪º┘ê╪▒ ┘ê█ü █ü╪▒ ┌å█î╪▓ ┘╛╪▒ ┘é╪º╪»╪▒ █ü█Æ",
+      "urdu": "اللہ کے سوا کوئی معبود نہیں، وہ اکیلا ہے، اس کا کوئی شریک نہیں، اسی کی بادشاہی اور اسی کے لیے تعریف ہے اور وہ ہر چیز پر قادر ہے",
       "english": "None has the right to be worshipped but Allah alone, without partner; to Him belongs all sovereignty and praise, and He is over all things Omnipotent.",
       "fazilat": "Reciting this 100 times in a day equals freeing ten slaves, records 100 good deeds, erases 100 sins, and protects from Shaytan. (Bukhari & Muslim)",
       "defaultCount": 100,
@@ -122,16 +122,16 @@
         "kalima",
         "tahlil",
         "wahdahu",
-        "┘ä╪º ╪º┘ä█ü ╪º┘ä╪º ╪º┘ä┘ä█ü"
+        "لا الہ الا اللہ"
       ]
     },
     {
       "id": "subhanallah_bihamdihi",
       "name": "SubhanAllahi wa Bihamdihi",
       "category": "Tasbihat",
-      "arabic": "╪│┘Å╪¿┘Æ╪¡┘Ä╪º┘å┘Ä ╪º┘ä┘ä┘Ä┘æ┘ç┘É ┘ê┘Ä╪¿┘É╪¡┘Ä┘à┘Æ╪»┘É┘ç┘É╪î ╪│┘Å╪¿┘Æ╪¡┘Ä╪º┘å┘Ä ╪º┘ä┘ä┘Ä┘æ┘ç┘É ╪º┘ä┘Æ╪╣┘Ä╪╕┘É┘è┘à┘É",
+      "arabic": "سُبْحَانَ اللَّهِ وَبِحَمْدِهِ، سُبْحَانَ اللَّهِ الْعَظِيمِ",
       "translit": "SubhanAllahi wa bihamdihi, SubhanAllahil-'Azim",
-      "urdu": "╪º┘ä┘ä█ü ┘╛╪º┌⌐ █ü█Æ ╪º┘╛┘å█î ╪¬╪╣╪▒█î┘ü ┌⌐█Æ ╪│╪º╪¬┌╛╪î ╪º┘ä┘ä█ü ╪╣╪╕┘à╪¬ ┘ê╪º┘ä╪º ┘╛╪º┌⌐ █ü█Æ",
+      "urdu": "اللہ پاک ہے اپنی تعریف کے ساتھ، اللہ عظمت والا پاک ہے",
       "english": "Glory be to Allah and praise Him; Glory be to Allah the Supreme.",
       "fazilat": "Two phrases light on the tongue, heavy on the scale, and beloved to the Most Merciful. (Bukhari & Muslim)",
       "defaultCount": 100,
@@ -146,9 +146,9 @@
       "id": "lahawla",
       "name": "La Hawla wa La Quwwata",
       "category": "Tasbihat",
-      "arabic": "┘ä┘Ä╪º ╪¡┘Ä┘ê┘Æ┘ä┘Ä ┘ê┘Ä┘ä┘Ä╪º ┘é┘Å┘ê┘Ä┘æ╪⌐┘Ä ╪Ñ┘É┘ä┘Ä┘æ╪º ╪¿┘É╪º┘ä┘ä┘Ä┘æ┘ç┘É",
+      "arabic": "لَا حَوْلَ وَلَا قُوَّةَ إِلَّا بِاللَّهِ",
       "translit": "La hawla wa la quwwata illa billah",
-      "urdu": "┘å█î┌⌐█î ┌⌐╪▒┘å█Æ ┌⌐█î ╪╖╪º┘é╪¬ ╪º┘ê╪▒ ╪¿╪▒╪º╪ª█î ╪│█Æ ╪¿┌å┘å█Æ ┌⌐█î ┘é┘ê╪¬ ╪╡╪▒┘ü ╪º┘ä┘ä█ü █ü█î ┌⌐█î ╪╖╪▒┘ü ╪│█Æ █ü█Æ",
+      "urdu": "نیکی کرنے کی طاقت اور برائی سے بچنے کی قوت صرف اللہ ہی کی طرف سے ہے",
       "english": "There is no power nor strength except through Allah.",
       "fazilat": "A treasure from the treasures of Paradise. (Sahih al-Bukhari)",
       "defaultCount": 100,
@@ -156,39 +156,39 @@
         "la hawla",
         "quwwata",
         "hawqala",
-        "┘ä╪º ╪¡┘ê┘ä"
+        "لا حول"
       ]
     },
     {
       "id": "hasbunallah",
       "name": "HasbunAllahu wa Ni'mal Wakeel",
       "category": "Tasbihat",
-      "arabic": "╪¡┘Ä╪│┘Æ╪¿┘Å┘å┘Ä╪º ╪º┘ä┘ä┘Ä┘æ┘ç┘Å ┘ê┘Ä┘å┘É╪╣┘Æ┘à┘Ä ╪º┘ä┘Æ┘ê┘Ä┘â┘É┘è┘ä┘Å",
+      "arabic": "حَسْبُنَا اللَّهُ وَنِعْمَ الْوَكِيلُ",
       "translit": "HasbunAllahu wa ni'mal wakeel",
-      "urdu": "█ü┘à█î┌║ ╪º┘ä┘ä█ü ┌⌐╪º┘ü█î █ü█Æ ╪º┘ê╪▒ ┘ê█ü ╪¿█ü╪¬╪▒█î┘å ┌⌐╪º╪▒╪│╪º╪▓ █ü█Æ",
+      "urdu": "ہمیں اللہ کافی ہے اور وہ بہترین کارساز ہے",
       "english": "Allah is sufficient for us, and He is the best Disposer of affairs.",
       "fazilat": "Spoken by Prophet Ibrahim (AS) and the believers in times of immense challenge for divine sufficiency.",
       "defaultCount": 100,
       "keywords": [
         "hasbunallah",
         "wakeel",
-        "╪¡╪│╪¿┘å╪º ╪º┘ä┘ä█ü"
+        "حسبنا اللہ"
       ]
     },
     {
       "id": "ayat_kursi",
       "name": "Ayat al-Kursi",
       "category": "Subah",
-      "arabic": "╪º┘ä┘ä┘Ä┘æ┘ç┘Å ┘ä┘Ä╪º ╪Ñ┘É┘ä┘Ä┘░┘ç┘Ä ╪Ñ┘É┘ä┘Ä┘æ╪º ┘ç┘Å┘ê┘Ä ╪º┘ä┘Æ╪¡┘Ä┘è┘Å┘æ ╪º┘ä┘Æ┘é┘Ä┘è┘Å┘æ┘ê┘à┘Å █Ü ┘ä┘Ä╪º ╪¬┘Ä╪ú┘Æ╪«┘Å╪░┘Å┘ç┘Å ╪│┘É┘å┘Ä╪⌐┘î ┘ê┘Ä┘ä┘Ä╪º ┘å┘Ä┘ê┘Æ┘à┘î █Ü ┘ä┘Ä┘æ┘ç┘Å ┘à┘Ä╪º ┘ü┘É┘è ╪º┘ä╪│┘Ä┘æ┘à┘Ä╪º┘ê┘Ä╪º╪¬┘É ┘ê┘Ä┘à┘Ä╪º ┘ü┘É┘è ╪º┘ä┘Æ╪ú┘Ä╪▒┘Æ╪╢┘É █ù ┘à┘Ä┘å ╪░┘Ä╪º ╪º┘ä┘Ä┘æ╪░┘É┘è ┘è┘Ä╪┤┘Æ┘ü┘Ä╪╣┘Å ╪╣┘É┘å╪»┘Ä┘ç┘Å ╪Ñ┘É┘ä┘Ä┘æ╪º ╪¿┘É╪Ñ┘É╪░┘Æ┘å┘É┘ç┘É █Ü ┘è┘Ä╪╣┘Æ┘ä┘Ä┘à┘Å ┘à┘Ä╪º ╪¿┘Ä┘è┘Æ┘å┘Ä ╪ú┘Ä┘è┘Æ╪»┘É┘è┘ç┘É┘à┘Æ ┘ê┘Ä┘à┘Ä╪º ╪«┘Ä┘ä┘Æ┘ü┘Ä┘ç┘Å┘à┘Æ █û ┘ê┘Ä┘ä┘Ä╪º ┘è┘Å╪¡┘É┘è╪╖┘Å┘ê┘å┘Ä ╪¿┘É╪┤┘Ä┘è┘Æ╪í┘ì ┘à┘É┘æ┘å┘Æ ╪╣┘É┘ä┘Æ┘à┘É┘ç┘É ╪Ñ┘É┘ä┘Ä┘æ╪º ╪¿┘É┘à┘Ä╪º ╪┤┘Ä╪º╪í┘Ä █Ü ┘ê┘Ä╪│┘É╪╣┘Ä ┘â┘Å╪▒┘Æ╪│┘É┘è┘Å┘æ┘ç┘Å ╪º┘ä╪│┘Ä┘æ┘à┘Ä╪º┘ê┘Ä╪º╪¬┘É ┘ê┘Ä╪º┘ä┘Æ╪ú┘Ä╪▒┘Æ╪╢┘Ä █û ┘ê┘Ä┘ä┘Ä╪º ┘è┘Ä╪ª┘Å┘ê╪»┘Å┘ç┘Å ╪¡┘É┘ü┘Æ╪╕┘Å┘ç┘Å┘à┘Ä╪º █Ü ┘ê┘Ä┘ç┘Å┘ê┘Ä ╪º┘ä┘Æ╪╣┘Ä┘ä┘É┘è┘Å┘æ ╪º┘ä┘Æ╪╣┘Ä╪╕┘É┘è┘à┘Å",
+      "arabic": "اللَّهُ لَا إِلَٰهَ إِلَّا هُوَ الْحَيُّ الْقَيُّومُ ۚ لَا تَأْخُذُهُ سِنَةٌ وَلَا نَوْمٌ ۚ لَّهُ مَا فِي السَّمَاوَاتِ وَمَا فِي الْأَرْضِ ۗ مَن ذَا الَّذِي يَشْفَعُ عِندَهُ إِلَّا بِإِذْنِهِ ۚ يَعْلَمُ مَا بَيْنَ أَيْدِيهِمْ وَمَا خَلْفَهُمْ ۖ وَلَا يُحِيطُونَ بِشَيْءٍ مِّنْ عِلْمِهِ إِلَّا بِمَا شَاءَ ۚ وَسِعَ كُرْسِيُّهُ السَّمَاوَاتِ وَالْأَرْضَ ۖ وَلَا يَئُودُهُ حِفْظُهُمَا ۚ وَهُوَ الْعَلِيُّ الْعَظِيمُ",
       "translit": "Allahu la ilaha illa Huwal-Hayyul-Qayyum, la ta'khudhuhu sinatun wa la nawm...",
-      "urdu": "╪º┘ä┘ä█ü ┘ê█ü █ü█Æ ╪¼╪│ ┌⌐█Æ ╪│┘ê╪º ┌⌐┘ê╪ª█î ┘à╪╣╪¿┘ê╪» ┘å█ü█î┌║╪î ┘ê█ü ╪▓┘å╪»█ü ╪º┘ê╪▒ ╪│╪¿ ┌⌐╪º ╪¬┌╛╪º┘à┘å█Æ ┘ê╪º┘ä╪º █ü█Æ╪î ╪º╪│█Æ ┘å█ü ╪º┘ê┘å┌»┌╛ ╪ó╪¬█î █ü█Æ ┘å█ü ┘å█î┘å╪»...",
-      "english": "Allah ΓÇö there is no deity except Him, the Ever-Living, the Sustainer of all existence. Neither drowsiness overtakes Him nor sleep...",
+      "urdu": "اللہ وہ ہے جس کے سوا کوئی معبود نہیں، وہ زندہ اور سب کا تھامنے والا ہے، اسے نہ اونگھ آتی ہے نہ نیند...",
+      "english": "Allah — there is no deity except Him, the Ever-Living, the Sustainer of all existence. Neither drowsiness overtakes Him nor sleep...",
       "fazilat": "Whoever recites it in the morning is protected until evening, and whoever recites it after every obligatory prayer enters Paradise. (An-Nasa'i)",
       "defaultCount": 1,
       "keywords": [
         "ayat al kursi",
         "kursi",
-        "╪ó█î╪¬ ╪º┘ä┌⌐╪▒╪│█î",
+        "آیت الکرسی",
         "morning",
         "subah"
       ]
@@ -197,9 +197,9 @@
       "id": "surah_ikhlas",
       "name": "Surah Al-Ikhlas (3 Quls)",
       "category": "Subah",
-      "arabic": "┘é┘Å┘ä┘Æ ┘ç┘Å┘ê┘Ä ╪º┘ä┘ä┘Ä┘æ┘ç┘Å ╪ú┘Ä╪¡┘Ä╪»┘î █¥ ╪º┘ä┘ä┘Ä┘æ┘ç┘Å ╪º┘ä╪╡┘Ä┘æ┘à┘Ä╪»┘Å █¥ ┘ä┘Ä┘à┘Æ ┘è┘Ä┘ä┘É╪»┘Æ ┘ê┘Ä┘ä┘Ä┘à┘Æ ┘è┘Å┘ê┘ä┘Ä╪»┘Æ █¥ ┘ê┘Ä┘ä┘Ä┘à┘Æ ┘è┘Ä┘â┘Å┘å ┘ä┘Ä┘æ┘ç┘Å ┘â┘Å┘ü┘Å┘ê┘ï╪º ╪ú┘Ä╪¡┘Ä╪»┘î",
+      "arabic": "قُلْ هُوَ اللَّهُ أَحَدٌ ۝ اللَّهُ الصَّمَدُ ۝ لَمْ يَلِدْ وَلَمْ يُولَدْ ۝ وَلَمْ يَكُن لَّهُ كُفُوًا أَحَدٌ",
       "translit": "Qul Huwallahu Ahad. Allahus-Samad. Lam yalid wa lam yulad. Wa lam yakun lahu kufuwan ahad.",
-      "urdu": "┌⌐█ü█ü ╪»█î╪¼█î█Æ ┘ê█ü ╪º┘ä┘ä█ü ╪º█î┌⌐ █ü█Æ╪î ╪º┘ä┘ä█ü ╪¿█Æ ┘å█î╪º╪▓ █ü█Æ╪î ┘å█ü ╪º╪│ ┘å█Æ ┌⌐╪│█î ┌⌐┘ê ╪¼┘å╪º ╪º┘ê╪▒ ┘å█ü ┘ê█ü ╪¼┘å╪º ┌»█î╪º╪î ╪º┘ê╪▒ ╪º╪│ ┌⌐╪º ┌⌐┘ê╪ª█î █ü┘à╪│╪▒ ┘å█ü█î┌║",
+      "urdu": "کہہ دیجیے وہ اللہ ایک ہے، اللہ بے نیاز ہے، نہ اس نے کسی کو جنا اور نہ وہ جنا گیا، اور اس کا کوئی ہمسر نہیں",
       "english": "Say, He is Allah, One. Allah, the Eternal Refuge. He neither begets nor is born, nor is there to Him any equivalent.",
       "fazilat": "Reciting Surah Al-Ikhlas, Al-Falaq, and An-Nas 3 times morning and evening suffices against every harm. (Abu Dawud, Tirmidhi)",
       "defaultCount": 3,
@@ -207,7 +207,7 @@
         "ikhlas",
         "qul",
         "3 quls",
-        "╪º╪«┘ä╪º╪╡",
+        "اخلاص",
         "subah",
         "shaam"
       ]
@@ -216,9 +216,9 @@
       "id": "surah_falaq",
       "name": "Surah Al-Falaq (3 Quls)",
       "category": "Subah",
-      "arabic": "┘é┘Å┘ä┘Æ ╪ú┘Ä╪╣┘Å┘ê╪░┘Å ╪¿┘É╪▒┘Ä╪¿┘É┘æ ╪º┘ä┘Æ┘ü┘Ä┘ä┘Ä┘é┘É █¥ ┘à┘É┘å ╪┤┘Ä╪▒┘É┘æ ┘à┘Ä╪º ╪«┘Ä┘ä┘Ä┘é┘Ä █¥ ┘ê┘Ä┘à┘É┘å ╪┤┘Ä╪▒┘É┘æ ╪║┘Ä╪º╪│┘É┘é┘ì ╪Ñ┘É╪░┘Ä╪º ┘ê┘Ä┘é┘Ä╪¿┘Ä █¥ ┘ê┘Ä┘à┘É┘å ╪┤┘Ä╪▒┘É┘æ ╪º┘ä┘å┘Ä┘æ┘ü┘Ä┘æ╪º╪½┘Ä╪º╪¬┘É ┘ü┘É┘è ╪º┘ä┘Æ╪╣┘Å┘é┘Ä╪»┘É █¥ ┘ê┘Ä┘à┘É┘å ╪┤┘Ä╪▒┘É┘æ ╪¡┘Ä╪º╪│┘É╪»┘ì ╪Ñ┘É╪░┘Ä╪º ╪¡┘Ä╪│┘Ä╪»┘Ä",
+      "arabic": "قُلْ أَعُوذُ بِرَبِّ الْفَلَقِ ۝ مِن شَرِّ مَا خَلَقَ ۝ وَمِن شَرِّ غَاسِقٍ إِذَا وَقَبَ ۝ وَمِن شَرِّ النَّفَّاثَاتِ فِي الْعُقَدِ ۝ وَمِن شَرِّ حَاسِدٍ إِذَا حَسَدَ",
       "translit": "Qul a'udhu bi Rabbil-falaq. Min sharri ma khalaq. Wa min sharri ghasiqin idha waqab. Wa min sharrin-naffathati fil-'uqad. Wa min sharri hasidin idha hasad.",
-      "urdu": "┌⌐█ü█ü ╪»█î╪¼█î█Æ ┘à█î┌║ ╪╡╪¿╪¡ ┌⌐█Æ ╪▒╪¿ ┌⌐█î ┘╛┘å╪º█ü ┘à╪º┘å┌»╪¬╪º █ü┘ê┌║╪î █ü╪▒ ╪º╪│ ┌å█î╪▓ ┌⌐█Æ ╪┤╪▒ ╪│█Æ ╪¼┘ê ╪º╪│ ┘å█Æ ┘╛█î╪»╪º ┌⌐█î╪î ╪º┘ê╪▒ ╪¡╪│╪» ┌⌐╪▒┘å█Æ ┘ê╪º┘ä█Æ ┌⌐█Æ ╪┤╪▒ ╪│█Æ",
+      "urdu": "کہہ دیجیے میں صبح کے رب کی پناہ مانگتا ہوں، ہر اس چیز کے شر سے جو اس نے پیدا کی، اور حسد کرنے والے کے شر سے",
       "english": "Say, I seek refuge in the Lord of daybreak from the evil of that which He created, and from the evil of the envier when he envies.",
       "fazilat": "Recite 3 times morning, evening, and before sleep for complete divine protection. (Abu Dawud)",
       "defaultCount": 3,
@@ -226,7 +226,7 @@
         "falaq",
         "qul",
         "3 quls",
-        "┘ü┘ä┘é",
+        "فلق",
         "subah",
         "shaam"
       ]
@@ -235,9 +235,9 @@
       "id": "surah_nas",
       "name": "Surah An-Nas (3 Quls)",
       "category": "Subah",
-      "arabic": "┘é┘Å┘ä┘Æ ╪ú┘Ä╪╣┘Å┘ê╪░┘Å ╪¿┘É╪▒┘Ä╪¿┘É┘æ ╪º┘ä┘å┘Ä┘æ╪º╪│┘É █¥ ┘à┘Ä┘ä┘É┘â┘É ╪º┘ä┘å┘Ä┘æ╪º╪│┘É █¥ ╪Ñ┘É┘ä┘Ä┘░┘ç┘É ╪º┘ä┘å┘Ä┘æ╪º╪│┘É █¥ ┘à┘É┘å ╪┤┘Ä╪▒┘É┘æ ╪º┘ä┘Æ┘ê┘Ä╪│┘Æ┘ê┘Ä╪º╪│┘É ╪º┘ä┘Æ╪«┘Ä┘å┘Ä┘æ╪º╪│┘É █¥ ╪º┘ä┘Ä┘æ╪░┘É┘è ┘è┘Å┘ê┘Ä╪│┘Æ┘ê┘É╪│┘Å ┘ü┘É┘è ╪╡┘Å╪»┘Å┘ê╪▒┘É ╪º┘ä┘å┘Ä┘æ╪º╪│┘É █¥ ┘à┘É┘å┘Ä ╪º┘ä┘Æ╪¼┘É┘å┘Ä┘æ╪⌐┘É ┘ê┘Ä╪º┘ä┘å┘Ä┘æ╪º╪│┘É",
+      "arabic": "قُلْ أَعُوذُ بِرَبِّ النَّاسِ ۝ مَلِكِ النَّاسِ ۝ إِلَٰهِ النَّاسِ ۝ مِن شَرِّ الْوَسْوَاسِ الْخَنَّاسِ ۝ الَّذِي يُوَسْوِسُ فِي صُدُورِ النَّاسِ ۝ مِنَ الْجِنَّةِ وَالنَّاسِ",
       "translit": "Qul a'udhu bi Rabbin-nas. Malikin-nas. Ilahin-nas. Min sharril-waswasil-khannas. Alladhi yuwaswisu fi sudurin-nas. Minal-jinnati wan-nas.",
-      "urdu": "┌⌐█ü█ü ╪»█î╪¼█î█Æ ┘à█î┌║ ┘ä┘ê┌»┘ê┌║ ┌⌐█Æ ╪▒╪¿╪î ┘ä┘ê┌»┘ê┌║ ┌⌐█Æ ╪¿╪º╪»╪┤╪º█ü ╪º┘ê╪▒ ┘ä┘ê┌»┘ê┌║ ┌⌐█Æ ┘à╪╣╪¿┘ê╪» ┌⌐█î ┘╛┘å╪º█ü ┘à╪º┘å┌»╪¬╪º █ü┘ê┌║╪î ┘ê╪│┘ê╪│█ü ┌ê╪º┘ä┘å█Æ ┘ê╪º┘ä█Æ ┌⌐█Æ ╪┤╪▒ ╪│█Æ",
+      "urdu": "کہہ دیجیے میں لوگوں کے رب، لوگوں کے بادشاہ اور لوگوں کے معبود کی پناہ مانگتا ہوں، وسوسہ ڈالنے والے کے شر سے",
       "english": "Say, I seek refuge in the Lord of mankind, the Sovereign of mankind, the God of mankind, from the evil of the retreating whisperer.",
       "fazilat": "Protects the heart from whispers and evil of jinn and mankind. Recite 3 times morning & evening. (Tirmidhi)",
       "defaultCount": 3,
@@ -245,7 +245,7 @@
         "nas",
         "qul",
         "3 quls",
-        "╪º┘ä┘å╪º╪│",
+        "الناس",
         "subah",
         "shaam"
       ]
@@ -254,16 +254,16 @@
       "id": "sayyidul_istighfar",
       "name": "Sayyidul Istighfar",
       "category": "Subah",
-      "arabic": "╪º┘ä┘ä┘Ä┘æ┘ç┘Å┘à┘Ä┘æ ╪ú┘Ä┘å┘Æ╪¬┘Ä ╪▒┘Ä╪¿┘É┘æ┘è ┘ä┘Ä╪º ╪Ñ┘É┘ä┘Ä┘░┘ç┘Ä ╪Ñ┘É┘ä┘Ä┘æ╪º ╪ú┘Ä┘å┘Æ╪¬┘Ä╪î ╪«┘Ä┘ä┘Ä┘é┘Æ╪¬┘Ä┘å┘É┘è ┘ê┘Ä╪ú┘Ä┘å┘Ä╪º ╪╣┘Ä╪¿┘Æ╪»┘Å┘â┘Ä╪î ┘ê┘Ä╪ú┘Ä┘å┘Ä╪º ╪╣┘Ä┘ä┘Ä┘ë┘░ ╪╣┘Ä┘ç┘Æ╪»┘É┘â┘Ä ┘ê┘Ä┘ê┘Ä╪╣┘Æ╪»┘É┘â┘Ä ┘à┘Ä╪º ╪º╪│┘Æ╪¬┘Ä╪╖┘Ä╪╣┘Æ╪¬┘Å╪î ╪ú┘Ä╪╣┘Å┘ê╪░┘Å ╪¿┘É┘â┘Ä ┘à┘É┘å┘Æ ╪┤┘Ä╪▒┘É┘æ ┘à┘Ä╪º ╪╡┘Ä┘å┘Ä╪╣┘Æ╪¬┘Å╪î ╪ú┘Ä╪¿┘Å┘ê╪í┘Å ┘ä┘Ä┘â┘Ä ╪¿┘É┘å┘É╪╣┘Æ┘à┘Ä╪¬┘É┘â┘Ä ╪╣┘Ä┘ä┘Ä┘è┘Ä┘æ╪î ┘ê┘Ä╪ú┘Ä╪¿┘Å┘ê╪í┘Å ╪¿┘É╪░┘Ä┘å┘Æ╪¿┘É┘è ┘ü┘Ä╪º╪║┘Æ┘ü┘É╪▒┘Æ ┘ä┘É┘è ┘ü┘Ä╪Ñ┘É┘å┘Ä┘æ┘ç┘Å ┘ä┘Ä╪º ┘è┘Ä╪║┘Æ┘ü┘É╪▒┘Å ╪º┘ä╪░┘Å┘æ┘å┘Å┘ê╪¿┘Ä ╪Ñ┘É┘ä┘Ä┘æ╪º ╪ú┘Ä┘å┘Æ╪¬┘Ä",
+      "arabic": "اللَّهُمَّ أَنْتَ رَبِّي لَا إِلَٰهَ إِلَّا أَنْتَ، خَلَقْتَنِي وَأَنَا عَبْدُكَ، وَأَنَا عَلَىٰ عَهْدِكَ وَوَعْدِكَ مَا اسْتَطَعْتُ، أَعُوذُ بِكَ مِنْ شَرِّ مَا صَنَعْتُ، أَبُوءُ لَكَ بِنِعْمَتِكَ عَلَيَّ، وَأَبُوءُ بِذَنْبِي فَاغْفِرْ لِي فَإِنَّهُ لَا يَغْفِرُ الذُّنُوبَ إِلَّا أَنْتَ",
       "translit": "Allahumma Anta Rabbi la ilaha illa Anta, khalaqtani wa ana 'abduka, wa ana 'ala 'ahdika wa wa'dika mastata'tu...",
-      "urdu": "╪º█Æ ╪º┘ä┘ä█ü! ╪¬┘ê ┘à█î╪▒╪º ╪▒╪¿ █ü█Æ╪î ╪¬█î╪▒█Æ ╪│┘ê╪º ┌⌐┘ê╪ª█î ┘à╪╣╪¿┘ê╪» ┘å█ü█î┌║╪î ╪¬┘ê ┘å█Æ ┘à╪¼┌╛█Æ ┘╛█î╪»╪º ┌⌐█î╪º ╪º┘ê╪▒ ┘à█î┌║ ╪¬█î╪▒╪º ╪¿┘å╪»█ü █ü┘ê┌║╪î ┘╛╪│ ┘à╪¼┌╛█Æ ╪¿╪«╪┤ ╪»█Æ ┌⌐█î┘ê┘å┌⌐█ü ╪¬█î╪▒█Æ ╪│┘ê╪º ┌⌐┘ê╪ª█î ┌»┘å╪º█ü ┘à╪╣╪º┘ü ┘å█ü█î┌║ ┌⌐╪▒ ╪│┌⌐╪¬╪º",
+      "urdu": "اے اللہ! تو میرا رب ہے، تیرے سوا کوئی معبود نہیں، تو نے مجھے پیدا کیا اور میں تیرا بندہ ہوں، پس مجھے بخش دے کیونکہ تیرے سوا کوئی گناہ معاف نہیں کر سکتا",
       "english": "O Allah, You are my Lord, none has the right to be worshipped except You. You created me and I am Your servant... forgive me, for none forgives sins except You.",
       "fazilat": "Chief of all prayers for forgiveness; reciting with conviction morning & evening grants Paradise. (Sahih al-Bukhari)",
       "defaultCount": 1,
       "keywords": [
         "sayyidul istighfar",
         "chief forgiveness",
-        "╪│█î╪» ╪º┘ä╪º╪│╪¬╪║┘ü╪º╪▒",
+        "سید الاستغفار",
         "subah",
         "shaam"
       ]
@@ -272,9 +272,9 @@
       "id": "subah_asbahna",
       "name": "Subah Dua (Asbahna)",
       "category": "Subah",
-      "arabic": "╪ú┘Ä╪╡┘Æ╪¿┘Ä╪¡┘Æ┘å┘Ä╪º ┘ê┘Ä╪ú┘Ä╪╡┘Æ╪¿┘Ä╪¡┘Ä ╪º┘ä┘Æ┘à┘Å┘ä┘Æ┘â┘Å ┘ä┘É┘ä┘Ä┘æ┘ç┘É ┘ê┘Ä╪º┘ä┘Æ╪¡┘Ä┘à┘Æ╪»┘Å ┘ä┘É┘ä┘Ä┘æ┘ç┘É╪î ┘ä┘Ä╪º ╪Ñ┘É┘ä┘Ä┘ç┘Ä ╪Ñ┘É┘ä┘Ä┘æ╪º ╪º┘ä┘ä┘Ä┘æ┘ç┘Å ┘ê┘Ä╪¡┘Æ╪»┘Ä┘ç┘Å ┘ä┘Ä╪º ╪┤┘Ä╪▒┘É┘è┘â┘Ä ┘ä┘Ä┘ç┘Å╪î ┘ä┘Ä┘ç┘Å ╪º┘ä┘Æ┘à┘Å┘ä┘Æ┘â┘Å ┘ê┘Ä┘ä┘Ä┘ç┘Å ╪º┘ä┘Æ╪¡┘Ä┘à┘Æ╪»┘Å╪î ┘ê┘Ä┘ç┘Å┘ê┘Ä ╪╣┘Ä┘ä┘Ä┘ë ┘â┘Å┘ä┘É┘æ ╪┤┘Ä┘è┘Æ╪í┘ì ┘é┘Ä╪»┘É┘è╪▒┘î╪î ╪▒┘Ä╪¿┘É┘æ ╪ú┘Ä╪│┘Æ╪ú┘Ä┘ä┘Å┘â┘Ä ╪«┘Ä┘è┘Æ╪▒┘Ä ┘à┘Ä╪º ┘ü┘É┘è ┘ç┘Ä╪░┘Ä╪º ╪º┘ä┘Æ┘è┘Ä┘ê┘Æ┘à┘É ┘ê┘Ä╪«┘Ä┘è┘Æ╪▒┘Ä ┘à┘Ä╪º ╪¿┘Ä╪╣┘Æ╪»┘Ä┘ç┘Å╪î ┘ê┘Ä╪ú┘Ä╪╣┘Å┘ê╪░┘Å ╪¿┘É┘â┘Ä ┘à┘É┘å┘Æ ╪┤┘Ä╪▒┘É┘æ ┘ç┘Ä╪░┘Ä╪º ╪º┘ä┘Æ┘è┘Ä┘ê┘Æ┘à┘É ┘ê┘Ä╪┤┘Ä╪▒┘É┘æ ┘à┘Ä╪º ╪¿┘Ä╪╣┘Æ╪»┘Ä┘ç┘Å╪î ╪▒┘Ä╪¿┘É┘æ ╪ú┘Ä╪╣┘Å┘ê╪░┘Å ╪¿┘É┘â┘Ä ┘à┘É┘å┘Ä ╪º┘ä┘Æ┘â┘Ä╪│┘Ä┘ä┘É ┘ê┘Ä╪│┘Å┘ê╪í┘É ╪º┘ä┘Æ┘â┘É╪¿┘Ä╪▒┘É╪î ╪▒┘Ä╪¿┘É┘æ ╪ú┘Ä╪╣┘Å┘ê╪░┘Å ╪¿┘É┘â┘Ä ┘à┘É┘å┘Æ ╪╣┘Ä╪░┘Ä╪º╪¿┘ì ┘ü┘É┘è ╪º┘ä┘å┘Ä┘æ╪º╪▒┘É ┘ê┘Ä╪╣┘Ä╪░┘Ä╪º╪¿┘ì ┘ü┘É┘è ╪º┘ä┘Æ┘é┘Ä╪¿┘Æ╪▒┘É",
+      "arabic": "أَصْبَحْنَا وَأَصْبَحَ الْمُلْكُ لِلَّهِ وَالْحَمْدُ لِلَّهِ، لَا إِلَهَ إِلَّا اللَّهُ وَحْدَهُ لَا شَرِيكَ لَهُ، لَهُ الْمُلْكُ وَلَهُ الْحَمْدُ، وَهُوَ عَلَى كُلِّ شَيْءٍ قَدِيرٌ، رَبِّ أَسْأَلُكَ خَيْرَ مَا فِي هَذَا الْيَوْمِ وَخَيْرَ مَا بَعْدَهُ، وَأَعُوذُ بِكَ مِنْ شَرِّ هَذَا الْيَوْمِ وَشَرِّ مَا بَعْدَهُ، رَبِّ أَعُوذُ بِكَ مِنَ الْكَسَلِ وَسُوءِ الْكِبَرِ، رَبِّ أَعُوذُ بِكَ مِنْ عَذَابٍ فِي النَّارِ وَعَذَابٍ فِي الْقَبْرِ",
       "translit": "Asbahna wa asbahal-mulku lillahi wal-hamdulillah, la ilaha illallahu wahdahu la sharika lah, lahul-mulku wa lahul-hamdu wa Huwa 'ala kulli shay'in Qadir. Rabbi as'aluka khayra ma fi hadhal-yawmi wa khayra ma ba'dah, wa a'udhu bika min sharri hadhal-yawmi wa sharri ma ba'dah. Rabbi a'udhu bika minal-kasali wa su'il-kibar. Rabbi a'udhu bika min 'adhabin fin-nari wa 'adhabin fil-qabr",
-      "urdu": "█ü┘à ┘å█Æ ╪╡╪¿╪¡ ┌⌐█î ╪º┘ê╪▒ ╪¬┘à╪º┘à ╪¿╪º╪»╪┤╪º█ü█î ╪º┘ä┘ä█ü ┌⌐█Æ ┘ä█î█Æ █ü█Æ ╪º┘ê╪▒ ╪¬┘à╪º┘à ╪¬╪╣╪▒█î┘ü ╪º┘ä┘ä█ü ┌⌐█Æ ┘ä█î█Æ █ü█Æ╪î ╪º┘ä┘ä█ü ┌⌐█Æ ╪│┘ê╪º ┌⌐┘ê╪ª█î ┘à╪╣╪¿┘ê╪» ┘å█ü█î┌║ ┘ê█ü ╪º┌⌐█î┘ä╪º █ü█Æ╪î ╪º╪│ ┌⌐╪º ┌⌐┘ê╪ª█î ╪┤╪▒█î┌⌐ ┘å█ü█î┌║╪î ╪º╪│█î ┌⌐█î ╪¿╪º╪»╪┤╪º█ü█î ╪º┘ê╪▒ ╪º╪│█î ┌⌐█î ╪¬╪╣╪▒█î┘ü █ü█Æ ╪º┘ê╪▒ ┘ê█ü █ü╪▒ ┌å█î╪▓ ┘╛╪▒ ┘é╪º╪»╪▒ █ü█Æ╪î ╪º█Æ ╪▒╪¿! ┘à█î┌║ ╪¬╪¼┌╛ ╪│█Æ ╪º╪│ ╪»┘å ┌⌐█î ╪¿┌╛┘ä╪º╪ª█î ╪º┘ê╪▒ ╪º╪│ ┌⌐█Æ ╪¿╪╣╪» ┌⌐█î ╪¿┌╛┘ä╪º╪ª█î ┘à╪º┘å┌»╪¬╪º █ü┘ê┌║╪î ╪º┘ê╪▒ ╪º╪│ ╪»┘å ┌⌐█Æ ╪┤╪▒ ╪º┘ê╪▒ ╪º╪│ ┌⌐█Æ ╪¿╪╣╪» ┌⌐█Æ ╪┤╪▒ ╪│█Æ ╪¬█î╪▒█î ┘╛┘å╪º█ü ┘à╪º┘å┌»╪¬╪º █ü┘ê┌║╪î ╪º█Æ ╪▒╪¿! ┘à█î┌║ ╪│╪│╪¬█î ╪º┘ê╪▒ ╪¿┌æ┌╛╪º┘╛█Æ ┌⌐█î ╪«╪▒╪º╪¿█î ╪│█Æ ╪¬█î╪▒█î ┘╛┘å╪º█ü ┘à╪º┘å┌»╪¬╪º █ü┘ê┌║╪î ╪º█Æ ╪▒╪¿! ┘à█î┌║ ╪ó┌» ┌⌐█Æ ╪╣╪░╪º╪¿ ╪º┘ê╪▒ ┘é╪¿╪▒ ┌⌐█Æ ╪╣╪░╪º╪¿ ╪│█Æ ╪¬█î╪▒█î ┘╛┘å╪º█ü ┘à╪º┘å┌»╪¬╪º █ü┘ê┌║",
+      "urdu": "ہم نے صبح کی اور تمام بادشاہی اللہ کے لیے ہے اور تمام تعریف اللہ کے لیے ہے، اللہ کے سوا کوئی معبود نہیں وہ اکیلا ہے، اس کا کوئی شریک نہیں، اسی کی بادشاہی اور اسی کی تعریف ہے اور وہ ہر چیز پر قادر ہے، اے رب! میں تجھ سے اس دن کی بھلائی اور اس کے بعد کی بھلائی مانگتا ہوں، اور اس دن کے شر اور اس کے بعد کے شر سے تیری پناہ مانگتا ہوں، اے رب! میں سستی اور بڑھاپے کی خرابی سے تیری پناہ مانگتا ہوں، اے رب! میں آگ کے عذاب اور قبر کے عذاب سے تیری پناہ مانگتا ہوں",
       "english": "We have reached the morning and unto Allah belongs all sovereignty and praise. None has the right to be worshipped except Allah alone, without partner; to Him belongs all sovereignty and praise, and He is over all things Omnipotent. My Lord, I ask You for the good of this day and the good of what follows it, and seek refuge in You from the evil of this day and of what follows it, from laziness and senility, and from torment in the Fire and in the grave.",
       "fazilat": "Authentic Prophetic morning remembrance for gratitude, goodness, and protection throughout the day. (Sahih Muslim 4/2088)",
       "defaultCount": 1,
@@ -282,16 +282,16 @@
         "asbahna",
         "subah",
         "morning",
-        "╪╡╪¿╪¡"
+        "صبح"
       ]
     },
     {
       "id": "subah_bika_asbahna",
       "name": "Allahumma Bika Asbahna",
       "category": "Subah",
-      "arabic": "╪º┘ä┘ä┘Ä┘æ┘ç┘Å┘à┘Ä┘æ ╪¿┘É┘â┘Ä ╪ú┘Ä╪╡┘Æ╪¿┘Ä╪¡┘Æ┘å┘Ä╪º ┘ê┘Ä╪¿┘É┘â┘Ä ╪ú┘Ä┘à┘Æ╪│┘Ä┘è┘Æ┘å┘Ä╪º╪î ┘ê┘Ä╪¿┘É┘â┘Ä ┘å┘Ä╪¡┘Æ┘è┘Ä╪º ┘ê┘Ä╪¿┘É┘â┘Ä ┘å┘Ä┘à┘Å┘ê╪¬┘Å ┘ê┘Ä╪Ñ┘É┘ä┘Ä┘è┘Æ┘â┘Ä ╪º┘ä┘å┘Å┘æ╪┤┘Å┘ê╪▒┘Å",
+      "arabic": "اللَّهُمَّ بِكَ أَصْبَحْنَا وَبِكَ أَمْسَيْنَا، وَبِكَ نَحْيَا وَبِكَ نَمُوتُ وَإِلَيْكَ النُّشُورُ",
       "translit": "Allahumma bika asbahna wa bika amsayna, wa bika nahya wa bika namutu wa ilaykan-nushur",
-      "urdu": "╪º█Æ ╪º┘ä┘ä█ü! ╪¬█î╪▒█î █ü█î ┘à╪»╪» ╪│█Æ █ü┘à ┘å█Æ ╪╡╪¿╪¡ ┌⌐█î ╪º┘ê╪▒ ╪¬█î╪▒█î █ü█î ┘à╪»╪» ╪│█Æ █ü┘à ┘å█Æ ╪┤╪º┘à ┌⌐█î╪î ╪º┘ê╪▒ ╪¬█î╪▒█î █ü█î ┘é╪»╪▒╪¬ ╪│█Æ █ü┘à ╪▓┘å╪»█ü █ü█î┌║ ╪º┘ê╪▒ ╪¬█î╪▒█î █ü█î ╪╖╪▒┘ü ╪│█Æ █ü┘à█î┌║ ┘à┘ê╪¬ ╪ó╪¬█î █ü█Æ ╪º┘ê╪▒ ╪¬█î╪▒█î █ü█î ╪╖╪▒┘ü ╪º┘╣┌╛ ┌⌐╪▒ ╪¼╪º┘å╪º █ü█Æ",
+      "urdu": "اے اللہ! تیری ہی مدد سے ہم نے صبح کی اور تیری ہی مدد سے ہم نے شام کی، اور تیری ہی قدرت سے ہم زندہ ہیں اور تیری ہی طرف سے ہمیں موت آتی ہے اور تیری ہی طرف اٹھ کر جانا ہے",
       "english": "O Allah, by Your leave we have reached the morning and by Your leave we have reached the evening, by Your leave we live and die, and unto You is our resurrection.",
       "fazilat": "Authentic Prophetic morning supplication affirming total reliance on Allah. (At-Tirmidhi 5/466)",
       "defaultCount": 1,
@@ -300,17 +300,17 @@
         "nushur",
         "subah",
         "morning",
-        "╪╡╪¿╪¡"
+        "صبح"
       ]
     },
     {
       "id": "subah_ushhiduka",
       "name": "Subah Witnessing Dua (4x)",
       "category": "Subah",
-      "arabic": "╪º┘ä┘ä┘Ä┘æ┘ç┘Å┘à┘Ä┘æ ╪Ñ┘É┘å┘É┘æ┘è ╪ú┘Ä╪╡┘Æ╪¿┘Ä╪¡┘Æ╪¬┘Å ╪ú┘Å╪┤┘Æ┘ç┘É╪»┘Å┘â┘Ä╪î ┘ê┘Ä╪ú┘Å╪┤┘Æ┘ç┘É╪»┘Å ╪¡┘Ä┘à┘Ä┘ä┘Ä╪⌐┘Ä ╪╣┘Ä╪▒┘Æ╪┤┘É┘â┘Ä╪î ┘ê┘Ä┘à┘Ä┘ä┘Ä╪º╪ª┘É┘â┘Ä╪¬┘É┘â┘Ä╪î ┘ê┘Ä╪¼┘Ä┘à┘É┘è╪╣┘Ä ╪«┘Ä┘ä┘Æ┘é┘É┘â┘Ä╪î ╪ú┘Ä┘å┘Ä┘æ┘â┘Ä ╪ú┘Ä┘å┘Æ╪¬┘Ä ╪º┘ä┘ä┘Ä┘æ┘ç┘Å ┘ä┘Ä╪º ╪Ñ┘É┘ä┘Ä┘ç┘Ä ╪Ñ┘É┘ä┘Ä┘æ╪º ╪ú┘Ä┘å┘Æ╪¬┘Ä ┘ê┘Ä╪¡┘Æ╪»┘Ä┘â┘Ä ┘ä┘Ä╪º ╪┤┘Ä╪▒┘É┘è┘â┘Ä ┘ä┘Ä┘â┘Ä╪î ┘ê┘Ä╪ú┘Ä┘å┘Ä┘æ ┘à┘Å╪¡┘Ä┘à┘Ä┘æ╪»┘ï╪º ╪╣┘Ä╪¿┘Æ╪»┘Å┘â┘Ä ┘ê┘Ä╪▒┘Ä╪│┘Å┘ê┘ä┘Å┘â┘Ä",
+      "arabic": "اللَّهُمَّ إِنِّي أَصْبَحْتُ أُشْهِدُكَ، وَأُشْهِدُ حَمَلَةَ عَرْشِكَ، وَمَلَائِكَتِكَ، وَجَمِيعَ خَلْقِكَ، أَنَّكَ أَنْتَ اللَّهُ لَا إِلَهَ إِلَّا أَنْتَ وَحْدَكَ لَا شَرِيكَ لَكَ، وَأَنَّ مُحَمَّدًا عَبْدُكَ وَرَسُولُكَ",
       "translit": "Allahumma inni asbahtu ushhiduka wa ushhidu hamalata 'arshika wa mala'ikataka wa jami'a khalqik, annaka Antallahu la ilaha illa Anta wahdaka la sharika lak, wa anna Muhammadan 'abduka wa rasuluk",
-      "urdu": "╪º█Æ ╪º┘ä┘ä█ü! ╪¿█Æ ╪┤┌⌐ ┘à█î┌║ ┘å█Æ ╪╡╪¿╪¡ ┌⌐█î ╪º╪│ ╪¡╪º┘ä ┘à█î┌║ ┌⌐█ü ┘à█î┌║ ╪¬╪¼┌╛█Æ╪î ╪¬█î╪▒█Æ ╪╣╪▒╪┤ ┌⌐█Æ ╪º┘╣┌╛╪º┘å█Æ ┘ê╪º┘ä█Æ ┘ü╪▒╪┤╪¬┘ê┌║ ┌⌐┘ê╪î ╪¬█î╪▒█Æ ╪¬┘à╪º┘à ┘ü╪▒╪┤╪¬┘ê┌║ ┌⌐┘ê ╪º┘ê╪▒ ╪¬█î╪▒█î ╪│╪º╪▒█î ┘à╪«┘ä┘ê┘é ┌⌐┘ê ┌»┘ê╪º█ü ╪¿┘å╪º╪¬╪º █ü┘ê┌║ ┌⌐█ü ╪¬┘ê █ü█î ╪º┘ä┘ä█ü █ü█Æ╪î ╪¬█î╪▒█Æ ╪│┘ê╪º ┌⌐┘ê╪ª█î ┘à╪╣╪¿┘ê╪» ┘å█ü█î┌║╪î ╪¬┘ê ╪º┌⌐█î┘ä╪º █ü█Æ╪î ╪¬█î╪▒╪º ┌⌐┘ê╪ª█î ╪┤╪▒█î┌⌐ ┘å█ü█î┌║╪î ╪º┘ê╪▒ ┘à╪¡┘à╪» ∩╖║ ╪¬█î╪▒█Æ ╪¿┘å╪»█Æ ╪º┘ê╪▒ ╪¬█î╪▒█Æ ╪▒╪│┘ê┘ä █ü█î┌║",
-      "english": "O Allah, verily I have reached the morning and call on You, the bearers of Your Throne, Your angels, and all of Your creation to witness that You are Allah, none has the right to be worshipped except You alone, without partner, and that Muhammad ∩╖║ is Your servant and Messenger.",
+      "urdu": "اے اللہ! بے شک میں نے صبح کی اس حال میں کہ میں تجھے، تیرے عرش کے اٹھانے والے فرشتوں کو، تیرے تمام فرشتوں کو اور تیری ساری مخلوق کو گواہ بناتا ہوں کہ تو ہی اللہ ہے، تیرے سوا کوئی معبود نہیں، تو اکیلا ہے، تیرا کوئی شریک نہیں، اور محمد ﷺ تیرے بندے اور تیرے رسول ہیں",
+      "english": "O Allah, verily I have reached the morning and call on You, the bearers of Your Throne, Your angels, and all of Your creation to witness that You are Allah, none has the right to be worshipped except You alone, without partner, and that Muhammad ﷺ is Your servant and Messenger.",
       "fazilat": "Whoever recites this four times in the morning or evening, Allah frees him from the Fire. (Abu Dawud 4/317)",
       "defaultCount": 4,
       "keywords": [
@@ -325,9 +325,9 @@
       "id": "subah_nimah",
       "name": "Subah Gratitude (Ma Asbaha Bi)",
       "category": "Subah",
-      "arabic": "╪º┘ä┘ä┘Ä┘æ┘ç┘Å┘à┘Ä┘æ ┘à┘Ä╪º ╪ú┘Ä╪╡┘Æ╪¿┘Ä╪¡┘Ä ╪¿┘É┘è ┘à┘É┘å┘Æ ┘å┘É╪╣┘Æ┘à┘Ä╪⌐┘ì ╪ú┘Ä┘ê┘Æ ╪¿┘É╪ú┘Ä╪¡┘Ä╪»┘ì ┘à┘É┘å┘Æ ╪«┘Ä┘ä┘Æ┘é┘É┘â┘Ä╪î ┘ü┘Ä┘à┘É┘å┘Æ┘â┘Ä ┘ê┘Ä╪¡┘Æ╪»┘Ä┘â┘Ä ┘ä┘Ä╪º ╪┤┘Ä╪▒┘É┘è┘â┘Ä ┘ä┘Ä┘â┘Ä╪î ┘ü┘Ä┘ä┘Ä┘â┘Ä ╪º┘ä┘Æ╪¡┘Ä┘à┘Æ╪»┘Å ┘ê┘Ä┘ä┘Ä┘â┘Ä ╪º┘ä╪┤┘Å┘æ┘â┘Æ╪▒┘Å",
+      "arabic": "اللَّهُمَّ مَا أَصْبَحَ بِي مِنْ نِعْمَةٍ أَوْ بِأَحَدٍ مِنْ خَلْقِكَ، فَمِنْكَ وَحْدَكَ لَا شَرِيكَ لَكَ، فَلَكَ الْحَمْدُ وَلَكَ الشُّكْرُ",
       "translit": "Allahumma ma asbaha bi min ni'matin aw bi-ahadin min khalqika faminka wahdaka la sharika lak, falakal-hamdu wa lakash-shukr",
-      "urdu": "╪º█Æ ╪º┘ä┘ä█ü! ┘à╪¼┌╛ ┘╛╪▒ █î╪º ╪¬█î╪▒█î ┘à╪«┘ä┘ê┘é ┘à█î┌║ ╪│█Æ ┌⌐╪│█î ┘╛╪▒ ╪¼┘ê ╪¿┌╛█î ┘å╪╣┘à╪¬ ╪╡╪¿╪¡ ┌⌐█Æ ┘ê┘é╪¬ ╪ó╪ª█î █ü█Æ╪î ┘ê█ü ╪╡╪▒┘ü ╪¬█î╪▒█î █ü█î ╪╖╪▒┘ü ╪│█Æ █ü█Æ╪î ╪¬█î╪▒╪º ┌⌐┘ê╪ª█î ╪┤╪▒█î┌⌐ ┘å█ü█î┌║╪î ┘╛╪│ ╪¬┘à╪º┘à ╪¬╪╣╪▒█î┘ü█î┌║ ╪º┘ê╪▒ ╪┤┌⌐╪▒ ╪¬█î╪▒█Æ █ü█î ┘ä█î█Æ █ü█î┌║",
+      "urdu": "اے اللہ! مجھ پر یا تیری مخلوق میں سے کسی پر جو بھی نعمت صبح کے وقت آئی ہے، وہ صرف تیری ہی طرف سے ہے، تیرا کوئی شریک نہیں، پس تمام تعریفیں اور شکر تیرے ہی لیے ہیں",
       "english": "O Allah, whatever blessing I or any of Your creation have risen upon this morning is from You alone, without partner, so for You is all praise and unto You all thanks.",
       "fazilat": "Whoever recites this in the morning has fulfilled his gratitude for that day. (Abu Dawud 4/318)",
       "defaultCount": 1,
@@ -343,9 +343,9 @@
       "id": "subah_fathahu",
       "name": "Subah Victory & Light (Rabbil-Alamin)",
       "category": "Subah",
-      "arabic": "╪ú┘Ä╪╡┘Æ╪¿┘Ä╪¡┘Æ┘å┘Ä╪º ┘ê┘Ä╪ú┘Ä╪╡┘Æ╪¿┘Ä╪¡┘Ä ╪º┘ä┘Æ┘à┘Å┘ä┘Æ┘â┘Å ┘ä┘É┘ä┘Ä┘æ┘ç┘É ╪▒┘Ä╪¿┘É┘æ ╪º┘ä┘Æ╪╣┘Ä╪º┘ä┘Ä┘à┘É┘è┘å┘Ä╪î ╪º┘ä┘ä┘Ä┘æ┘ç┘Å┘à┘Ä┘æ ╪Ñ┘É┘å┘É┘æ┘è ╪ú┘Ä╪│┘Æ╪ú┘Ä┘ä┘Å┘â┘Ä ╪«┘Ä┘è┘Æ╪▒┘Ä ┘ç┘Ä╪░┘Ä╪º ╪º┘ä┘Æ┘è┘Ä┘ê┘Æ┘à┘É╪î ┘ü┘Ä╪¬┘Æ╪¡┘Ä┘ç┘Å╪î ┘ê┘Ä┘å┘Ä╪╡┘Æ╪▒┘Ä┘ç┘Å╪î ┘ê┘Ä┘å┘Å┘ê╪▒┘Ä┘ç┘Å ┘ê┘Ä╪¿┘Ä╪▒┘Ä┘â┘Ä╪¬┘Ä┘ç┘Å╪î ┘ê┘Ä┘ç┘Å╪»┘Ä╪º┘ç┘Å╪î ┘ê┘Ä╪ú┘Ä╪╣┘Å┘ê╪░┘Å ╪¿┘É┘â┘Ä ┘à┘É┘å┘Æ ╪┤┘Ä╪▒┘É┘æ ┘à┘Ä╪º ┘ü┘É┘è┘ç┘É ┘ê┘Ä╪┤┘Ä╪▒┘É┘æ ┘à┘Ä╪º ╪¿┘Ä╪╣┘Æ╪»┘Ä┘ç┘Å",
+      "arabic": "أَصْبَحْنَا وَأَصْبَحَ الْمُلْكُ لِلَّهِ رَبِّ الْعَالَمِينَ، اللَّهُمَّ إِنِّي أَسْأَلُكَ خَيْرَ هَذَا الْيَوْمِ، فَتْحَهُ، وَنَصْرَهُ، وَنُورَهُ وَبَرَكَتَهُ، وَهُدَاهُ، وَأَعُوذُ بِكَ مِنْ شَرِّ مَا فِيهِ وَشَرِّ مَا بَعْدَهُ",
       "translit": "Asbahna wa asbahal-mulku lillahi Rabbil-'alamin, Allahumma inni as'aluka khayra hadhal-yawm, fathahu wa nasrahu wa nurahu wa barakatahu wa hudah, wa a'udhu bika min sharri ma fihi wa sharri ma ba'dah",
-      "urdu": "█ü┘à ┘å█Æ ╪╡╪¿╪¡ ┌⌐█î ╪º┘ê╪▒ ╪¬┘à╪º┘à ╪¿╪º╪»╪┤╪º█ü█î ╪º┘ä┘ä█ü ╪▒╪¿ ╪º┘ä╪╣╪º┘ä┘à█î┘å ┌⌐█Æ ┘ä█î█Æ █ü█Æ╪î ╪º█Æ ╪º┘ä┘ä█ü! ┘à█î┌║ ╪¬╪¼┌╛ ╪│█Æ ╪º╪│ ╪»┘å ┌⌐█î ╪¿┌╛┘ä╪º╪ª█î╪î ╪º╪│ ┌⌐█î ┘ü╪¬╪¡╪î ╪º╪│ ┌⌐█î ┘à╪»╪»╪î ╪º╪│ ┌⌐╪º ┘å┘ê╪▒╪î ╪º╪│ ┌⌐█î ╪¿╪▒┌⌐╪¬ ╪º┘ê╪▒ ╪º╪│ ┌⌐█î █ü╪»╪º█î╪¬ ┘à╪º┘å┌»╪¬╪º █ü┘ê┌║╪î ╪º┘ê╪▒ ╪º╪│ ╪»┘å ┌⌐█Æ ╪┤╪▒ ╪º┘ê╪▒ ╪º╪│ ┌⌐█Æ ╪¿╪╣╪» ┌⌐█Æ ╪┤╪▒ ╪│█Æ ╪¬█î╪▒█î ┘╛┘å╪º█ü ┘à╪º┘å┌»╪¬╪º █ü┘ê┌║",
+      "urdu": "ہم نے صبح کی اور تمام بادشاہی اللہ رب العالمین کے لیے ہے، اے اللہ! میں تجھ سے اس دن کی بھلائی، اس کی فتح، اس کی مدد، اس کا نور، اس کی برکت اور اس کی ہدایت مانگتا ہوں، اور اس دن کے شر اور اس کے بعد کے شر سے تیری پناہ مانگتا ہوں",
       "english": "We have reached the morning and unto Allah, Lord of the worlds, belongs all sovereignty. O Allah, I ask You for the goodness of this day: its victory, its help, its light, its blessings, and its guidance, and I seek refuge in You from the evil in it and the evil after it.",
       "fazilat": "Comprehensive Prophetic morning dua for success, light, barakah, and guidance throughout the day. (Abu Dawud 4/322)",
       "defaultCount": 1,
@@ -362,9 +362,9 @@
       "id": "dua_afini_badani",
       "name": "Allahumma 'Afini fi Badani (3x)",
       "category": "Subah",
-      "arabic": "╪º┘ä┘ä┘Ä┘æ┘ç┘Å┘à┘Ä┘æ ╪╣┘Ä╪º┘ü┘É┘å┘É┘è ┘ü┘É┘è ╪¿┘Ä╪»┘Ä┘å┘É┘è╪î ╪º┘ä┘ä┘Ä┘æ┘ç┘Å┘à┘Ä┘æ ╪╣┘Ä╪º┘ü┘É┘å┘É┘è ┘ü┘É┘è ╪│┘Ä┘à┘Æ╪╣┘É┘è╪î ╪º┘ä┘ä┘Ä┘æ┘ç┘Å┘à┘Ä┘æ ╪╣┘Ä╪º┘ü┘É┘å┘É┘è ┘ü┘É┘è ╪¿┘Ä╪╡┘Ä╪▒┘É┘è╪î ┘ä┘Ä╪º ╪Ñ┘É┘ä┘Ä┘ç┘Ä ╪Ñ┘É┘ä┘Ä┘æ╪º ╪ú┘Ä┘å┘Æ╪¬┘Ä",
+      "arabic": "اللَّهُمَّ عَافِنِي فِي بَدَنِي، اللَّهُمَّ عَافِنِي فِي سَمْعِي، اللَّهُمَّ عَافِنِي فِي بَصَرِي، لَا إِلَهَ إِلَّا أَنْتَ",
       "translit": "Allahumma 'afini fi badani, Allahumma 'afini fi sam'i, Allahumma 'afini fi basari, la ilaha illa Anta",
-      "urdu": "╪º█Æ ╪º┘ä┘ä█ü! ┘à█î╪▒█Æ ╪¿╪»┘å ┘à█î┌║ ╪╣╪º┘ü█î╪¬ ╪╣╪╖╪º ┘ü╪▒┘à╪º╪î ╪º█Æ ╪º┘ä┘ä█ü! ┘à█î╪▒█Æ ┌⌐╪º┘å┘ê┌║ ┘à█î┌║ ╪╣╪º┘ü█î╪¬ ╪╣╪╖╪º ┘ü╪▒┘à╪º╪î ╪º█Æ ╪º┘ä┘ä█ü! ┘à█î╪▒█î ╪ó┘å┌⌐┌╛┘ê┌║ ┘à█î┌║ ╪╣╪º┘ü█î╪¬ ╪╣╪╖╪º ┘ü╪▒┘à╪º╪î ╪¬█î╪▒█Æ ╪│┘ê╪º ┌⌐┘ê╪ª█î ┘à╪╣╪¿┘ê╪» ┘å█ü█î┌║",
+      "urdu": "اے اللہ! میرے بدن میں عافیت عطا فرما، اے اللہ! میرے کانوں میں عافیت عطا فرما، اے اللہ! میری آنکھوں میں عافیت عطا فرما، تیرے سوا کوئی معبود نہیں",
       "english": "O Allah, grant me health in my body. O Allah, grant me health in my hearing. O Allah, grant me health in my sight. None has the right to be worshipped except You.",
       "fazilat": "Recite 3 times in the morning and evening for bodily, hearing, and visual well-being. (Abu Dawud 4/324)",
       "defaultCount": 3,
@@ -382,11 +382,11 @@
       "id": "dua_alimal_ghayb",
       "name": "Dua 'Alimal-Ghaybi wash-Shahadah",
       "category": "Subah",
-      "arabic": "╪º┘ä┘ä┘Ä┘æ┘ç┘Å┘à┘Ä┘æ ╪╣┘Ä╪º┘ä┘É┘à┘Ä ╪º┘ä┘Æ╪║┘Ä┘è┘Æ╪¿┘É ┘ê┘Ä╪º┘ä╪┤┘Ä┘æ┘ç┘Ä╪º╪»┘Ä╪⌐┘É ┘ü┘Ä╪º╪╖┘É╪▒┘Ä ╪º┘ä╪│┘Ä┘æ┘à┘Ä╪º┘ê┘Ä╪º╪¬┘É ┘ê┘Ä╪º┘ä┘Æ╪ú┘Ä╪▒┘Æ╪╢┘É ╪▒┘Ä╪¿┘Ä┘æ ┘â┘Å┘ä┘É┘æ ╪┤┘Ä┘è┘Æ╪í┘ì ┘ê┘Ä┘à┘Ä┘ä┘É┘è┘â┘Ä┘ç┘Å╪î ╪ú┘Ä╪┤┘Æ┘ç┘Ä╪»┘Å ╪ú┘Ä┘å┘Æ ┘ä┘Ä╪º ╪Ñ┘É┘ä┘Ä┘ç┘Ä ╪Ñ┘É┘ä┘Ä┘æ╪º ╪ú┘Ä┘å┘Æ╪¬┘Ä╪î ╪ú┘Ä╪╣┘Å┘ê╪░┘Å ╪¿┘É┘â┘Ä ┘à┘É┘å┘Æ ╪┤┘Ä╪▒┘É┘æ ┘å┘Ä┘ü┘Æ╪│┘É┘è ┘ê┘Ä┘à┘É┘å┘Æ ╪┤┘Ä╪▒┘É┘æ ╪º┘ä╪┤┘Ä┘æ┘è┘Æ╪╖┘Ä╪º┘å┘É ┘ê┘Ä╪┤┘É╪▒┘Æ┘â┘É┘ç┘É╪î ┘ê┘Ä╪ú┘Ä┘å┘Æ ╪ú┘Ä┘é┘Æ╪¬┘Ä╪▒┘É┘ü┘Ä ╪╣┘Ä┘ä┘Ä┘ë ┘å┘Ä┘ü┘Æ╪│┘É┘è ╪│┘Å┘ê╪í┘ï╪º ╪ú┘Ä┘ê┘Æ ╪ú┘Ä╪¼┘Å╪▒┘Ä┘æ┘ç┘Å ╪Ñ┘É┘ä┘Ä┘ë ┘à┘Å╪│┘Æ┘ä┘É┘à┘ì",
+      "arabic": "اللَّهُمَّ عَالِمَ الْغَيْبِ وَالشَّهَادَةِ فَاطِرَ السَّمَاوَاتِ وَالْأَرْضِ رَبَّ كُلِّ شَيْءٍ وَمَلِيكَهُ، أَشْهَدُ أَنْ لَا إِلَهَ إِلَّا أَنْتَ، أَعُوذُ بِكَ مِنْ شَرِّ نَفْسِي وَمِنْ شَرِّ الشَّيْطَانِ وَشِرْكِهِ، وَأَنْ أَقْتَرِفَ عَلَى نَفْسِي سُوءًا أَوْ أَجُرَّهُ إِلَى مُسْلِمٍ",
       "translit": "Allahumma 'alimal-ghaybi wash-shahadati fatiras-samawati wal-ard, Rabba kulli shay'in wa malikah, ashhadu an la ilaha illa Anta, a'udhu bika min sharri nafsi wa min sharrish-shaytani wa shirkih, wa an aqtarifa 'ala nafsi su'an aw ajurrahu ila muslim",
-      "urdu": "╪º█Æ ╪º┘ä┘ä█ü! ╪║█î╪¿ ╪º┘ê╪▒ ╪¡╪º╪╢╪▒ ┌⌐█Æ ╪¼╪º┘å┘å█Æ ┘ê╪º┘ä█Æ╪î ╪ó╪│┘à╪º┘å┘ê┌║ ╪º┘ê╪▒ ╪▓┘à█î┘å ┌⌐█Æ ┘╛█î╪»╪º ┌⌐╪▒┘å█Æ ┘ê╪º┘ä█Æ╪î █ü╪▒ ┌å█î╪▓ ┌⌐█Æ ╪▒╪¿ ╪º┘ê╪▒ ┘à╪º┘ä┌⌐! ┘à█î┌║ ┌»┘ê╪º█ü█î ╪»█î╪¬╪º █ü┘ê┌║ ┌⌐█ü ╪¬█î╪▒█Æ ╪│┘ê╪º ┌⌐┘ê╪ª█î ┘à╪╣╪¿┘ê╪» ┘å█ü█î┌║╪î ┘à█î┌║ ╪º┘╛┘å█Æ ┘å┘ü╪│ ┌⌐█Æ ╪┤╪▒ ╪│█Æ╪î ╪┤█î╪╖╪º┘å ┌⌐█Æ ╪┤╪▒ ╪º┘ê╪▒ ╪º╪│ ┌⌐█Æ ╪┤╪▒┌⌐ ╪│█Æ ╪¬█î╪▒█î ┘╛┘å╪º█ü ┘à╪º┘å┌»╪¬╪º █ü┘ê┌║╪î ╪º┘ê╪▒ ╪º╪│ ╪¿╪º╪¬ ╪│█Æ ╪¿┌╛█î ┌⌐█ü ┘à█î┌║ ╪º┘╛┘å█Æ ┘å┘ü╪│ ┘╛╪▒ ┌⌐┘ê╪ª█î ╪¿╪▒╪º╪ª█î ┌⌐╪▒┘ê┌║ █î╪º ╪º╪│█Æ ┌⌐╪│█î ┘à╪│┘ä┘à╪º┘å ┌⌐█î ╪╖╪▒┘ü ┘ä█Æ ╪¼╪º╪ñ┌║",
+      "urdu": "اے اللہ! غیب اور حاضر کے جاننے والے، آسمانوں اور زمین کے پیدا کرنے والے، ہر چیز کے رب اور مالک! میں گواہی دیتا ہوں کہ تیرے سوا کوئی معبود نہیں، میں اپنے نفس کے شر سے، شیطان کے شر اور اس کے شرک سے تیری پناہ مانگتا ہوں، اور اس بات سے بھی کہ میں اپنے نفس پر کوئی برائی کروں یا اسے کسی مسلمان کی طرف لے جاؤں",
       "english": "O Allah, Knower of the unseen and the seen, Creator of the heavens and the earth, Lord and Sovereign of all things, I bear witness that none has the right to be worshipped except You. I seek refuge in You from the evil of my soul, from the evil of Shaytan and his shirk, and from committing wrong against my soul or bringing it upon a Muslim.",
-      "fazilat": "Taught by the Prophet ∩╖║ to Abu Bakr as-Siddiq (RA) to recite morning, evening, and upon sleeping. (Sahih At-Tirmidhi 3/142)",
+      "fazilat": "Taught by the Prophet ﷺ to Abu Bakr as-Siddiq (RA) to recite morning, evening, and upon sleeping. (Sahih At-Tirmidhi 3/142)",
       "defaultCount": 1,
       "keywords": [
         "alimal ghayb",
@@ -400,9 +400,9 @@
       "id": "subhanallah_adada",
       "name": "SubhanAllahi 'Adada Khalqihi (3x)",
       "category": "Subah",
-      "arabic": "╪│┘Å╪¿┘Æ╪¡┘Ä╪º┘å┘Ä ╪º┘ä┘ä┘Ä┘æ┘ç┘É ┘ê┘Ä╪¿┘É╪¡┘Ä┘à┘Æ╪»┘É┘ç┘É ╪╣┘Ä╪»┘Ä╪»┘Ä ╪«┘Ä┘ä┘Æ┘é┘É┘ç┘É╪î ┘ê┘Ä╪▒┘É╪╢┘Ä╪º ┘å┘Ä┘ü┘Æ╪│┘É┘ç┘É╪î ┘ê┘Ä╪▓┘É┘å┘Ä╪⌐┘Ä ╪╣┘Ä╪▒┘Æ╪┤┘É┘ç┘É╪î ┘ê┘Ä┘à┘É╪»┘Ä╪º╪»┘Ä ┘â┘Ä┘ä┘É┘à┘Ä╪º╪¬┘É┘ç┘É",
+      "arabic": "سُبْحَانَ اللَّهِ وَبِحَمْدِهِ عَدَدَ خَلْقِهِ، وَرِضَا نَفْسِهِ، وَزِنَةَ عَرْشِهِ، وَمِدَادَ كَلِمَاتِهِ",
       "translit": "SubhanAllahi wa bihamdihi 'adada khalqihi, wa rida nafsihi, wa zinata 'arshihi, wa midada kalimatih",
-      "urdu": "╪º┘ä┘ä█ü ┘╛╪º┌⌐ █ü█Æ ╪º┘╛┘å█î ╪¬╪╣╪▒█î┘ü ┌⌐█Æ ╪│╪º╪¬┌╛╪î ╪º╪│ ┌⌐█î ┘à╪«┘ä┘ê┘é ┌⌐█î ┌»┘å╪¬█î ┌⌐█Æ ╪¿╪▒╪º╪¿╪▒╪î ╪º╪│ ┌⌐█î ╪▒╪╢╪º ┌⌐█Æ ╪¿╪▒╪º╪¿╪▒╪î ╪º╪│ ┌⌐█Æ ╪╣╪▒╪┤ ┌⌐█Æ ┘ê╪▓┘å ┌⌐█Æ ╪¿╪▒╪º╪¿╪▒╪î ╪º┘ê╪▒ ╪º╪│ ┌⌐█Æ ┌⌐┘ä┘à╪º╪¬ ┌⌐█î ╪│█î╪º█ü█î ┌⌐█Æ ╪¿╪▒╪º╪¿╪▒",
+      "urdu": "اللہ پاک ہے اپنی تعریف کے ساتھ، اس کی مخلوق کی گنتی کے برابر، اس کی رضا کے برابر، اس کے عرش کے وزن کے برابر، اور اس کے کلمات کی سیاہی کے برابر",
       "english": "Glory be to Allah and praise Him as many times as the number of His creation, in accordance with His pleasure, to the weight of His Throne, and to the extent of the ink of His words.",
       "fazilat": "Reciting 3 times in the morning and evening outweighs hours of continuous tasbih. (Sahih Muslim 4/2090)",
       "defaultCount": 3,
@@ -418,9 +418,9 @@
       "id": "dua_ya_hayyu_aslih",
       "name": "Ya Hayyu Ya Qayyum (Aslih li Sha'ni)",
       "category": "Subah",
-      "arabic": "┘è┘Ä╪º ╪¡┘Ä┘è┘Å┘æ ┘è┘Ä╪º ┘é┘Ä┘è┘Å┘æ┘ê┘à┘Å ╪¿┘É╪▒┘Ä╪¡┘Æ┘à┘Ä╪¬┘É┘â┘Ä ╪ú┘Ä╪│┘Æ╪¬┘Ä╪║┘É┘è╪½┘Å╪î ╪ú┘Ä╪╡┘Æ┘ä┘É╪¡┘Æ ┘ä┘É┘è ╪┤┘Ä╪ú┘Æ┘å┘É┘è ┘â┘Å┘ä┘Ä┘æ┘ç┘Å╪î ┘ê┘Ä┘ä┘Ä╪º ╪¬┘Ä┘â┘É┘ä┘Æ┘å┘É┘è ╪Ñ┘É┘ä┘Ä┘ë ┘å┘Ä┘ü┘Æ╪│┘É┘è ╪╖┘Ä╪▒┘Æ┘ü┘Ä╪⌐┘Ä ╪╣┘Ä┘è┘Æ┘å┘ì",
+      "arabic": "يَا حَيُّ يَا قَيُّومُ بِرَحْمَتِكَ أَسْتَغِيثُ، أَصْلِحْ لِي شَأْنِي كُلَّهُ، وَلَا تَكِلْنِي إِلَى نَفْسِي طَرْفَةَ عَيْنٍ",
       "translit": "Ya Hayyu Ya Qayyum bi-rahmatika astaghith, aslih li sha'ni kullahu wa la takilni ila nafsi tarfata 'ayn",
-      "urdu": "╪º█Æ █ü┘à█î╪┤█ü ╪▓┘å╪»█ü ╪▒█ü┘å█Æ ┘ê╪º┘ä█Æ! ╪º█Æ ╪│╪¿ ┌⌐┘ê ╪¬┌╛╪º┘à┘å█Æ ┘ê╪º┘ä█Æ! ┘à█î┌║ ╪¬█î╪▒█î ╪▒╪¡┘à╪¬ ┌⌐█Æ ┘ê╪º╪│╪╖█Æ ╪│█Æ ┘ü╪▒█î╪º╪» ┌⌐╪▒╪¬╪º █ü┘ê┌║╪î ┘à█î╪▒█Æ ╪¬┘à╪º┘à ┘à╪╣╪º┘à┘ä╪º╪¬ ╪»╪▒╪│╪¬ ┘ü╪▒┘à╪º ╪»█Æ ╪º┘ê╪▒ ┘╛┘ä┌⌐ ╪¼┌╛┘╛┌⌐┘å█Æ ┌⌐█Æ ╪¿╪▒╪º╪¿╪▒ ╪¿┌╛█î ┘à╪¼┌╛█Æ ┘à█î╪▒█Æ ┘å┘ü╪│ ┌⌐█Æ ╪¡┘ê╪º┘ä█Æ ┘å█ü ┌⌐╪▒",
+      "urdu": "اے ہمیشہ زندہ رہنے والے! اے سب کو تھامنے والے! میں تیری رحمت کے واسطے سے فریاد کرتا ہوں، میرے تمام معاملات درست فرما دے اور پلک جھپکنے کے برابر بھی مجھے میرے نفس کے حوالے نہ کر",
       "english": "O Ever-Living, O Sustainer, in Your mercy I seek relief; rectify all of my affairs for me and do not leave me to myself even for the blink of an eye.",
       "fazilat": "Prophetic morning and evening supplication seeking Allah's complete care and rectification of all affairs. (Sahih At-Targhib 1/273)",
       "defaultCount": 1,
@@ -436,9 +436,9 @@
       "id": "bismillah_layadurru",
       "name": "Bismillahilladhi La Yadurru",
       "category": "Subah",
-      "arabic": "╪¿┘É╪│┘Æ┘à┘É ╪º┘ä┘ä┘Ä┘æ┘ç┘É ╪º┘ä┘Ä┘æ╪░┘É┘è ┘ä┘Ä╪º ┘è┘Ä╪╢┘Å╪▒┘Å┘æ ┘à┘Ä╪╣┘Ä ╪º╪│┘Æ┘à┘É┘ç┘É ╪┤┘Ä┘è┘Æ╪í┘î ┘ü┘É┘è ╪º┘ä┘Æ╪ú┘Ä╪▒┘Æ╪╢┘É ┘ê┘Ä┘ä┘Ä╪º ┘ü┘É┘è ╪º┘ä╪│┘Ä┘æ┘à┘Ä╪º╪í┘É ┘ê┘Ä┘ç┘Å┘ê┘Ä ╪º┘ä╪│┘Ä┘æ┘à┘É┘è╪╣┘Å ╪º┘ä┘Æ╪╣┘Ä┘ä┘É┘è┘à┘Å",
+      "arabic": "بِسْمِ اللَّهِ الَّذِي لَا يَضُرُّ مَعَ اسْمِهِ شَيْءٌ فِي الْأَرْضِ وَلَا فِي السَّمَاءِ وَهُوَ السَّمِيعُ الْعَلِيمُ",
       "translit": "Bismillahilladhi la yadurru ma'as-mihi shay'un fil-ardi wa la fis-sama'i wa Huwas-Sami'ul-'Alim",
-      "urdu": "╪º┘ä┘ä█ü ┌⌐█Æ ┘å╪º┘à ┌⌐█Æ ╪│╪º╪¬┌╛ ╪¼╪│ ┌⌐█Æ ┘å╪º┘à ┌⌐█î ╪¿╪▒┌⌐╪¬ ╪│█Æ ╪▓┘à█î┘å ┘ê ╪ó╪│┘à╪º┘å ┌⌐█î ┌⌐┘ê╪ª█î ┌å█î╪▓ ┘å┘é╪╡╪º┘å ┘å█ü█î┌║ ┘╛█ü┘å┌å╪º ╪│┌⌐╪¬█î ╪º┘ê╪▒ ┘ê█ü ╪│┘å┘å█Æ ┘ê╪º┘ä╪º ╪¼╪º┘å┘å█Æ ┘ê╪º┘ä╪º █ü█Æ",
+      "urdu": "اللہ کے نام کے ساتھ جس کے نام کی برکت سے زمین و آسمان کی کوئی چیز نقصان نہیں پہنچا سکتی اور وہ سننے والا جاننے والا ہے",
       "english": "In the Name of Allah, with whose Name nothing on earth or in the heavens can cause harm, and He is the All-Hearing, All-Knowing.",
       "fazilat": "Recite 3 times in the morning and 3 times in the evening for complete protection from sudden harm. (Abu Dawud, Tirmidhi)",
       "defaultCount": 3,
@@ -454,26 +454,26 @@
       "id": "raditu_billah",
       "name": "Raditu Billahi Rabba",
       "category": "Subah",
-      "arabic": "╪▒┘Ä╪╢┘É┘è╪¬┘Å ╪¿┘É╪º┘ä┘ä┘Ä┘æ┘ç┘É ╪▒┘Ä╪¿┘ï┘æ╪º╪î ┘ê┘Ä╪¿┘É╪º┘ä┘Æ╪Ñ┘É╪│┘Æ┘ä┘Ä╪º┘à┘É ╪»┘É┘è┘å┘ï╪º╪î ┘ê┘Ä╪¿┘É┘à┘Å╪¡┘Ä┘à┘Ä┘æ╪»┘ì ╪╡┘Ä┘ä┘Ä┘æ┘ë ╪º┘ä┘ä┘Ä┘æ┘ç┘Å ╪╣┘Ä┘ä┘Ä┘è┘Æ┘ç┘É ┘ê┘Ä╪│┘Ä┘ä┘Ä┘æ┘à┘Ä ┘å┘Ä╪¿┘É┘è┘ï┘æ╪º",
+      "arabic": "رَضِيتُ بِاللَّهِ رَبًّا، وَبِالْإِسْلَامِ دِينًا، وَبِمُحَمَّدٍ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ نَبِيًّا",
       "translit": "Raditu billahi Rabba, wa bil-Islami dina, wa bi-Muhammadin (sallallahu 'alayhi wa sallam) Nabiyya",
-      "urdu": "┘à█î┌║ ╪º┘ä┘ä█ü ┌⌐█Æ ╪▒╪¿ █ü┘ê┘å█Æ╪î ╪º╪│┘ä╪º┘à ┌⌐█Æ ╪»█î┘å █ü┘ê┘å█Æ ╪º┘ê╪▒ ┘à╪¡┘à╪» ∩╖║ ┌⌐█Æ ┘å╪¿█î █ü┘ê┘å█Æ ┘╛╪▒ ╪▒╪º╪╢█î █ü┘ê┌║",
-      "english": "I am pleased with Allah as my Lord, with Islam as my religion, and with Muhammad ∩╖║ as my Prophet.",
+      "urdu": "میں اللہ کے رب ہونے، اسلام کے دین ہونے اور محمد ﷺ کے نبی ہونے پر راضی ہوں",
+      "english": "I am pleased with Allah as my Lord, with Islam as my religion, and with Muhammad ﷺ as my Prophet.",
       "fazilat": "Reciting 3 times morning and evening ensures Allah will please the reciter on the Day of Judgment. (Ahmad, Tirmidhi)",
       "defaultCount": 3,
       "keywords": [
         "raditu",
         "subah",
         "shaam",
-        "╪▒╪º╪╢█î"
+        "راضی"
       ]
     },
     {
       "id": "hasbiyallah_7",
       "name": "Hasbiyallahu La Ilaha Illa Huwa (7x)",
       "category": "Subah",
-      "arabic": "╪¡┘Ä╪│┘Æ╪¿┘É┘è┘Ä ╪º┘ä┘ä┘Ä┘æ┘ç┘Å ┘ä┘Ä╪º ╪Ñ┘É┘ä┘Ä┘░┘ç┘Ä ╪Ñ┘É┘ä┘Ä┘æ╪º ┘ç┘Å┘ê┘Ä ╪╣┘Ä┘ä┘Ä┘è┘Æ┘ç┘É ╪¬┘Ä┘ê┘Ä┘â┘Ä┘æ┘ä┘Æ╪¬┘Å ┘ê┘Ä┘ç┘Å┘ê┘Ä ╪▒┘Ä╪¿┘Å┘æ ╪º┘ä┘Æ╪╣┘Ä╪▒┘Æ╪┤┘É ╪º┘ä┘Æ╪╣┘Ä╪╕┘É┘è┘à┘É",
+      "arabic": "حَسْبِيَ اللَّهُ لَا إِلَٰهَ إِلَّا هُوَ عَلَيْهِ تَوَكَّلْتُ وَهُوَ رَبُّ الْعَرْشِ الْعَظِيمِ",
       "translit": "Hasbiyallahu la ilaha illa Huwa, 'alayhi tawakkaltu wa Huwa Rabbul-'Arshil-'Azim",
-      "urdu": "┘à╪¼┌╛█Æ ╪º┘ä┘ä█ü ┌⌐╪º┘ü█î █ü█Æ╪î ╪º╪│ ┌⌐█Æ ╪│┘ê╪º ┌⌐┘ê╪ª█î ┘à╪╣╪¿┘ê╪» ┘å█ü█î┌║╪î ┘à█î┌║ ┘å█Æ ╪º╪│█î ┘╛╪▒ ╪¿┌╛╪▒┘ê╪│█ü ┌⌐█î╪º ╪º┘ê╪▒ ┘ê█ü ╪╣╪▒╪┤┘É ╪╣╪╕█î┘à ┌⌐╪º ╪▒╪¿ █ü█Æ",
+      "urdu": "مجھے اللہ کافی ہے، اس کے سوا کوئی معبود نہیں، میں نے اسی پر بھروسہ کیا اور وہ عرشِ عظیم کا رب ہے",
       "english": "Allah is sufficient for me. There is no deity except Him. Upon Him I rely, and He is the Lord of the Mighty Throne.",
       "fazilat": "Reciting 7 times morning and evening brings Allah's sufficiency for every worldly and Hereafter concern. (Abu Dawud)",
       "defaultCount": 7,
@@ -489,9 +489,9 @@
       "id": "shaam_amsayna",
       "name": "Shaam Dua (Amsayna)",
       "category": "Shaam",
-      "arabic": "╪ú┘Ä┘à┘Æ╪│┘Ä┘è┘Æ┘å┘Ä╪º ┘ê┘Ä╪ú┘Ä┘à┘Æ╪│┘Ä┘ë ╪º┘ä┘Æ┘à┘Å┘ä┘Æ┘â┘Å ┘ä┘É┘ä┘Ä┘æ┘ç┘É ┘ê┘Ä╪º┘ä┘Æ╪¡┘Ä┘à┘Æ╪»┘Å ┘ä┘É┘ä┘Ä┘æ┘ç┘É╪î ┘ä┘Ä╪º ╪Ñ┘É┘ä┘Ä┘ç┘Ä ╪Ñ┘É┘ä┘Ä┘æ╪º ╪º┘ä┘ä┘Ä┘æ┘ç┘Å ┘ê┘Ä╪¡┘Æ╪»┘Ä┘ç┘Å ┘ä┘Ä╪º ╪┤┘Ä╪▒┘É┘è┘â┘Ä ┘ä┘Ä┘ç┘Å╪î ┘ä┘Ä┘ç┘Å ╪º┘ä┘Æ┘à┘Å┘ä┘Æ┘â┘Å ┘ê┘Ä┘ä┘Ä┘ç┘Å ╪º┘ä┘Æ╪¡┘Ä┘à┘Æ╪»┘Å╪î ┘ê┘Ä┘ç┘Å┘ê┘Ä ╪╣┘Ä┘ä┘Ä┘ë ┘â┘Å┘ä┘É┘æ ╪┤┘Ä┘è┘Æ╪í┘ì ┘é┘Ä╪»┘É┘è╪▒┘î╪î ╪▒┘Ä╪¿┘É┘æ ╪ú┘Ä╪│┘Æ╪ú┘Ä┘ä┘Å┘â┘Ä ╪«┘Ä┘è┘Æ╪▒┘Ä ┘à┘Ä╪º ┘ü┘É┘è ┘ç┘Ä╪░┘É┘ç┘É ╪º┘ä┘ä┘Ä┘æ┘è┘Æ┘ä┘Ä╪⌐┘É ┘ê┘Ä╪«┘Ä┘è┘Æ╪▒┘Ä ┘à┘Ä╪º ╪¿┘Ä╪╣┘Æ╪»┘Ä┘ç┘Ä╪º╪î ┘ê┘Ä╪ú┘Ä╪╣┘Å┘ê╪░┘Å ╪¿┘É┘â┘Ä ┘à┘É┘å┘Æ ╪┤┘Ä╪▒┘É┘æ ┘ç┘Ä╪░┘É┘ç┘É ╪º┘ä┘ä┘Ä┘æ┘è┘Æ┘ä┘Ä╪⌐┘É ┘ê┘Ä╪┤┘Ä╪▒┘É┘æ ┘à┘Ä╪º ╪¿┘Ä╪╣┘Æ╪»┘Ä┘ç┘Ä╪º╪î ╪▒┘Ä╪¿┘É┘æ ╪ú┘Ä╪╣┘Å┘ê╪░┘Å ╪¿┘É┘â┘Ä ┘à┘É┘å┘Ä ╪º┘ä┘Æ┘â┘Ä╪│┘Ä┘ä┘É ┘ê┘Ä╪│┘Å┘ê╪í┘É ╪º┘ä┘Æ┘â┘É╪¿┘Ä╪▒┘É╪î ╪▒┘Ä╪¿┘É┘æ ╪ú┘Ä╪╣┘Å┘ê╪░┘Å ╪¿┘É┘â┘Ä ┘à┘É┘å┘Æ ╪╣┘Ä╪░┘Ä╪º╪¿┘ì ┘ü┘É┘è ╪º┘ä┘å┘Ä┘æ╪º╪▒┘É ┘ê┘Ä╪╣┘Ä╪░┘Ä╪º╪¿┘ì ┘ü┘É┘è ╪º┘ä┘Æ┘é┘Ä╪¿┘Æ╪▒┘É",
+      "arabic": "أَمْسَيْنَا وَأَمْسَى الْمُلْكُ لِلَّهِ وَالْحَمْدُ لِلَّهِ، لَا إِلَهَ إِلَّا اللَّهُ وَحْدَهُ لَا شَرِيكَ لَهُ، لَهُ الْمُلْكُ وَلَهُ الْحَمْدُ، وَهُوَ عَلَى كُلِّ شَيْءٍ قَدِيرٌ، رَبِّ أَسْأَلُكَ خَيْرَ مَا فِي هَذِهِ اللَّيْلَةِ وَخَيْرَ مَا بَعْدَهَا، وَأَعُوذُ بِكَ مِنْ شَرِّ هَذِهِ اللَّيْلَةِ وَشَرِّ مَا بَعْدَهَا، رَبِّ أَعُوذُ بِكَ مِنَ الْكَسَلِ وَسُوءِ الْكِبَرِ، رَبِّ أَعُوذُ بِكَ مِنْ عَذَابٍ فِي النَّارِ وَعَذَابٍ فِي الْقَبْرِ",
       "translit": "Amsayna wa amsal-mulku lillahi wal-hamdulillah, la ilaha illallahu wahdahu la sharika lah, lahul-mulku wa lahul-hamdu wa Huwa 'ala kulli shay'in Qadir. Rabbi as'aluka khayra ma fi hadhihil-laylati wa khayra ma ba'daha, wa a'udhu bika min sharri hadhihil-laylati wa sharri ma ba'daha. Rabbi a'udhu bika minal-kasali wa su'il-kibar. Rabbi a'udhu bika min 'adhabin fin-nari wa 'adhabin fil-qabr",
-      "urdu": "█ü┘à ┘å█Æ ╪┤╪º┘à ┌⌐█î ╪º┘ê╪▒ ╪¬┘à╪º┘à ╪¿╪º╪»╪┤╪º█ü█î ╪º┘ä┘ä█ü ┌⌐█Æ ┘ä█î█Æ █ü█Æ ╪º┘ê╪▒ ╪¬┘à╪º┘à ╪¬╪╣╪▒█î┘ü ╪º┘ä┘ä█ü ┌⌐█Æ ┘ä█î█Æ █ü█Æ╪î ╪º┘ä┘ä█ü ┌⌐█Æ ╪│┘ê╪º ┌⌐┘ê╪ª█î ┘à╪╣╪¿┘ê╪» ┘å█ü█î┌║ ┘ê█ü ╪º┌⌐█î┘ä╪º █ü█Æ╪î ╪º╪│ ┌⌐╪º ┌⌐┘ê╪ª█î ╪┤╪▒█î┌⌐ ┘å█ü█î┌║╪î ╪º╪│█î ┌⌐█î ╪¿╪º╪»╪┤╪º█ü█î ╪º┘ê╪▒ ╪º╪│█î ┌⌐█î ╪¬╪╣╪▒█î┘ü █ü█Æ ╪º┘ê╪▒ ┘ê█ü █ü╪▒ ┌å█î╪▓ ┘╛╪▒ ┘é╪º╪»╪▒ █ü█Æ╪î ╪º█Æ ╪▒╪¿! ┘à█î┌║ ╪¬╪¼┌╛ ╪│█Æ ╪º╪│ ╪▒╪º╪¬ ┌⌐█î ╪¿┌╛┘ä╪º╪ª█î ╪º┘ê╪▒ ╪º╪│ ┌⌐█Æ ╪¿╪╣╪» ┌⌐█î ╪¿┌╛┘ä╪º╪ª█î ┘à╪º┘å┌»╪¬╪º █ü┘ê┌║╪î ╪º┘ê╪▒ ╪º╪│ ╪▒╪º╪¬ ┌⌐█Æ ╪┤╪▒ ╪º┘ê╪▒ ╪º╪│ ┌⌐█Æ ╪¿╪╣╪» ┌⌐█Æ ╪┤╪▒ ╪│█Æ ╪¬█î╪▒█î ┘╛┘å╪º█ü ┘à╪º┘å┌»╪¬╪º █ü┘ê┌║╪î ╪º█Æ ╪▒╪¿! ┘à█î┌║ ╪│╪│╪¬█î ╪º┘ê╪▒ ╪¿┌æ┌╛╪º┘╛█Æ ┌⌐█î ╪«╪▒╪º╪¿█î ╪│█Æ ╪¬█î╪▒█î ┘╛┘å╪º█ü ┘à╪º┘å┌»╪¬╪º █ü┘ê┌║╪î ╪º█Æ ╪▒╪¿! ┘à█î┌║ ╪ó┌» ┌⌐█Æ ╪╣╪░╪º╪¿ ╪º┘ê╪▒ ┘é╪¿╪▒ ┌⌐█Æ ╪╣╪░╪º╪¿ ╪│█Æ ╪¬█î╪▒█î ┘╛┘å╪º█ü ┘à╪º┘å┌»╪¬╪º █ü┘ê┌║",
+      "urdu": "ہم نے شام کی اور تمام بادشاہی اللہ کے لیے ہے اور تمام تعریف اللہ کے لیے ہے، اللہ کے سوا کوئی معبود نہیں وہ اکیلا ہے، اس کا کوئی شریک نہیں، اسی کی بادشاہی اور اسی کی تعریف ہے اور وہ ہر چیز پر قادر ہے، اے رب! میں تجھ سے اس رات کی بھلائی اور اس کے بعد کی بھلائی مانگتا ہوں، اور اس رات کے شر اور اس کے بعد کے شر سے تیری پناہ مانگتا ہوں، اے رب! میں سستی اور بڑھاپے کی خرابی سے تیری پناہ مانگتا ہوں، اے رب! میں آگ کے عذاب اور قبر کے عذاب سے تیری پناہ مانگتا ہوں",
       "english": "We have reached the evening and unto Allah belongs all sovereignty and praise. None has the right to be worshipped except Allah alone, without partner; to Him belongs all sovereignty and praise, and He is over all things Omnipotent. My Lord, I ask You for the good of this night and the good of what follows it, and seek refuge in You from the evil of this night and of what follows it, from laziness and senility, and from torment in the Fire and in the grave.",
       "fazilat": "Authentic evening remembrance bringing serenity, gratitude, and protection as night begins. (Sahih Muslim 4/2088)",
       "defaultCount": 1,
@@ -499,16 +499,16 @@
         "amsayna",
         "shaam",
         "evening",
-        "╪┤╪º┘à"
+        "شام"
       ]
     },
     {
       "id": "shaam_bika_amsayna",
       "name": "Allahumma Bika Amsayna",
       "category": "Shaam",
-      "arabic": "╪º┘ä┘ä┘Ä┘æ┘ç┘Å┘à┘Ä┘æ ╪¿┘É┘â┘Ä ╪ú┘Ä┘à┘Æ╪│┘Ä┘è┘Æ┘å┘Ä╪º╪î ┘ê┘Ä╪¿┘É┘â┘Ä ╪ú┘Ä╪╡┘Æ╪¿┘Ä╪¡┘Æ┘å┘Ä╪º╪î ┘ê┘Ä╪¿┘É┘â┘Ä ┘å┘Ä╪¡┘Æ┘è┘Ä╪º╪î ┘ê┘Ä╪¿┘É┘â┘Ä ┘å┘Ä┘à┘Å┘ê╪¬┘Å ┘ê┘Ä╪Ñ┘É┘ä┘Ä┘è┘Æ┘â┘Ä ╪º┘ä┘Æ┘à┘Ä╪╡┘É┘è╪▒┘Å",
+      "arabic": "اللَّهُمَّ بِكَ أَمْسَيْنَا، وَبِكَ أَصْبَحْنَا، وَبِكَ نَحْيَا، وَبِكَ نَمُوتُ وَإِلَيْكَ الْمَصِيرُ",
       "translit": "Allahumma bika amsayna wa bika asbahna, wa bika nahya wa bika namutu wa ilaykal-masir",
-      "urdu": "╪º█Æ ╪º┘ä┘ä█ü! ╪¬█î╪▒█î █ü█î ┘à╪»╪» ╪│█Æ █ü┘à ┘å█Æ ╪┤╪º┘à ┌⌐█î ╪º┘ê╪▒ ╪¬█î╪▒█î █ü█î ┘à╪»╪» ╪│█Æ █ü┘à ┘å█Æ ╪╡╪¿╪¡ ┌⌐█î╪î ╪º┘ê╪▒ ╪¬█î╪▒█î █ü█î ┘é╪»╪▒╪¬ ╪│█Æ █ü┘à ╪▓┘å╪»█ü █ü█î┌║ ╪º┘ê╪▒ ╪¬█î╪▒█î █ü█î ╪╖╪▒┘ü ╪│█Æ █ü┘à█î┌║ ┘à┘ê╪¬ ╪ó╪¬█î █ü█Æ ╪º┘ê╪▒ ╪¬█î╪▒█î █ü█î ╪╖╪▒┘ü ┘ä┘ê┘╣ ┌⌐╪▒ ╪¼╪º┘å╪º █ü█Æ",
+      "urdu": "اے اللہ! تیری ہی مدد سے ہم نے شام کی اور تیری ہی مدد سے ہم نے صبح کی، اور تیری ہی قدرت سے ہم زندہ ہیں اور تیری ہی طرف سے ہمیں موت آتی ہے اور تیری ہی طرف لوٹ کر جانا ہے",
       "english": "O Allah, by Your leave we have reached the evening and by Your leave we have reached the morning, by Your leave we live and die, and unto You is our final return.",
       "fazilat": "Authentic Prophetic evening supplication affirming total reliance on Allah. (At-Tirmidhi 5/466)",
       "defaultCount": 1,
@@ -517,17 +517,17 @@
         "masir",
         "shaam",
         "evening",
-        "╪┤╪º┘à"
+        "شام"
       ]
     },
     {
       "id": "shaam_ushhiduka",
       "name": "Shaam Witnessing Dua (4x)",
       "category": "Shaam",
-      "arabic": "╪º┘ä┘ä┘Ä┘æ┘ç┘Å┘à┘Ä┘æ ╪Ñ┘É┘å┘É┘æ┘è ╪ú┘Ä┘à┘Æ╪│┘Ä┘è┘Æ╪¬┘Å ╪ú┘Å╪┤┘Æ┘ç┘É╪»┘Å┘â┘Ä╪î ┘ê┘Ä╪ú┘Å╪┤┘Æ┘ç┘É╪»┘Å ╪¡┘Ä┘à┘Ä┘ä┘Ä╪⌐┘Ä ╪╣┘Ä╪▒┘Æ╪┤┘É┘â┘Ä╪î ┘ê┘Ä┘à┘Ä┘ä┘Ä╪º╪ª┘É┘â┘Ä╪¬┘É┘â┘Ä╪î ┘ê┘Ä╪¼┘Ä┘à┘É┘è╪╣┘Ä ╪«┘Ä┘ä┘Æ┘é┘É┘â┘Ä╪î ╪ú┘Ä┘å┘Ä┘æ┘â┘Ä ╪ú┘Ä┘å┘Æ╪¬┘Ä ╪º┘ä┘ä┘Ä┘æ┘ç┘Å ┘ä┘Ä╪º ╪Ñ┘É┘ä┘Ä┘ç┘Ä ╪Ñ┘É┘ä┘Ä┘æ╪º ╪ú┘Ä┘å┘Æ╪¬┘Ä ┘ê┘Ä╪¡┘Æ╪»┘Ä┘â┘Ä ┘ä┘Ä╪º ╪┤┘Ä╪▒┘É┘è┘â┘Ä ┘ä┘Ä┘â┘Ä╪î ┘ê┘Ä╪ú┘Ä┘å┘Ä┘æ ┘à┘Å╪¡┘Ä┘à┘Ä┘æ╪»┘ï╪º ╪╣┘Ä╪¿┘Æ╪»┘Å┘â┘Ä ┘ê┘Ä╪▒┘Ä╪│┘Å┘ê┘ä┘Å┘â┘Ä",
+      "arabic": "اللَّهُمَّ إِنِّي أَمْسَيْتُ أُشْهِدُكَ، وَأُشْهِدُ حَمَلَةَ عَرْشِكَ، وَمَلَائِكَتِكَ، وَجَمِيعَ خَلْقِكَ، أَنَّكَ أَنْتَ اللَّهُ لَا إِلَهَ إِلَّا أَنْتَ وَحْدَكَ لَا شَرِيكَ لَكَ، وَأَنَّ مُحَمَّدًا عَبْدُكَ وَرَسُولُكَ",
       "translit": "Allahumma inni amsaytu ushhiduka wa ushhidu hamalata 'arshika wa mala'ikataka wa jami'a khalqik, annaka Antallahu la ilaha illa Anta wahdaka la sharika lak, wa anna Muhammadan 'abduka wa rasuluk",
-      "urdu": "╪º█Æ ╪º┘ä┘ä█ü! ╪¿█Æ ╪┤┌⌐ ┘à█î┌║ ┘å█Æ ╪┤╪º┘à ┌⌐█î ╪º╪│ ╪¡╪º┘ä ┘à█î┌║ ┌⌐█ü ┘à█î┌║ ╪¬╪¼┌╛█Æ╪î ╪¬█î╪▒█Æ ╪╣╪▒╪┤ ┌⌐█Æ ╪º┘╣┌╛╪º┘å█Æ ┘ê╪º┘ä█Æ ┘ü╪▒╪┤╪¬┘ê┌║ ┌⌐┘ê╪î ╪¬█î╪▒█Æ ╪¬┘à╪º┘à ┘ü╪▒╪┤╪¬┘ê┌║ ┌⌐┘ê ╪º┘ê╪▒ ╪¬█î╪▒█î ╪│╪º╪▒█î ┘à╪«┘ä┘ê┘é ┌⌐┘ê ┌»┘ê╪º█ü ╪¿┘å╪º╪¬╪º █ü┘ê┌║ ┌⌐█ü ╪¬┘ê █ü█î ╪º┘ä┘ä█ü █ü█Æ╪î ╪¬█î╪▒█Æ ╪│┘ê╪º ┌⌐┘ê╪ª█î ┘à╪╣╪¿┘ê╪» ┘å█ü█î┌║╪î ╪¬┘ê ╪º┌⌐█î┘ä╪º █ü█Æ╪î ╪¬█î╪▒╪º ┌⌐┘ê╪ª█î ╪┤╪▒█î┌⌐ ┘å█ü█î┌║╪î ╪º┘ê╪▒ ┘à╪¡┘à╪» ∩╖║ ╪¬█î╪▒█Æ ╪¿┘å╪»█Æ ╪º┘ê╪▒ ╪¬█î╪▒█Æ ╪▒╪│┘ê┘ä █ü█î┌║",
-      "english": "O Allah, verily I have reached the evening and call on You, the bearers of Your Throne, Your angels, and all of Your creation to witness that You are Allah, none has the right to be worshipped except You alone, without partner, and that Muhammad ∩╖║ is Your servant and Messenger.",
+      "urdu": "اے اللہ! بے شک میں نے شام کی اس حال میں کہ میں تجھے، تیرے عرش کے اٹھانے والے فرشتوں کو، تیرے تمام فرشتوں کو اور تیری ساری مخلوق کو گواہ بناتا ہوں کہ تو ہی اللہ ہے، تیرے سوا کوئی معبود نہیں، تو اکیلا ہے، تیرا کوئی شریک نہیں، اور محمد ﷺ تیرے بندے اور تیرے رسول ہیں",
+      "english": "O Allah, verily I have reached the evening and call on You, the bearers of Your Throne, Your angels, and all of Your creation to witness that You are Allah, none has the right to be worshipped except You alone, without partner, and that Muhammad ﷺ is Your servant and Messenger.",
       "fazilat": "Whoever recites this four times in the evening or morning, Allah frees him from the Fire. (Abu Dawud 4/317)",
       "defaultCount": 4,
       "keywords": [
@@ -542,9 +542,9 @@
       "id": "shaam_nimah",
       "name": "Shaam Gratitude (Ma Amsa Bi)",
       "category": "Shaam",
-      "arabic": "╪º┘ä┘ä┘Ä┘æ┘ç┘Å┘à┘Ä┘æ ┘à┘Ä╪º ╪ú┘Ä┘à┘Æ╪│┘Ä┘ë ╪¿┘É┘è ┘à┘É┘å┘Æ ┘å┘É╪╣┘Æ┘à┘Ä╪⌐┘ì ╪ú┘Ä┘ê┘Æ ╪¿┘É╪ú┘Ä╪¡┘Ä╪»┘ì ┘à┘É┘å┘Æ ╪«┘Ä┘ä┘Æ┘é┘É┘â┘Ä╪î ┘ü┘Ä┘à┘É┘å┘Æ┘â┘Ä ┘ê┘Ä╪¡┘Æ╪»┘Ä┘â┘Ä ┘ä┘Ä╪º ╪┤┘Ä╪▒┘É┘è┘â┘Ä ┘ä┘Ä┘â┘Ä╪î ┘ü┘Ä┘ä┘Ä┘â┘Ä ╪º┘ä┘Æ╪¡┘Ä┘à┘Æ╪»┘Å ┘ê┘Ä┘ä┘Ä┘â┘Ä ╪º┘ä╪┤┘Å┘æ┘â┘Æ╪▒┘Å",
+      "arabic": "اللَّهُمَّ مَا أَمْسَى بِي مِنْ نِعْمَةٍ أَوْ بِأَحَدٍ مِنْ خَلْقِكَ، فَمِنْكَ وَحْدَكَ لَا شَرِيكَ لَكَ، فَلَكَ الْحَمْدُ وَلَكَ الشُّكْرُ",
       "translit": "Allahumma ma amsa bi min ni'matin aw bi-ahadin min khalqika faminka wahdaka la sharika lak, falakal-hamdu wa lakash-shukr",
-      "urdu": "╪º█Æ ╪º┘ä┘ä█ü! ┘à╪¼┌╛ ┘╛╪▒ █î╪º ╪¬█î╪▒█î ┘à╪«┘ä┘ê┘é ┘à█î┌║ ╪│█Æ ┌⌐╪│█î ┘╛╪▒ ╪¼┘ê ╪¿┌╛█î ┘å╪╣┘à╪¬ ╪┤╪º┘à ┌⌐█Æ ┘ê┘é╪¬ ╪ó╪ª█î █ü█Æ╪î ┘ê█ü ╪╡╪▒┘ü ╪¬█î╪▒█î █ü█î ╪╖╪▒┘ü ╪│█Æ █ü█Æ╪î ╪¬█î╪▒╪º ┌⌐┘ê╪ª█î ╪┤╪▒█î┌⌐ ┘å█ü█î┌║╪î ┘╛╪│ ╪¬┘à╪º┘à ╪¬╪╣╪▒█î┘ü█î┌║ ╪º┘ê╪▒ ╪┤┌⌐╪▒ ╪¬█î╪▒█Æ █ü█î ┘ä█î█Æ █ü█î┌║",
+      "urdu": "اے اللہ! مجھ پر یا تیری مخلوق میں سے کسی پر جو بھی نعمت شام کے وقت آئی ہے، وہ صرف تیری ہی طرف سے ہے، تیرا کوئی شریک نہیں، پس تمام تعریفیں اور شکر تیرے ہی لیے ہیں",
       "english": "O Allah, whatever blessing I or any of Your creation have reached this evening upon is from You alone, without partner, so for You is all praise and unto You all thanks.",
       "fazilat": "Whoever recites this in the evening has fulfilled his gratitude for that night. (Abu Dawud 4/318)",
       "defaultCount": 1,
@@ -560,9 +560,9 @@
       "id": "shaam_kalimat",
       "name": "Evening Protection (Kalimatillah)",
       "category": "Shaam",
-      "arabic": "╪ú┘Ä╪╣┘Å┘ê╪░┘Å ╪¿┘É┘â┘Ä┘ä┘É┘à┘Ä╪º╪¬┘É ╪º┘ä┘ä┘Ä┘æ┘ç┘É ╪º┘ä╪¬┘Ä┘æ╪º┘à┘Ä┘æ╪º╪¬┘É ┘à┘É┘å┘Æ ╪┤┘Ä╪▒┘É┘æ ┘à┘Ä╪º ╪«┘Ä┘ä┘Ä┘é┘Ä",
+      "arabic": "أَعُوذُ بِكَلِمَاتِ اللَّهِ التَّامَّاتِ مِنْ شَرِّ مَا خَلَقَ",
       "translit": "A'udhu bikalimatillahit-tammati min sharri ma khalaq",
-      "urdu": "┘à█î┌║ ╪º┘ä┘ä█ü ┌⌐█Æ ┌⌐╪º┘à┘ä ┌⌐┘ä┘à╪º╪¬ ┌⌐█î ┘╛┘å╪º█ü ┘à╪º┘å┌»╪¬╪º █ü┘ê┌║ ╪º╪│ ┌⌐█î ╪¬┘à╪º┘à ┘à╪«┘ä┘ê┘é╪º╪¬ ┌⌐█Æ ╪┤╪▒ ╪│█Æ",
+      "urdu": "میں اللہ کے کامل کلمات کی پناہ مانگتا ہوں اس کی تمام مخلوقات کے شر سے",
       "english": "I seek refuge in the Perfect Words of Allah from the evil of what He has created.",
       "fazilat": "Reciting 3 times shields from every harm and venomous creature. (Ahmad 2/290, Sahih At-Tirmidhi 3/187)",
       "defaultCount": 3,
@@ -579,11 +579,11 @@
       "id": "shaam_afiyah",
       "name": "Dua for Afiyah (Well-being)",
       "category": "Shaam",
-      "arabic": "╪º┘ä┘ä┘Ä┘æ┘ç┘Å┘à┘Ä┘æ ╪Ñ┘É┘å┘É┘æ┘è ╪ú┘Ä╪│┘Æ╪ú┘Ä┘ä┘Å┘â┘Ä ╪º┘ä┘Æ╪╣┘Ä┘ü┘Æ┘ê┘Ä ┘ê┘Ä╪º┘ä┘Æ╪╣┘Ä╪º┘ü┘É┘è┘Ä╪⌐┘Ä ┘ü┘É┘è ╪º┘ä╪»┘Å┘æ┘å┘Æ┘è┘Ä╪º ┘ê┘Ä╪º┘ä┘Æ╪ó╪«┘É╪▒┘Ä╪⌐┘É╪î ╪º┘ä┘ä┘Ä┘æ┘ç┘Å┘à┘Ä┘æ ╪Ñ┘É┘å┘É┘æ┘è ╪ú┘Ä╪│┘Æ╪ú┘Ä┘ä┘Å┘â┘Ä ╪º┘ä┘Æ╪╣┘Ä┘ü┘Æ┘ê┘Ä ┘ê┘Ä╪º┘ä┘Æ╪╣┘Ä╪º┘ü┘É┘è┘Ä╪⌐┘Ä ┘ü┘É┘è ╪»┘É┘è┘å┘É┘è ┘ê┘Ä╪»┘Å┘å┘Æ┘è┘Ä╪º┘è┘Ä ┘ê┘Ä╪ú┘Ä┘ç┘Æ┘ä┘É┘è ┘ê┘Ä┘à┘Ä╪º┘ä┘É┘è╪î ╪º┘ä┘ä┘Ä┘æ┘ç┘Å┘à┘Ä┘æ ╪º╪│┘Æ╪¬┘Å╪▒┘Æ ╪╣┘Ä┘ê┘Æ╪▒┘Ä╪º╪¬┘É┘è ┘ê┘Ä╪ó┘à┘É┘å┘Æ ╪▒┘Ä┘ê┘Æ╪╣┘Ä╪º╪¬┘É┘è╪î ╪º┘ä┘ä┘Ä┘æ┘ç┘Å┘à┘Ä┘æ ╪º╪¡┘Æ┘ü┘Ä╪╕┘Æ┘å┘É┘è ┘à┘É┘å┘Æ ╪¿┘Ä┘è┘Æ┘å┘É ┘è┘Ä╪»┘Ä┘è┘Ä┘æ ┘ê┘Ä┘à┘É┘å┘Æ ╪«┘Ä┘ä┘Æ┘ü┘É┘è ┘ê┘Ä╪╣┘Ä┘å┘Æ ┘è┘Ä┘à┘É┘è┘å┘É┘è ┘ê┘Ä╪╣┘Ä┘å┘Æ ╪┤┘É┘à┘Ä╪º┘ä┘É┘è╪î ┘ê┘Ä┘à┘É┘å┘Æ ┘ü┘Ä┘ê┘Æ┘é┘É┘è╪î ┘ê┘Ä╪ú┘Ä╪╣┘Å┘ê╪░┘Å ╪¿┘É╪╣┘Ä╪╕┘Ä┘à┘Ä╪¬┘É┘â┘Ä ╪ú┘Ä┘å┘Æ ╪ú┘Å╪║┘Æ╪¬┘Ä╪º┘ä┘Ä ┘à┘É┘å┘Æ ╪¬┘Ä╪¡┘Æ╪¬┘É┘è",
+      "arabic": "اللَّهُمَّ إِنِّي أَسْأَلُكَ الْعَفْوَ وَالْعَافِيَةَ فِي الدُّنْيَا وَالْآخِرَةِ، اللَّهُمَّ إِنِّي أَسْأَلُكَ الْعَفْوَ وَالْعَافِيَةَ فِي دِينِي وَدُنْيَايَ وَأَهْلِي وَمَالِي، اللَّهُمَّ اسْتُرْ عَوْرَاتِي وَآمِنْ رَوْعَاتِي، اللَّهُمَّ احْفَظْنِي مِنْ بَيْنِ يَدَيَّ وَمِنْ خَلْفِي وَعَنْ يَمِينِي وَعَنْ شِمَالِي، وَمِنْ فَوْقِي، وَأَعُوذُ بِعَظَمَتِكَ أَنْ أُغْتَالَ مِنْ تَحْتِي",
       "translit": "Allahumma inni as'alukal-'afwa wal-'afiyata fid-dunya wal-akhirah, Allahumma inni as'alukal-'afwa wal-'afiyata fi dini wa dunyaya wa ahli wa mali, Allahummastur 'awrati wa amin raw'ati, Allahummah-fazni min bayni yadayya wa min khalfi wa 'an yamini wa 'an shimali wa min fawqi, wa a'udhu bi-'azamatika an ughtala min tahti",
-      "urdu": "╪º█Æ ╪º┘ä┘ä█ü! ┘à█î┌║ ╪¬╪¼┌╛ ╪│█Æ ╪»┘å█î╪º ╪º┘ê╪▒ ╪ó╪«╪▒╪¬ ┘à█î┌║ ┘à╪╣╪º┘ü█î ╪º┘ê╪▒ ╪╣╪º┘ü█î╪¬ ┌⌐╪º ╪│┘ê╪º┘ä ┌⌐╪▒╪¬╪º █ü┘ê┌║╪î ╪º█Æ ╪º┘ä┘ä█ü! ┘à█î┌║ ╪¬╪¼┌╛ ╪│█Æ ╪º┘╛┘å█Æ ╪»█î┘å╪î ╪»┘å█î╪º╪î ╪º█ü┘ä ╪º┘ê╪▒ ┘à╪º┘ä ┘à█î┌║ ┘à╪╣╪º┘ü█î ╪º┘ê╪▒ ╪╣╪º┘ü█î╪¬ ┌⌐╪º ╪│┘ê╪º┘ä ┌⌐╪▒╪¬╪º █ü┘ê┌║╪î ╪º█Æ ╪º┘ä┘ä█ü! ┘à█î╪▒█î ┌⌐┘à╪▓┘ê╪▒█î┘ê┌║ ┘╛╪▒ ┘╛╪▒╪»█ü ┌ê╪º┘ä ╪»█Æ ╪º┘ê╪▒ ┘à█î╪▒█Æ ╪«┘ê┘ü ┌⌐┘ê ╪º┘à┘å ┘à█î┌║ ╪¿╪»┘ä ╪»█Æ╪î ╪º█Æ ╪º┘ä┘ä█ü! ┘à█î╪▒█Æ ╪ó┌»█Æ ╪│█Æ╪î ┘à█î╪▒█Æ ┘╛█î┌å┌╛█Æ ╪│█Æ╪î ┘à█î╪▒█Æ ╪»╪º╪ª█î┌║ ╪│█Æ╪î ┘à█î╪▒█Æ ╪¿╪º╪ª█î┌║ ╪│█Æ ╪º┘ê╪▒ ┘à█î╪▒█Æ ╪º┘ê┘╛╪▒ ╪│█Æ ┘à█î╪▒█î ╪¡┘ü╪º╪╕╪¬ ┘ü╪▒┘à╪º╪î ╪º┘ê╪▒ ┘à█î┌║ ╪¬█î╪▒█î ╪╣╪╕┘à╪¬ ┌⌐█î ┘╛┘å╪º█ü ┘à╪º┘å┌»╪¬╪º █ü┘ê┌║ ┌⌐█ü ┘à╪¼┌╛█Æ ┘å█î┌å█Æ ╪│█Æ █ü┘ä╪º┌⌐ ┌⌐█î╪º ╪¼╪º╪ª█Æ",
+      "urdu": "اے اللہ! میں تجھ سے دنیا اور آخرت میں معافی اور عافیت کا سوال کرتا ہوں، اے اللہ! میں تجھ سے اپنے دین، دنیا، اہل اور مال میں معافی اور عافیت کا سوال کرتا ہوں، اے اللہ! میری کمزوریوں پر پردہ ڈال دے اور میرے خوف کو امن میں بدل دے، اے اللہ! میرے آگے سے، میرے پیچھے سے، میرے دائیں سے، میرے بائیں سے اور میرے اوپر سے میری حفاظت فرما، اور میں تیری عظمت کی پناہ مانگتا ہوں کہ مجھے نیچے سے ہلاک کیا جائے",
       "english": "O Allah, I ask You for pardon and well-being in this world and the Hereafter. O Allah, I ask You for pardon and well-being in my religion, worldly affairs, family, and wealth. O Allah, conceal my faults and calm my fears. O Allah, guard me from in front of me, behind me, on my right, on my left, and above me, and I seek refuge in Your greatness from being destroyed from beneath me.",
-      "fazilat": "The Prophet ∩╖║ never abandoned this comprehensive dua in the morning or the evening. (Sahih Ibn Majah 2/332)",
+      "fazilat": "The Prophet ﷺ never abandoned this comprehensive dua in the morning or the evening. (Sahih Ibn Majah 2/332)",
       "defaultCount": 1,
       "keywords": [
         "afiyah",
@@ -591,16 +591,16 @@
         "awrati",
         "shaam",
         "subah",
-        "╪╣╪º┘ü█î╪¬"
+        "عافیت"
       ]
     },
     {
       "id": "dua_kufri_wal_faqr",
       "name": "Refuge from Kufr, Poverty & Grave (3x)",
       "category": "Shaam",
-      "arabic": "╪º┘ä┘ä┘Ä┘æ┘ç┘Å┘à┘Ä┘æ ╪Ñ┘É┘å┘É┘æ┘è ╪ú┘Ä╪╣┘Å┘ê╪░┘Å ╪¿┘É┘â┘Ä ┘à┘É┘å┘Ä ╪º┘ä┘Æ┘â┘Å┘ü┘Æ╪▒┘É╪î ┘ê┘Ä╪º┘ä┘Æ┘ü┘Ä┘é┘Æ╪▒┘É╪î ┘ê┘Ä╪ú┘Ä╪╣┘Å┘ê╪░┘Å ╪¿┘É┘â┘Ä ┘à┘É┘å┘Æ ╪╣┘Ä╪░┘Ä╪º╪¿┘É ╪º┘ä┘Æ┘é┘Ä╪¿┘Æ╪▒┘É╪î ┘ä┘Ä╪º ╪Ñ┘É┘ä┘Ä┘ç┘Ä ╪Ñ┘É┘ä┘Ä┘æ╪º ╪ú┘Ä┘å┘Æ╪¬┘Ä",
+      "arabic": "اللَّهُمَّ إِنِّي أَعُوذُ بِكَ مِنَ الْكُفْرِ، وَالْفَقْرِ، وَأَعُوذُ بِكَ مِنْ عَذَابِ الْقَبْرِ، لَا إِلَهَ إِلَّا أَنْتَ",
       "translit": "Allahumma inni a'udhu bika minal-kufri wal-faqri, wa a'udhu bika min 'adhabil-qabri, la ilaha illa Anta",
-      "urdu": "╪º█Æ ╪º┘ä┘ä█ü! ┘à█î┌║ ┌⌐┘ü╪▒ ╪º┘ê╪▒ ┘ü┘é╪▒ (╪¬┘å┌»╪»╪│╪¬█î) ╪│█Æ ╪¬█î╪▒█î ┘╛┘å╪º█ü ┘à╪º┘å┌»╪¬╪º █ü┘ê┌║╪î ╪º┘ê╪▒ ┘é╪¿╪▒ ┌⌐█Æ ╪╣╪░╪º╪¿ ╪│█Æ ╪¬█î╪▒█î ┘╛┘å╪º█ü ┘à╪º┘å┌»╪¬╪º █ü┘ê┌║╪î ╪¬█î╪▒█Æ ╪│┘ê╪º ┌⌐┘ê╪ª█î ┘à╪╣╪¿┘ê╪» ┘å█ü█î┌║",
+      "urdu": "اے اللہ! میں کفر اور فقر (تنگدستی) سے تیری پناہ مانگتا ہوں، اور قبر کے عذاب سے تیری پناہ مانگتا ہوں، تیرے سوا کوئی معبود نہیں",
       "english": "O Allah, I seek refuge in You from disbelief and poverty, and I seek refuge in You from the punishment of the grave. None has the right to be worshipped except You.",
       "fazilat": "Recite 3 times in the morning and evening for protection of faith, livelihood, and the grave. (Abu Dawud 4/324)",
       "defaultCount": 3,
@@ -617,9 +617,9 @@
       "id": "salah_salam",
       "name": "After-Salah Peace Dua",
       "category": "After-Salah",
-      "arabic": "╪º┘ä┘ä┘Ä┘æ┘ç┘Å┘à┘Ä┘æ ╪ú┘Ä┘å┘Æ╪¬┘Ä ╪º┘ä╪│┘Ä┘æ┘ä┘Ä╪º┘à┘Å ┘ê┘Ä┘à┘É┘å┘Æ┘â┘Ä ╪º┘ä╪│┘Ä┘æ┘ä┘Ä╪º┘à┘Å╪î ╪¬┘Ä╪¿┘Ä╪º╪▒┘Ä┘â┘Æ╪¬┘Ä ┘è┘Ä╪º ╪░┘Ä╪º ╪º┘ä┘Æ╪¼┘Ä┘ä┘Ä╪º┘ä┘É ┘ê┘Ä╪º┘ä┘Æ╪Ñ┘É┘â┘Æ╪▒┘Ä╪º┘à┘É",
+      "arabic": "اللَّهُمَّ أَنْتَ السَّلَامُ وَمِنْكَ السَّلَامُ، تَبَارَكْتَ يَا ذَا الْجَلَالِ وَالْإِكْرَامِ",
       "translit": "Allahumma Antas-Salam wa minkas-salam, tabarakta ya Dhal-Jalali wal-Ikram",
-      "urdu": "╪º█Æ ╪º┘ä┘ä█ü! ╪¬┘ê █ü█î ╪│┘ä╪º┘à╪¬█î ┘ê╪º┘ä╪º █ü█Æ ╪º┘ê╪▒ ╪¬█î╪▒█î █ü█î ╪╖╪▒┘ü ╪│█Æ ╪│┘ä╪º┘à╪¬█î █ü█Æ╪î ╪¬┘ê ╪¿╪º╪¿╪▒┌⌐╪¬ █ü█Æ ╪º█Æ ╪¼┘ä╪º┘ä ╪º┘ê╪▒ ╪º┌⌐╪▒╪º┘à ┘ê╪º┘ä█Æ",
+      "urdu": "اے اللہ! تو ہی سلامتی والا ہے اور تیری ہی طرف سے سلامتی ہے، تو بابرکت ہے اے جلال اور اکرام والے",
       "english": "O Allah, You are Peace and from You comes peace. Blessed are You, O Possessor of majesty and honor.",
       "fazilat": "Recited immediately after concluding obligatory prayers following 3x Astaghfirullah. (Sahih Muslim)",
       "defaultCount": 1,
@@ -627,16 +627,16 @@
         "salah",
         "namaz",
         "salam",
-        "┘å┘à╪º╪▓"
+        "نماز"
       ]
     },
     {
       "id": "sleep_dua",
       "name": "Before Sleeping Dua",
       "category": "Sleep",
-      "arabic": "╪¿┘É╪º╪│┘Æ┘à┘É┘â┘Ä ╪º┘ä┘ä┘Ä┘æ┘ç┘Å┘à┘Ä┘æ ╪ú┘Ä┘à┘Å┘ê╪¬┘Å ┘ê┘Ä╪ú┘Ä╪¡┘Æ┘è┘Ä╪º",
+      "arabic": "بِاسْمِكَ اللَّهُمَّ أَمُوتُ وَأَحْيَا",
       "translit": "Bismika Allahumma amutu wa ahya",
-      "urdu": "╪º█Æ ╪º┘ä┘ä█ü! ╪¬█î╪▒█Æ █ü█î ┘å╪º┘à ┌⌐█Æ ╪│╪º╪¬┌╛ ┘à█î┌║ ┘à╪▒╪¬╪º █ü┘ê┌║ (╪│┘ê╪¬╪º █ü┘ê┌║) ╪º┘ê╪▒ ╪▓┘å╪»█ü █ü┘ê╪¬╪º █ü┘ê┌║",
+      "urdu": "اے اللہ! تیرے ہی نام کے ساتھ میں مرتا ہوں (سوتا ہوں) اور زندہ ہوتا ہوں",
       "english": "In Your Name, O Allah, I die and I live.",
       "fazilat": "Sunnah dua recited right before going to sleep. (Sahih al-Bukhari)",
       "defaultCount": 1,
@@ -644,16 +644,16 @@
         "sleep",
         "night",
         "amutu",
-        "╪│┘ê┘å█Æ ┌⌐█î ╪»╪╣╪º"
+        "سونے کی دعا"
       ]
     },
     {
       "id": "wake_dua",
       "name": "Upon Waking Up Dua",
       "category": "Sleep",
-      "arabic": "╪º┘ä┘Æ╪¡┘Ä┘à┘Æ╪»┘Å ┘ä┘É┘ä┘Ä┘æ┘ç┘É ╪º┘ä┘Ä┘æ╪░┘É┘è ╪ú┘Ä╪¡┘Æ┘è┘Ä╪º┘å┘Ä╪º ╪¿┘Ä╪╣┘Æ╪»┘Ä ┘à┘Ä╪º ╪ú┘Ä┘à┘Ä╪º╪¬┘Ä┘å┘Ä╪º ┘ê┘Ä╪Ñ┘É┘ä┘Ä┘è┘Æ┘ç┘É ╪º┘ä┘å┘Å┘æ╪┤┘Å┘ê╪▒┘Å",
+      "arabic": "الْحَمْدُ لِلَّهِ الَّذِي أَحْيَانَا بَعْدَ مَا أَمَاتَنَا وَإِلَيْهِ النُّشُورُ",
       "translit": "Alhamdulillahilladhi ahyana ba'da ma amatana wa ilayhin-nushur",
-      "urdu": "╪¬┘à╪º┘à ╪¬╪╣╪▒█î┘ü█î┌║ ╪º╪│ ╪º┘ä┘ä█ü ┌⌐█Æ ┘ä█î█Æ █ü█î┌║ ╪¼╪│ ┘å█Æ █ü┘à█î┌║ ┘à┘ê╪¬ (┘å█î┘å╪») ┌⌐█Æ ╪¿╪╣╪» ╪▓┘å╪»█ü ┌⌐█î╪º ╪º┘ê╪▒ ╪º╪│█î ┌⌐█î ╪╖╪▒┘ü ┘ä┘ê┘╣ ┌⌐╪▒ ╪¼╪º┘å╪º █ü█Æ",
+      "urdu": "تمام تعریفیں اس اللہ کے لیے ہیں جس نے ہمیں موت (نیند) کے بعد زندہ کیا اور اسی کی طرف لوٹ کر جانا ہے",
       "english": "All praise is for Allah who gave us life after having taken it from us and unto Him is the resurrection.",
       "fazilat": "Authentic Sunnah dua upon waking from sleep. (Sahih al-Bukhari)",
       "defaultCount": 1,
@@ -661,16 +661,16 @@
         "wake",
         "morning",
         "ahyana",
-        "╪¼╪º┌»┘å█Æ ┌⌐█î ╪»╪╣╪º"
+        "جاگنے کی دعا"
       ]
     },
     {
       "id": "dua_yunus",
       "name": "Ayat-e-Karima (Dua Yunus AS)",
       "category": "Duas",
-      "arabic": "┘ä┘Ä╪º ╪Ñ┘É┘ä┘Ä┘░┘ç┘Ä ╪Ñ┘É┘ä┘Ä┘æ╪º ╪ú┘Ä┘å┘Æ╪¬┘Ä ╪│┘Å╪¿┘Æ╪¡┘Ä╪º┘å┘Ä┘â┘Ä ╪Ñ┘É┘å┘É┘æ┘è ┘â┘Å┘å┘Æ╪¬┘Å ┘à┘É┘å┘Ä ╪º┘ä╪╕┘Ä┘æ╪º┘ä┘É┘à┘É┘è┘å┘Ä",
+      "arabic": "لَا إِلَٰهَ إِلَّا أَنْتَ سُبْحَانَكَ إِنِّي كُنْتُ مِنَ الظَّالِمِينَ",
       "translit": "La ilaha illa Anta subhanaka inni kuntu minaz-zalimin",
-      "urdu": "╪¬█î╪▒█Æ ╪│┘ê╪º ┌⌐┘ê╪ª█î ┘à╪╣╪¿┘ê╪» ┘å█ü█î┌║╪î ╪¬┘ê ┘╛╪º┌⌐ █ü█Æ╪î ╪¿█Æ ╪┤┌⌐ ┘à█î┌║ █ü█î ┘é╪╡┘ê╪▒┘ê╪º╪▒ █ü┘ê┌║",
+      "urdu": "تیرے سوا کوئی معبود نہیں، تو پاک ہے، بے شک میں ہی قصوروار ہوں",
       "english": "There is no deity except You; exalted are You. Indeed, I have been of the wrongdoers.",
       "fazilat": "No Muslim supplicates with this in any matter except that Allah responds to him. (Jami' at-Tirmidhi)",
       "defaultCount": 100,
@@ -679,34 +679,34 @@
         "karima",
         "ayat e karima",
         "relief",
-        "╪ó█î╪¬ ┌⌐╪▒█î┘à█ü"
+        "آیت کریمہ"
       ]
     },
     {
       "id": "asma_ya_hayyu",
       "name": "Ya Hayyu Ya Qayyum",
       "category": "Asma-ul-Husna",
-      "arabic": "┘è┘Ä╪º ╪¡┘Ä┘è┘Å┘æ ┘è┘Ä╪º ┘é┘Ä┘è┘Å┘æ┘ê┘à┘Å ╪¿┘É╪▒┘Ä╪¡┘Æ┘à┘Ä╪¬┘É┘â┘Ä ╪ú┘Ä╪│┘Æ╪¬┘Ä╪║┘É┘è╪½┘Å",
+      "arabic": "يَا حَيُّ يَا قَيُّومُ بِرَحْمَتِكَ أَسْتَغِيثُ",
       "translit": "Ya Hayyu Ya Qayyum bi-rahmatika astaghith",
-      "urdu": "╪º█Æ █ü┘à█î╪┤█ü ╪▓┘å╪»█ü ╪▒█ü┘å█Æ ┘ê╪º┘ä█Æ! ╪º█Æ ╪│╪¿ ┌⌐┘ê ╪¬┌╛╪º┘à┘å█Æ ┘ê╪º┘ä█Æ! ┘à█î┌║ ╪¬█î╪▒█î ╪▒╪¡┘à╪¬ ┌⌐█Æ ┘ê╪º╪│╪╖█Æ ╪│█Æ ┘ü╪▒█î╪º╪» ┌⌐╪▒╪¬╪º █ü┘ê┌║",
+      "urdu": "اے ہمیشہ زندہ رہنے والے! اے سب کو تھامنے والے! میں تیری رحمت کے واسطے سے فریاد کرتا ہوں",
       "english": "O Ever-Living, O Sustainer, in Your mercy I seek relief.",
-      "fazilat": "Authentic dua of the Prophet ∩╖║ in moments of distress and morning/evening remembrance. (Tirmidhi, Hakim)",
+      "fazilat": "Authentic dua of the Prophet ﷺ in moments of distress and morning/evening remembrance. (Tirmidhi, Hakim)",
       "defaultCount": 100,
       "keywords": [
         "ya hayyu",
         "qayyum",
         "asma",
         "hayyu",
-        "█î╪º ╪¡█î █î╪º ┘é█î┘ê┘à"
+        "یا حی یا قیوم"
       ]
     },
     {
       "id": "asma_ya_latif",
       "name": "Ya Latif (The Subtle & Kind)",
       "category": "Asma-ul-Husna",
-      "arabic": "┘è┘Ä╪º ┘ä┘Ä╪╖┘É┘è┘ü┘Å",
+      "arabic": "يَا لَطِيفُ",
       "translit": "Ya Latif",
-      "urdu": "╪º█Æ ┘å█ü╪º█î╪¬ ╪¿╪º╪▒█î┌⌐ ╪¿█î┘å ╪º┘ê╪▒ ┘à█ü╪▒╪¿╪º┘å",
+      "urdu": "اے نہایت باریک بین اور مہربان",
       "english": "O Most Subtle, Gentle and Kind.",
       "fazilat": "Invoking Allah by His Beautiful Name Al-Latif for ease, gentleness, and hidden blessings.",
       "defaultCount": 129,
@@ -714,16 +714,16 @@
         "ya latif",
         "latif",
         "asma",
-        "█î╪º ┘ä╪╖█î┘ü"
+        "یا لطیف"
       ]
     },
     {
       "id": "asma_ya_razzaq",
       "name": "Ya Razzaq (The Provider)",
       "category": "Asma-ul-Husna",
-      "arabic": "┘è┘Ä╪º ╪▒┘Ä╪▓┘Ä┘æ╪º┘é┘Å ┘è┘Ä╪º ┘ü┘Ä╪¬┘Ä┘æ╪º╪¡┘Å",
+      "arabic": "يَا رَزَّاقُ يَا فَتَّاحُ",
       "translit": "Ya Razzaq, Ya Fattah",
-      "urdu": "╪º█Æ ╪▒╪▓┘é ╪»█î┘å█Æ ┘ê╪º┘ä█Æ! ╪º█Æ ╪»╪▒┘ê╪º╪▓█Æ ┌⌐┌╛┘ê┘ä┘å█Æ ┘ê╪º┘ä█Æ",
+      "urdu": "اے رزق دینے والے! اے دروازے کھولنے والے",
       "english": "O Ultimate Provider, O Opener of all doors of goodness.",
       "fazilat": "Calling upon Allah by His Names of sustenance and opening doors of barakah.",
       "defaultCount": 100,
@@ -732,16 +732,16 @@
         "fattah",
         "rizq",
         "asma",
-        "█î╪º ╪▒╪▓╪º┘é"
+        "یا رزاق"
       ]
     },
     {
       "id": "asma_ya_shafi",
       "name": "Ya Shafi (The Healer)",
       "category": "Asma-ul-Husna",
-      "arabic": "┘è┘Ä╪º ╪┤┘Ä╪º┘ü┘É┘è ╪º┘É╪┤┘Æ┘ü┘É ╪ú┘Ä┘å┘Æ╪¬┘Ä ╪º┘ä╪┤┘Ä┘æ╪º┘ü┘É┘è ┘ä┘Ä╪º ╪┤┘É┘ü┘Ä╪º╪í┘Ä ╪Ñ┘É┘ä┘Ä┘æ╪º ╪┤┘É┘ü┘Ä╪º╪ñ┘Å┘â┘Ä",
+      "arabic": "يَا شَافِي اِشْفِ أَنْتَ الشَّافِي لَا شِفَاءَ إِلَّا شِفَاؤُكَ",
       "translit": "Ya Shafi, ishfi Antash-Shafi la shifa'a illa shifa'uk",
-      "urdu": "╪º█Æ ╪┤┘ü╪º ╪»█î┘å█Æ ┘ê╪º┘ä█Æ! ╪┤┘ü╪º ╪╣╪╖╪º ┘ü╪▒┘à╪º╪î ╪¬┘ê █ü█î ╪┤┘ü╪º ╪»█î┘å█Æ ┘ê╪º┘ä╪º █ü█Æ╪î ╪¬█î╪▒█î ╪┤┘ü╪º ┌⌐█Æ ╪│┘ê╪º ┌⌐┘ê╪ª█î ╪┤┘ü╪º ┘å█ü█î┌║",
+      "urdu": "اے شفا دینے والے! شفا عطا فرما، تو ہی شفا دینے والا ہے، تیری شفا کے سوا کوئی شفا نہیں",
       "english": "O Healer, grant healing; You are the Healer and there is no cure except Your cure.",
       "fazilat": "Prophetic supplication for physical and spiritual healing. (Bukhari & Muslim)",
       "defaultCount": 33,
@@ -750,25 +750,25 @@
         "shifa",
         "healing",
         "asma",
-        "█î╪º ╪┤╪º┘ü█î"
+        "یا شافی"
       ]
     },
     {
       "id": "dua_rizq",
       "name": "Dua for Halal Rizq & Barakah",
       "category": "Duas",
-      "arabic": "╪º┘ä┘ä┘Ä┘æ┘ç┘Å┘à┘Ä┘æ ╪º┘â┘Æ┘ü┘É┘å┘É┘è ╪¿┘É╪¡┘Ä┘ä┘Ä╪º┘ä┘É┘â┘Ä ╪╣┘Ä┘å┘Æ ╪¡┘Ä╪▒┘Ä╪º┘à┘É┘â┘Ä ┘ê┘Ä╪ú┘Ä╪║┘Æ┘å┘É┘å┘É┘è ╪¿┘É┘ü┘Ä╪╢┘Æ┘ä┘É┘â┘Ä ╪╣┘Ä┘à┘Ä┘æ┘å┘Æ ╪│┘É┘ê┘Ä╪º┘â┘Ä",
+      "arabic": "اللَّهُمَّ اكْفِنِي بِحَلَالِكَ عَنْ حَرَامِكَ وَأَغْنِنِي بِفَضْلِكَ عَمَّنْ سِوَاكَ",
       "translit": "Allahummak-fini bihalalika 'an haramika wa aghnini bifadlika 'amman siwak",
-      "urdu": "╪º█Æ ╪º┘ä┘ä█ü! ┘à╪¼┌╛█Æ ╪º┘╛┘å█Æ ╪¡┘ä╪º┘ä ┌⌐█Æ ╪░╪▒█î╪╣█Æ ╪¡╪▒╪º┘à ╪│█Æ ╪¿█Æ ┘å█î╪º╪▓ ┌⌐╪▒ ╪»█Æ ╪º┘ê╪▒ ╪º┘╛┘å█Æ ┘ü╪╢┘ä ╪│█Æ ╪º┘╛┘å█Æ ╪│┘ê╪º ╪│╪¿ ╪│█Æ ╪║┘å█î ┌⌐╪▒ ╪»█Æ",
+      "urdu": "اے اللہ! مجھے اپنے حلال کے ذریعے حرام سے بے نیاز کر دے اور اپنے فضل سے اپنے سوا سب سے غنی کر دے",
       "english": "O Allah, suffice me with Your lawful sustenance against Your unlawful, and enrich me by Your bounty from anyone besides You.",
-      "fazilat": "Taught by the Prophet ∩╖║ for relief from debt and blessed lawful sustenance. (Jami' at-Tirmidhi)",
+      "fazilat": "Taught by the Prophet ﷺ for relief from debt and blessed lawful sustenance. (Jami' at-Tirmidhi)",
       "defaultCount": 33,
       "keywords": [
         "rizq",
         "halal",
         "debt",
         "barakah",
-        "╪▒╪▓┘é"
+        "رزق"
       ]
     }
   ],
@@ -964,7 +964,7 @@
     {
       "id": "routine_fatimah",
       "name": "Tasbih Fatimah (After Salah)",
-      "subtitle": "33 SubhanAllah ΓÇó 33 Alhamdulillah ΓÇó 34 Allahu Akbar",
+      "subtitle": "33 SubhanAllah • 33 Alhamdulillah • 34 Allahu Akbar",
       "builtIn": true,
       "steps": [
         {
