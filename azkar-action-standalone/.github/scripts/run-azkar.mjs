@@ -545,11 +545,8 @@ function main() {
     newSessionBlocks.push(formatSessionMarkdown(result, runNumber));
   }
 
-  if (newSessionBlocks.length > 0 || fs.existsSync(dailyMdPath)) {
-    writeDailyMarkdown(dailyMdPath, dateKey, dayRecord, existingBody, newSessionBlocks);
-  }
-
   if (newSessionBlocks.length > 0) {
+    writeDailyMarkdown(dailyMdPath, dateKey, dayRecord, existingBody, newSessionBlocks);
     writeSummaryMarkdown(summaryMdPath, summary, azkarList);
     fs.writeFileSync(summaryJsonPath, JSON.stringify(summary, null, 2), 'utf8');
     writeBranchReadme(outputRoot, summary);
