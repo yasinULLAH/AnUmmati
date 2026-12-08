@@ -1,0 +1,108 @@
+name: Auto Azkar Morning & Evening
+
+# Standalone Azkar automation.
+# Nothing in this workflow touches the repository's default branch: all output
+# is committed to a dedicated "azkar-logs" branch that is created on first run.
+# GitHub scheduled runs are best-effort (they can be delayed or dropped under
+# load), so each session has two retry crons. The runner is idempotent, so a
+# retry never records a duplicate session.
+
+on:
+  schedule:
+    # Morning (Subah) — 06:00 PKT, retries 08:00 and 10:00 PKT
+    - cron: '0 1 * * *'
+    - cron: '0 3 * * *'
+    - cron: '0 5 * * *'
+    # Evening (Shaam) — 17:30 PKT, retries 19:30 and 21:30 PKT
+    - cron: '30 12 * * *'
+    - cron: '30 14 * * *'
+    - cron: '30 16 * * *'
+  workflow_dispatch:
+    inputs:
+      session:
+        description: Session to run (auto detects Morning or Evening from the configured timezone)
+        required: false
+        default: auto
+        type: choice
+        options:
+          - auto
+          - morning
+          - evening
+          - both
+      force:
+        description: Re-run even if today's session was already completed
+        required: false
+        default: false
+        type: boolean
+
+permissions:
+  contents: write
+
+concurrency:
+  group: auto-azkar-logs
+  cancel-in-progress: false
+
+jobs:
+  run-azkar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+
+      - name: Read settings
+        id: cfg
+        shell: bash
+        run: |
+          echo "timezone=$(node -p "require('./azkar/config.json').timezone")" >> "$GITHUB_OUTPUT"
+          echo "logs_branch=$(node -p "require('./azkar/config.json').logsBranch")" >> "$GITHUB_OUTPUT"
+
+      - name: Stage runner and bundled azkar data
+        shell: bash
+        run: |
+          mkdir -p "$RUNNER_TEMP/azkar-runner/.github"
+          cp -R .github/scripts "$RUNNER_TEMP/azkar-runner/.github/scripts"
+          cp -R azkar "$RUNNER_TEMP/azkar-runner/azkar"
+
+      - name: Switch to logs branch (creates it if missing)
+        shell: bash
+        env:
+          LOGS_BRANCH: ${{ steps.cfg.outputs.logs_branch }}
+        run: |
+          if git ls-remote --exit-code --heads origin "$LOGS_BRANCH" >/dev/null 2>&1; then
+            git fetch origin "$LOGS_BRANCH"
+            git checkout -B "$LOGS_BRANCH" "origin/$LOGS_BRANCH"
+          else
+            git checkout --orphan "$LOGS_BRANCH"
+            git rm -rf . >/dev/null 2>&1 || true
+            git clean -fdx
+          fi
+
+      - name: Perform azkar and update logs
+        shell: bash
+        run: |
+          node "$RUNNER_TEMP/azkar-runner/.github/scripts/run-azkar.mjs" \
+            "." \
+            "${{ inputs.session || 'auto' }}" \
+            "${{ github.event_name }}" \
+            "${{ inputs.force || 'false' }}"
+
+      - name: Commit and push logs
+        shell: bash
+        env:
+          LOGS_BRANCH: ${{ steps.cfg.outputs.logs_branch }}
+          TZ: ${{ steps.cfg.outputs.timezone }}
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A
+          if ! git diff --cached --quiet; then
+            STAMP=$(date '+%Y-%m-%d %H:%M %Z')
+            git commit -m "Azkar log update ($STAMP)"
+            git push origin "$LOGS_BRANCH"
+          fi

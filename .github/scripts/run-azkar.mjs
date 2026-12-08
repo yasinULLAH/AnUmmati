@@ -114,7 +114,28 @@ function resolveSessions(requestedSession, pktHour) {
   if (normalized === 'both') return ['morning', 'evening'];
   if (normalized === 'morning' || normalized === 'subah') return ['morning'];
   if (normalized === 'evening' || normalized === 'shaam') return ['evening'];
+  // Auto mode. A delayed evening run can cross PKT midnight; hours 00–03 still
+  // belong to the previous day's evening, not to the new day's morning.
+  if (pktHour < 4) return ['evening'];
   return pktHour < 12 ? ['morning'] : ['evening'];
+}
+
+function isAutoSession(requestedSession) {
+  const normalized = (requestedSession || 'auto').toLowerCase().trim();
+  return !['both', 'morning', 'subah', 'evening', 'shaam'].includes(normalized);
+}
+
+// Resolve which PKT day a run belongs to. A late evening run (00:00–03:59 PKT)
+// is attributed to the previous day so it fills that day's missing Evening column
+// instead of creating an early Morning entry for the new day.
+function resolveTargetDay(nowPkt, requestedSession) {
+  if (!isAutoSession(requestedSession) || nowPkt.hourNum >= 4) {
+    return { dateKey: nowPkt.dateKey, weekday: nowPkt.weekday };
+  }
+  const [year, month, day] = nowPkt.dateKey.split('-').map(Number);
+  const previous = new Date(Date.UTC(year, month - 1, day) - 86400000);
+  const weekday = new Intl.DateTimeFormat('en-US', { timeZone: 'UTC', weekday: 'long' }).format(previous);
+  return { dateKey: previous.toISOString().slice(0, 10), weekday };
 }
 
 function calculateStreaks(dayKeys) {
@@ -444,11 +465,12 @@ function writeBranchReadme(outputRoot, summary) {
 }
 
 function main() {
-  const [, , indexHtmlArg, outputRootArg, sessionArg = 'auto', triggerArg = 'manual'] = process.argv;
+  const [, , indexHtmlArg, outputRootArg, sessionArg = 'auto', triggerArg = 'manual', forceArg = 'false'] = process.argv;
   if (!indexHtmlArg || !outputRootArg) {
-    throw new Error('Usage: node run-azkar.mjs <index.html> <outputRoot> [session] [trigger]');
+    throw new Error('Usage: node run-azkar.mjs <index.html> <outputRoot> [session] [trigger] [force]');
   }
 
+  const force = String(forceArg).toLowerCase() === 'true' || String(forceArg) === '1';
   const indexHtmlPath = path.resolve(indexHtmlArg);
   const outputRoot = path.resolve(outputRootArg);
   const logsDir = path.join(outputRoot, 'azkar-logs');
@@ -463,7 +485,8 @@ function main() {
   const { azkar: azkarList, routines } = loadAppCore(indexHtmlPath);
 
   const nowPkt = getPktParts(new Date());
-  const sessionsToRun = resolveSessions(sessionArg, nowPkt.hourNum);
+  const requestedSessions = resolveSessions(sessionArg, nowPkt.hourNum);
+  const targetDay = resolveTargetDay(nowPkt, sessionArg);
 
   let summary = {
     reciter: RECITER_NAME,
@@ -482,11 +505,11 @@ function main() {
     summary = JSON.parse(fs.readFileSync(summaryJsonPath, 'utf8'));
   }
 
-  const dateKey = nowPkt.dateKey;
+  const dateKey = targetDay.dateKey;
   if (!summary.days[dateKey]) {
     summary.days[dateKey] = {
       date: dateKey,
-      weekday: nowPkt.weekday,
+      weekday: targetDay.weekday,
       morningRuns: 0,
       eveningRuns: 0,
       morningRepetitions: 0,
@@ -498,6 +521,17 @@ function main() {
   }
 
   const dayRecord = summary.days[dateKey];
+  const skippedSessions = [];
+  const sessionsToRun = requestedSessions.filter((sessionType) => {
+    if (force) return true;
+    const alreadyDone = sessionType === 'morning' ? dayRecord.morningRuns > 0 : dayRecord.eveningRuns > 0;
+    if (alreadyDone) {
+      skippedSessions.push(sessionType);
+      return false;
+    }
+    return true;
+  });
+
   const dailyMdPath = path.join(dailyDir, `${dateKey}.md`);
   const existingBody = extractExistingSessionsBody(dailyMdPath);
   const newSessionBlocks = [];
@@ -544,15 +578,22 @@ function main() {
     newSessionBlocks.push(formatSessionMarkdown(result, runNumber));
   }
 
-  writeDailyMarkdown(dailyMdPath, dateKey, dayRecord, existingBody, newSessionBlocks);
-  writeSummaryMarkdown(summaryMdPath, summary, azkarList);
-  fs.writeFileSync(summaryJsonPath, JSON.stringify(summary, null, 2), 'utf8');
-  writeBranchReadme(outputRoot, summary);
+  if (newSessionBlocks.length > 0 || fs.existsSync(dailyMdPath)) {
+    writeDailyMarkdown(dailyMdPath, dateKey, dayRecord, existingBody, newSessionBlocks);
+  }
+
+  if (newSessionBlocks.length > 0) {
+    writeSummaryMarkdown(summaryMdPath, summary, azkarList);
+    fs.writeFileSync(summaryJsonPath, JSON.stringify(summary, null, 2), 'utf8');
+    writeBranchReadme(outputRoot, summary);
+  }
 
   console.log(
     JSON.stringify({
       dateKey,
+      sessionsRequested: requestedSessions,
       sessionsExecuted: sessionsToRun,
+      sessionsSkipped: skippedSessions,
       dailyTotalRepetitions: dayRecord.totalRepetitions,
       grandTotalRepetitions: summary.totalRepetitions,
       totalSessions: summary.totalSessions

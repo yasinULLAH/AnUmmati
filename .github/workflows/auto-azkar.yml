@@ -1,9 +1,18 @@
 name: Auto Azkar Morning & Evening
 
 on:
+  # GitHub scheduled runs are best-effort: they can be delayed by an hour or
+  # silently dropped during high load. Each session therefore has retry crons.
+  # The runner is idempotent, so a retry never adds a duplicate session.
   schedule:
+    # Morning (Subah) — primary 06:00 PKT, retries 08:00 and 10:00 PKT
     - cron: '0 1 * * *'
+    - cron: '0 3 * * *'
+    - cron: '0 5 * * *'
+    # Evening (Shaam) — primary 17:30 PKT, retries 19:30 and 21:30 PKT
     - cron: '30 12 * * *'
+    - cron: '30 14 * * *'
+    - cron: '30 16 * * *'
   workflow_dispatch:
     inputs:
       session:
@@ -16,6 +25,11 @@ on:
           - morning
           - evening
           - both
+      force:
+        description: Re-run even if today's session was already completed
+        required: false
+        default: false
+        type: boolean
 
 permissions:
   contents: write
@@ -27,6 +41,7 @@ concurrency:
 jobs:
   run-azkar:
     runs-on: ubuntu-latest
+    timeout-minutes: 15
     steps:
       - name: Checkout main repository
         uses: actions/checkout@v4
@@ -62,7 +77,8 @@ jobs:
             "$RUNNER_TEMP/azkar-runner/index.html" \
             "." \
             "${{ inputs.session || 'auto' }}" \
-            "${{ github.event_name }}"
+            "${{ github.event_name }}" \
+            "${{ inputs.force || 'false' }}"
 
       - name: Commit and push logs to azkar-logs branch
         shell: bash
