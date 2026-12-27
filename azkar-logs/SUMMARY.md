@@ -8,82 +8,83 @@
 |---|---|
 | Reciter / On Behalf Of | Yasin Ullah |
 | Timezone | Asia/Karachi (UTC+05:00) |
-| Active Days | 20 |
-| Current Daily Streak | 20 day(s) |
-| Longest Daily Streak | 20 day(s) |
-| Total Morning Sessions | 17 |
+| Active Days | 21 |
+| Current Daily Streak | 21 day(s) |
+| Longest Daily Streak | 21 day(s) |
+| Total Morning Sessions | 18 |
 | Total Evening Sessions | 19 |
-| Total Sessions Completed | 36 |
-| Grand Total Repetitions | 80,786 |
-| Last Run (PKT) | 2026-12-26 14:35:12 PKT |
-| Last Run (UTC) | 2026-12-26T09:35:12.953Z |
-| Last Session | Evening Session (Shaam) |
+| Total Sessions Completed | 37 |
+| Grand Total Repetitions | 83,031 |
+| Last Run (PKT) | 2026-12-27 11:51:24 PKT |
+| Last Run (UTC) | 2026-12-27T06:51:24.267Z |
+| Last Session | Morning Session (Subah) |
 
 ## Category Totals
 
 | Category | Total Repetitions |
 |---|---:|
-| Durood | 39,600 |
-| Tasbihat | 21,600 |
-| Asma-ul-Husna | 13,032 |
-| Duas | 4,788 |
-| Subah | 1,273 |
-| Shaam | 385 |
-| Sleep | 72 |
-| After-Salah | 36 |
+| Durood | 40,700 |
+| Tasbihat | 22,200 |
+| Asma-ul-Husna | 13,394 |
+| Duas | 4,921 |
+| Subah | 1,313 |
+| Shaam | 392 |
+| Sleep | 74 |
+| After-Salah | 37 |
 
 ## Lifetime Azkar Totals (All 43 App Azkar)
 
 | # | Zikr | Category | Default Count | Lifetime Total |
 |---:|---|---|---:|---:|
-| 1 | Durood Sharif (Salawat) | Durood | 1000 | 36,000 |
-| 2 | Durood-e-Ibrahim | Durood | 100 | 3,600 |
-| 3 | SubhanAllah | Tasbihat | 33 | 1,188 |
-| 4 | Alhamdulillah | Tasbihat | 33 | 1,188 |
-| 5 | Allahu Akbar | Tasbihat | 34 | 1,224 |
-| 6 | Astaghfirullah (Istighfar) | Tasbihat | 100 | 3,600 |
-| 7 | Kalima Tayyibah / Tahlil | Tasbihat | 100 | 3,600 |
-| 8 | SubhanAllahi wa Bihamdihi | Tasbihat | 100 | 3,600 |
-| 9 | La Hawla wa La Quwwata | Tasbihat | 100 | 3,600 |
-| 10 | HasbunAllahu wa Ni'mal Wakeel | Tasbihat | 100 | 3,600 |
-| 11 | Ayat al-Kursi | Subah | 1 | 36 |
-| 12 | Surah Al-Ikhlas (3 Quls) | Subah | 3 | 108 |
-| 13 | Surah Al-Falaq (3 Quls) | Subah | 3 | 108 |
-| 14 | Surah An-Nas (3 Quls) | Subah | 3 | 108 |
-| 15 | Sayyidul Istighfar | Subah | 1 | 36 |
-| 16 | Subah Dua (Asbahna) | Subah | 1 | 17 |
-| 17 | Allahumma Bika Asbahna | Subah | 1 | 16 |
-| 18 | Subah Witnessing Dua (4x) | Subah | 4 | 64 |
-| 19 | Subah Gratitude (Ma Asbaha Bi) | Subah | 1 | 16 |
-| 20 | Subah Victory & Light (Rabbil-Alamin) | Subah | 1 | 16 |
-| 21 | Allahumma 'Afini fi Badani (3x) | Subah | 3 | 105 |
-| 22 | Dua 'Alimal-Ghaybi wash-Shahadah | Subah | 1 | 35 |
-| 23 | SubhanAllahi 'Adada Khalqihi (3x) | Subah | 3 | 105 |
-| 24 | Ya Hayyu Ya Qayyum (Aslih li Sha'ni) | Subah | 1 | 35 |
-| 25 | Bismillahilladhi La Yadurru | Subah | 3 | 108 |
-| 26 | Raditu Billahi Rabba | Subah | 3 | 108 |
-| 27 | Hasbiyallahu La Ilaha Illa Huwa (7x) | Subah | 7 | 252 |
+| 1 | Durood Sharif (Salawat) | Durood | 1000 | 37,000 |
+| 2 | Durood-e-Ibrahim | Durood | 100 | 3,700 |
+| 3 | SubhanAllah | Tasbihat | 33 | 1,221 |
+| 4 | Alhamdulillah | Tasbihat | 33 | 1,221 |
+| 5 | Allahu Akbar | Tasbihat | 34 | 1,258 |
+| 6 | Astaghfirullah (Istighfar) | Tasbihat | 100 | 3,700 |
+| 7 | Kalima Tayyibah / Tahlil | Tasbihat | 100 | 3,700 |
+| 8 | SubhanAllahi wa Bihamdihi | Tasbihat | 100 | 3,700 |
+| 9 | La Hawla wa La Quwwata | Tasbihat | 100 | 3,700 |
+| 10 | HasbunAllahu wa Ni'mal Wakeel | Tasbihat | 100 | 3,700 |
+| 11 | Ayat al-Kursi | Subah | 1 | 37 |
+| 12 | Surah Al-Ikhlas (3 Quls) | Subah | 3 | 111 |
+| 13 | Surah Al-Falaq (3 Quls) | Subah | 3 | 111 |
+| 14 | Surah An-Nas (3 Quls) | Subah | 3 | 111 |
+| 15 | Sayyidul Istighfar | Subah | 1 | 37 |
+| 16 | Subah Dua (Asbahna) | Subah | 1 | 18 |
+| 17 | Allahumma Bika Asbahna | Subah | 1 | 17 |
+| 18 | Subah Witnessing Dua (4x) | Subah | 4 | 68 |
+| 19 | Subah Gratitude (Ma Asbaha Bi) | Subah | 1 | 17 |
+| 20 | Subah Victory & Light (Rabbil-Alamin) | Subah | 1 | 17 |
+| 21 | Allahumma 'Afini fi Badani (3x) | Subah | 3 | 108 |
+| 22 | Dua 'Alimal-Ghaybi wash-Shahadah | Subah | 1 | 36 |
+| 23 | SubhanAllahi 'Adada Khalqihi (3x) | Subah | 3 | 108 |
+| 24 | Ya Hayyu Ya Qayyum (Aslih li Sha'ni) | Subah | 1 | 36 |
+| 25 | Bismillahilladhi La Yadurru | Subah | 3 | 111 |
+| 26 | Raditu Billahi Rabba | Subah | 3 | 111 |
+| 27 | Hasbiyallahu La Ilaha Illa Huwa (7x) | Subah | 7 | 259 |
 | 28 | Shaam Dua (Amsayna) | Shaam | 1 | 20 |
 | 29 | Allahumma Bika Amsayna | Shaam | 1 | 19 |
 | 30 | Shaam Witnessing Dua (4x) | Shaam | 4 | 76 |
 | 31 | Shaam Gratitude (Ma Amsa Bi) | Shaam | 1 | 19 |
-| 32 | Evening Protection (Kalimatillah) | Shaam | 3 | 108 |
-| 33 | Dua for Afiyah (Well-being) | Shaam | 1 | 38 |
-| 34 | Refuge from Kufr, Poverty & Grave (3x) | Shaam | 3 | 105 |
-| 35 | After-Salah Peace Dua | After-Salah | 1 | 36 |
-| 36 | Before Sleeping Dua | Sleep | 1 | 36 |
-| 37 | Upon Waking Up Dua | Sleep | 1 | 36 |
-| 38 | Ayat-e-Karima (Dua Yunus AS) | Duas | 100 | 3,600 |
-| 39 | Ya Hayyu Ya Qayyum | Asma-ul-Husna | 100 | 3,600 |
-| 40 | Ya Latif (The Subtle & Kind) | Asma-ul-Husna | 129 | 4,644 |
-| 41 | Ya Razzaq (The Provider) | Asma-ul-Husna | 100 | 3,600 |
-| 42 | Ya Shafi (The Healer) | Asma-ul-Husna | 33 | 1,188 |
-| 43 | Dua for Halal Rizq & Barakah | Duas | 33 | 1,188 |
+| 32 | Evening Protection (Kalimatillah) | Shaam | 3 | 111 |
+| 33 | Dua for Afiyah (Well-being) | Shaam | 1 | 39 |
+| 34 | Refuge from Kufr, Poverty & Grave (3x) | Shaam | 3 | 108 |
+| 35 | After-Salah Peace Dua | After-Salah | 1 | 37 |
+| 36 | Before Sleeping Dua | Sleep | 1 | 37 |
+| 37 | Upon Waking Up Dua | Sleep | 1 | 37 |
+| 38 | Ayat-e-Karima (Dua Yunus AS) | Duas | 100 | 3,700 |
+| 39 | Ya Hayyu Ya Qayyum | Asma-ul-Husna | 100 | 3,700 |
+| 40 | Ya Latif (The Subtle & Kind) | Asma-ul-Husna | 129 | 4,773 |
+| 41 | Ya Razzaq (The Provider) | Asma-ul-Husna | 100 | 3,700 |
+| 42 | Ya Shafi (The Healer) | Asma-ul-Husna | 33 | 1,221 |
+| 43 | Dua for Halal Rizq & Barakah | Duas | 33 | 1,221 |
 
 ## Daily Log History
 
 | Date | Day | Morning | Evening | Daily Total | Last Updated (PKT) | Log File |
 |---|---|---|---|---:|---|---|
+| 2026-12-27 | Sunday | Done (1x) | Pending | 2,245 | 2026-12-27 11:51:24 PKT | [daily/2026-12-27.md](./daily/2026-12-27.md) |
 | 2026-12-26 | Saturday | Done (1x) | Done (1x) | 4,489 | 2026-12-26 14:35:12 PKT | [daily/2026-12-26.md](./daily/2026-12-26.md) |
 | 2026-12-25 | Friday | Pending | Done (1x) | 2,244 | 2026-12-25 12:24:08 PKT | [daily/2026-12-25.md](./daily/2026-12-25.md) |
 | 2026-12-24 | Thursday | Pending | Done (1x) | 2,244 | 2026-12-24 12:01:54 PKT | [daily/2026-12-24.md](./daily/2026-12-24.md) |
