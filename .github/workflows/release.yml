@@ -4,10 +4,6 @@ name: Build APK & Portable EXE
 # the APK, packages the portable Windows EXE and publishes a GitHub Release.
 # Documentation-only changes do not trigger a build.
 on:
-  push:
-    branches: [main]
-    paths-ignore:
-      - '**.md'
   workflow_dispatch:
     inputs:
       bump:
@@ -19,7 +15,6 @@ on:
           - patch
           - minor
           - major
-
 permissions:
   contents: write
 
